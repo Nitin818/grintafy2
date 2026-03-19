@@ -1,0 +1,136 @@
+/* Class = "UILabel"; text = "Price range"; ObjectID = "0hb-AQ-KbQ"; */
+"0hb-AQ-KbQ.text" = "السعر";
+
+/* Class = "UIButton"; normalTitle = "Filters  "; ObjectID = "2VA-1g-0cL"; */
+"2VA-1g-0cL.normalTitle" = "تنقيب  ";
+
+/* Class = "UILabel"; text = "Sort"; ObjectID = "2zZ-l7-3Wb"; */
+"2zZ-l7-3Wb.text" = "ترتيب";
+
+/* Class = "UILabel"; text = "Select location"; ObjectID = "4FT-9d-DDV"; */
+"4FT-9d-DDV.text" = "اختر المكان";
+
+/* Class = "UILabel"; text = "Price : lowest to highest"; ObjectID = "6hu-7g-uuk"; */
+"6hu-7g-uuk.text" = "السعر: الاقل إلى الأعلى";
+
+/* Class = "UITextField"; placeholder = "Choose date"; ObjectID = "7dy-XQ-rzU"; */
+"7dy-XQ-rzU.placeholder" = "Choose date";
+
+/* Class = "UILabel"; text = "0 km - 200 km"; ObjectID = "19E-LA-E13"; */
+"19E-LA-E13.text" = "2 كم - 6 كم";
+
+/* Class = "UILabel"; text = "Distance"; ObjectID = "ABF-pW-1bb"; */
+"ABF-pW-1bb.text" = "المسافة";
+
+/* Class = "UILabel"; text = "Select location"; ObjectID = "akx-Dp-cIQ"; */
+"akx-Dp-cIQ.text" = "اختر المكان";
+
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "AZr-9x-muS"; */
+"AZr-9x-muS.normalTitle" = "نفذ";
+
+/* Class = "UILabel"; text = "Game type"; ObjectID = "c6Q-bi-XJr"; */
+"c6Q-bi-XJr.text" = "خصوصية التمرين";
+
+/* Class = "UITextField"; placeholder = "Choose game type"; ObjectID = "C98-1w-0gy"; */
+"C98-1w-0gy.placeholder" = "اختيار نوع اللعبة";
+
+/* Class = "UILabel"; text = "SAR 0 - SAR 1000+"; ObjectID = "d3x-6L-bvP"; */
+"d3x-6L-bvP.text" = "ريال 20 - ريال 200";
+
+/* Class = "UIButton"; normalTitle = "Filters  "; ObjectID = "eFh-Yb-RX9"; */
+"eFh-Yb-RX9.normalTitle" = "تنقيب  ";
+
+/* Class = "UIButton"; normalTitle = "Map  "; ObjectID = "Fh0-Z0-1AN"; */
+"Fh0-Z0-1AN.normalTitle" = "خريطة  ";
+
+/* Class = "UIButton"; normalTitle = "Players"; ObjectID = "FHA-OP-O93"; */
+"FHA-OP-O93.normalTitle" = "لاعبين";
+
+/* Class = "UIButton"; normalTitle = "Fields"; ObjectID = "iak-kl-bUd"; */
+"iak-kl-bUd.normalTitle" = "ملاعب";
+
+/* Class = "UITextField"; placeholder = "Choose match type"; ObjectID = "ips-dn-uE6"; */
+"ips-dn-uE6.placeholder" = "اختر نوع التمرين";
+
+/* Class = "UIButton"; normalTitle = "Games"; ObjectID = "Jbe-rc-6Vr"; */
+"Jbe-rc-6Vr.normalTitle" = "تمارين";
+
+/* Class = "UILabel"; text = "Filter"; ObjectID = "jbr-Eg-kY5"; */
+"jbr-Eg-kY5.text" = "تنقيب";
+
+/* Class = "UILabel"; text = "Age group"; ObjectID = "JHE-bx-vJz"; */
+"JHE-bx-vJz.text" = "السعه";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "L4A-Zv-Q1k"; */
+"L4A-Zv-Q1k.text" = "اكتشف";
+
+/* Class = "UILabel"; text = "Match type"; ObjectID = "Ld2-6e-23i"; */
+"Ld2-6e-23i.text" = "نوع التمرين";
+
+/* Class = "UIButton"; normalTitle = "Apply Filter"; ObjectID = "nvP-Uw-CFu"; */
+"nvP-Uw-CFu.normalTitle" = "نفذ التنقيب";
+
+/* Class = "UIButton"; normalTitle = "Sort  "; ObjectID = "OY0-no-6Fs"; */
+"OY0-no-6Fs.normalTitle" = "ترتيب  ";
+
+/* Class = "UIButton"; normalTitle = "List  "; ObjectID = "PII-xM-dI9"; */
+"PII-xM-dI9.normalTitle" = "قائمة  ";
+
+/* Class = "UILabel"; text = "Date"; ObjectID = "pPd-mg-TaU"; */
+"pPd-mg-TaU.text" = "التاريخ";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "reP-rP-ohm"; */
+"reP-rP-ohm.text" = "اكتشف";
+
+/* Class = "UILabel"; text = "8 - 60"; ObjectID = "Sd8-wX-7og"; */
+"Sd8-wX-7og.text" = "8*8 - 10*10";
+
+/* Class = "UIButton"; normalTitle = "Join"; ObjectID = "tOV-hd-uJM"; */
+"tOV-hd-uJM.normalTitle" = "انضم";
+
+/* Class = "UILabel"; text = "+12"; ObjectID = "wYe-CM-2IC"; */
+"wYe-CM-2IC.text" = "+12";
+
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "yTL-k4-lC1"; */
+"yTL-k4-lC1.normalTitle" = "اعاده تعيين";
+
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "Z9T-uB-OOy"; */
+"Z9T-uB-OOy.normalTitle" = "اعاده تعيين";
+
+/* Class = "UIButton"; normalTitle = "Sort  "; ObjectID = "ZR3-ji-1i0"; */
+"ZR3-ji-1i0.normalTitle" = "ترتيب  ";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "zV7-Hx-kTr"; */
+"zV7-Hx-kTr.text" = "اكتشف";
+
+"J8B-ul-nne.normalTitle" = "قريبه منك";
+
+"zzR-Sb-IxR.normalTitle" = "أخرى";
+
+"UZW-Qt-PHD.normalTitle" = "الكل";
+
+"Okz-ao-Xr2.normalTitle" = "جهز نفسك";
+
+"kSN-OS-82Z.normalTitle" = "تجارب الأداء";
+
+"ENp-qi-GHU.normalTitle" = "الاكاديميات";
+
+"lsb-q6-52L.text" =  "اختر طريقة الدفع";
+
+"Ci0-tc-hmF.text" = "طريقة الدفع";
+
+"eAM-4r-Teh.text" = "تجارب الأداء القادمة";//Upcoming
+
+"Cs0-AO-5xE.text" = "تجارب الأداء السابقة"; //History
+
+"ybL-9f-zjh.text" = "لا يوجد لديك تجارب اداء قادمة ،انضم إلى تجارب الأداء"; //No upcoming tryouts
+
+"mjH-e4-7U9.normalTitle" = "خريطة  ";
+
+"1Qs-ci-AmE.normalTitle" = "ترتيب";
+
+"woJ-us-Lmu.normalTitle" = "تنقيب  ";
+
+"s6c-kc-aFW.normalTitle" = "Glive";
+
+"U01-GU-qEB.text" = "G+ تمارين";//Pinned Games

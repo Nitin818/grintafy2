@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="SectionHeaderTitle" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="406" height="68"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ckl-OB-NPR" customClass="ViewMainBackground" customModule="Grintafy" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="0.0" width="406" height="68"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Yee-CT-tBb" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                            <rect key="frame" x="16" y="23.5" width="41" height="21"/>
+                            <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="16"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button hidden="YES" opaque="NO" alpha="0.87999999523162842" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vaG-Yk-sCg" customClass="UIbuttonImageView" customModule="Grintafy" customModuleProvider="target">
+                            <rect key="frame" x="350" y="14" width="56" height="40"/>
+                            <inset key="contentEdgeInsets" minX="16" minY="8" maxX="16" maxY="8"/>
+                            <state key="normal" image="ic_next_discover_white_new">
+                                <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="image" keyPath="lightModeImage" value="ic_next_discover_white_new"/>
+                                <userDefinedRuntimeAttribute type="image" keyPath="darkModeImage" value="ic_next_discover_new"/>
+                            </userDefinedRuntimeAttributes>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="vaG-Yk-sCg" secondAttribute="trailing" id="1e7-sb-WXy"/>
+                        <constraint firstItem="vaG-Yk-sCg" firstAttribute="centerY" secondItem="Ckl-OB-NPR" secondAttribute="centerY" id="D4E-wl-WEn"/>
+                        <constraint firstItem="Yee-CT-tBb" firstAttribute="centerY" secondItem="Ckl-OB-NPR" secondAttribute="centerY" id="DU8-3P-xCx"/>
+                        <constraint firstItem="Yee-CT-tBb" firstAttribute="leading" secondItem="Ckl-OB-NPR" secondAttribute="leading" constant="16" id="fzl-fa-nEi"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="Ckl-OB-NPR" secondAttribute="trailing" id="91u-Db-kzV"/>
+                <constraint firstAttribute="bottom" secondItem="Ckl-OB-NPR" secondAttribute="bottom" id="Age-4n-g1t"/>
+                <constraint firstItem="Ckl-OB-NPR" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="GUD-cp-AKj"/>
+                <constraint firstItem="Ckl-OB-NPR" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="pv4-Mr-QYI"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="btnViewAll" destination="vaG-Yk-sCg" id="vYi-Nt-wvK"/>
+                <outlet property="lblTitle" destination="Yee-CT-tBb" id="rlU-A1-h2K"/>
+            </connections>
+            <point key="canvasLocation" x="140.57971014492756" y="-133.25892857142856"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="ic_next_discover_new" width="24" height="24"/>
+        <image name="ic_next_discover_white_new" width="24" height="24"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

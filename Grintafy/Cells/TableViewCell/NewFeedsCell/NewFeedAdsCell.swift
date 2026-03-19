@@ -1,0 +1,285 @@
+//
+//  NewFeedsCell.swift
+//  Grintafy
+//
+//  Created by Apple on 11/03/20.
+//  Copyright © 2020 com.example. All rights reserved.
+//
+
+import UIKit
+import SDWebImage
+import EZSwiftExtensions
+
+class NewFeedAdsCell: UITableViewCell {
+    
+    //MARK: - IBOutlet
+    @IBOutlet weak var imgVwAd: GrintafyPlayerCardImageView2!
+    @IBOutlet weak var lblBrand: UILabel!
+   
+    @IBOutlet weak var btnReadMore: UIButton!
+    
+    @IBOutlet weak var collectionViewMedia: UICollectionView!{
+        didSet{
+            self.collectionViewMedia?.register(UINib(nibName: "NewAdMediaCell", bundle: nil), forCellWithReuseIdentifier: CellIdentifiers.NewAdMediaCell.rawValue)
+        }
+    }
+    @IBOutlet weak var bView: UIView!
+    
+    @IBOutlet weak var lblAd: UILabel!
+    @IBOutlet weak var lblTitle: UILabel!
+    @IBOutlet weak var lblSubtitle: UILabel!
+    @IBOutlet weak var buttonLearnMore: UIButton!
+    @IBOutlet weak var pageControlsMedia: UIPageControl!
+    @IBOutlet weak var constraintCollectionViewHeight: NSLayoutConstraint!
+    @IBOutlet weak var lblHeight: NSLayoutConstraint!
+    
+    @IBOutlet weak var heightReadMore: NSLayoutConstraint!
+    
+    var collectionViewOffset: CGFloat {
+        set { collectionViewMedia.contentOffset.x = newValue }
+        get { return collectionViewMedia.contentOffset.x }
+    }
+    
+    var showMoreCollapsed:Bool{
+        set {
+            isReadMore = newValue
+        }
+        get {
+            return isReadMore
+        }
+    }
+    
+    //MARK: - Properties
+    var arrImages = [INSPhotoViewable]()
+    var collectionDataSource : AdsCollectionDataSource?
+    var arrayImg = [ActivityImage]()
+    var collapsedIndices = [Int:Bool]()
+    var indexPath:IndexPath?
+    
+    var reloadBlock:((_ index:IndexPath)->Void)?
+    
+    var modelAds : Advertisement?{
+        didSet{
+            imgVwAd?.loadImageWithUrl(with: URL(string: modelAds?.ownerImage?.original ?? ""))
+            lblBrand.text = modelAds?.owner ?? ""
+            if L102Language.isRTL{
+                pageControlsMedia.transform = CGAffineTransform(scaleX: -1, y: 1)
+                lblTitle.text = modelAds?.title ?? ""//modelAds?.titleArabic ?? modelAds?.title ?? ""
+                lblSubtitle.text = modelAds?.desc ?? ""//modelAds?.descArabic ?? modelAds?.desc ?? ""
+                lblAd.text = "إعلان"
+            }else{
+                lblTitle.text = modelAds?.title ?? ""//modelAds?.title ?? modelAds?.titleArabic ?? ""
+                lblSubtitle.text = modelAds?.desc ?? ""//modelAds?.desc ?? modelAds?.descArabic ?? ""
+            }
+            
+            buttonLearnMore.isHidden = ^modelAds?.url == ""
+            pageControlsMedia.numberOfPages = modelAds?.media?.count ?? 0
+            pageControlsMedia.isHidden = ^modelAds?.media?.count <= 1
+
+            configureCollectionView(arr: modelAds?.media)
+            let descHeight = getLabelHeight(text: modelAds?.desc ?? "", width: UIScreen.main.bounds.size.width - 32, font: lblSubtitle.font)
+            if descHeight > 40.0{
+                btnReadMore.isHidden = false
+                heightReadMore.constant = 30
+               // lblHeight.constant = 40.0
+            }else{
+                heightReadMore.constant = 0
+                btnReadMore.isHidden = true
+            }
+            
+            guard let arrImg = modelAds?.media else {return}
+                                 
+                    self.arrayImg = []
+                                 
+                for items in arrImg {
+                                    
+                guard let original = items.original else {return}
+                                     
+                                if !(original.contains(".mp4")) {
+                                         self.arrayImg.append(items)
+                                     }
+                                 }
+            
+            
+           
+        }
+    }
+    weak var delegate : FeedsCellDelegate?
+    var index:IndexPath?
+    
+    //MARK: - Cell Initialization Method
+    override func awakeFromNib() {
+        bView.semanticContentAttribute = .forceLeftToRight
+      //  collectionViewMedia.semanticContentAttribute = .forceLeftToRight
+        buttonLearnMore.setTitle("learnMore".localized, for: .normal)
+        btnReadMore.setTitle("readMore".localized, for: .normal)
+        buttonLearnMore.semanticContentAttribute = .forceLeftToRight
+        
+    }
+    
+    override func prepareForReuse() {
+        super.prepareForReuse()
+        guard let index = index else { return }
+        if collapsedIndices[index.row] ?? false{
+             btnReadMore.setTitle("readLess".localized, for: .normal)
+             lblHeight.constant = getLabelHeight(text: self.modelAds?.desc ?? "", width: UIScreen.main.bounds.size.width - 32, font: lblSubtitle.font)
+        }else{
+             btnReadMore.setTitle("readMore".localized, for: .normal)
+
+             lblHeight.constant = 40
+        }
+            
+        imgVwAd.imageData = nil
+        imgVwAd.image = nil
+    }
+
+    override func setSelected(_ selected: Bool, animated: Bool) {
+        super.setSelected(selected, animated: animated)
+    }
+    
+    @IBAction func btnActionLearnMore(_ sender: Any) {
+        self.delegate?.actionViewMore(model: self.modelAds!)
+    }
+    
+    // MARK: - Configure collectionViewImagesOrVideo
+    func configureCollectionView (arr : [ActivityImage]?) {
+      
+        collectionDataSource = AdsCollectionDataSource(items: arr , collectionView: collectionViewMedia, cellIdentifier: CellIdentifiers.NewAdMediaCell.rawValue, headerIdentifier: "", cellHeight:(constraintCollectionViewHeight?.constant) ?? 192.0, cellWidth: UIScreen.main.bounds.size.width - 32, configureCellBlock: { (cell, item, indexPath) in
+            
+            
+//            print ("width:\(self.collectionViewMedia.frame.width)")
+//            if let cell = cell as? NewAdMediaCell , let item = item as?  ActivityImage {
+//                cell.configureCell(model: item , isVideo : item.mediaType == "video")
+//            }
+            
+        }, aRowSelectedListener: { [unowned self] (indexPath, cell) in
+            
+            self.delegate?.actionViewMore(model: self.modelAds!)
+
+            /*
+            if (self.modelAds?.media?[indexPath.row].original?.contains(".mp4") == true) {
+                if let url = self.modelAds?.media?[indexPath.row].original {
+                    //self.delegate?.actionVideo(url : URL(string : url))
+                    guard let cell = self.collectionViewMedia.cellForItem(at: indexPath) as? NewAdMediaCell else {return}
+                    cell.playVideo(url:URL(string : url)!)
+                }
+                
+            } else {
+                guard let cell = self.collectionViewMedia.cellForItem(at: indexPath) as? NewAdMediaCell else {return}
+                
+                self.showImageViewer(indexPath : indexPath , refernceView : cell, thumbnailImg: cell.imageViewPostPhotos?.image)
+            }
+            */
+            
+            
+            }, willDisplayCell: {
+                (indexPath,cell,item) in
+                guard let mCell = cell as? NewAdMediaCell else { return }
+                guard let item = item as? ActivityImage else { return }
+                
+                mCell.configureCell(model: item , isVideo : item.mediaType == "video")
+                
+        },didDisplay: { (cell,indexPath) in
+            guard let mCell = cell as? NewAdMediaCell else {return}
+            mCell.stopVideoEvents()
+        }, scrollViewDelegate:{ [weak self] (scrollView) in
+
+                let pageWidth: CGFloat = scrollView.frame.width
+                if pageWidth > 0 {
+                    self?.pageControlsMedia?.currentPage = Int((scrollView.contentOffset.x + pageWidth / 2) / pageWidth)
+                }
+               // NotificationCenter.default.post(name: Notification.Name("StopVideo"),object:nil)
+        })
+        
+        collectionViewMedia.delegate   = collectionDataSource
+        collectionViewMedia.dataSource = collectionDataSource
+        
+        
+    }
+
+    func showImageViewer(indexPath : IndexPath , refernceView : UIView, thumbnailImg: UIImage?) {
+        
+        if (^self.modelAds?.media?.count <= 0) {
+            return
+        }
+        
+        guard let modal = self.modelAds?.media else { return }
+        
+        //MARK:- Enlarge Image
+        self.arrImages = []
+        
+        
+        for index in 0..<self.arrayImg.count {
+            //imageActivities in self.arrayImg {
+            
+            if let img =  self.arrayImg[index].original {
+                
+                let imgUrl = URL(string : img)
+                let thmbUrl = URL(string: ^self.arrayImg[index].thumbnail)
+                
+                let img = INSPhoto.init(imageURL: imgUrl  , thumbnailImageURL: thmbUrl)
+                var thumbImgCached = SDImageCache.shared.imageFromMemoryCache(forKey: ^thmbUrl?.absoluteString)
+                img.thumbnailImage = thumbnailImg != nil ? thumbnailImg : thumbImgCached
+                self.arrImages.append(img)
+            }
+        }
+  
+        let index = self.getIndex(^modal[indexPath.row]._id)
+            let currentPhoto = self.arrImages[(index as NSIndexPath).row]
+            
+            let galleryPreview = INSPhotosViewController(photos: self.arrImages, initialPhoto: currentPhoto, referenceView: refernceView)
+            
+            if let controller = ez.topMostVC  {
+                controller.present(galleryPreview, animated: true, completion: nil)
+            }
+            
+        }
+        
+        //MARK:- get index
+        
+        func getIndex(_ id : String) -> IndexPath{
+            
+            var indexPath = IndexPath.init(row: 0, section: 0)
+            
+            for i in 0..<arrayImg.count {
+                
+                if(id == arrayImg[i]._id) {
+                    
+                    indexPath =  IndexPath.init(row: i, section: 0)
+                    break
+                    
+                }else {
+                    indexPath = IndexPath.init(row: 0, section: 0)
+                }
+            }
+            return indexPath
+        }
+    
+    var isReadMore = false
+    @IBAction func btnActionReadMore(_ sender: Any) {
+        isReadMore = !isReadMore
+        if isReadMore {
+            btnReadMore.setTitle("readLess".localized, for: .normal)
+            lblHeight.constant = getLabelHeight(text: self.modelAds?.desc ?? "", width: UIScreen.main.bounds.size.width - 32, font: lblSubtitle.font)
+        }
+        else {
+            btnReadMore.setTitle("readMore".localized, for: .normal)
+                       
+                       lblHeight.constant = 40
+           
+        }
+        self.reloadBlock?(self.index!)
+    }
+    
+    
+    func getLabelHeight(text: String, width: CGFloat, font: UIFont) -> CGFloat {
+           let lbl = UILabel(frame: .zero)
+           lbl.frame.size.width = width
+           lbl.font = font
+           lbl.numberOfLines = 0
+           lbl.text = text
+           lbl.sizeToFit()
+
+           return lbl.frame.size.height
+       }
+}

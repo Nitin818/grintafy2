@@ -1,0 +1,35 @@
+/* Class = "UILabel"; text = "Wrong password"; ObjectID = "8FP-hs-Hfy"; */
+"8FP-hs-Hfy.text" = "Contraseña incorrecta";
+/* Class = "UITextField"; placeholder = "Re-Enter Password"; ObjectID = "K4B-2v-Zui"; */
+"K4B-2v-Zui.placeholder" = "Volver a introducir la contraseña";
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "L5z-kZ-jhR"; */
+"L5z-kZ-jhR.normalTitle" = "presentar";
+/* Class = "UILabel"; text = "When you delete your account, photos, comments and likes and all other data will be removed permanently."; ObjectID = "MVY-ry-tnH"; */
+"MVY-ry-tnH.text" = "Cuando elimine su cuenta, las fotos, los comentarios y los me gusta y todos los demás datos se eliminarán de forma permanente.";
+/* Class = "UILabel"; text = "To Continue please re-enter your password"; ObjectID = "ZWC-GK-O8M"; */
+"ZWC-GK-O8M.text" = "Para continuar, vuelva a ingresar su contraseña";
+/* Class = "UILabel"; text = "Thank you captain"; ObjectID = "Zj6-cd-dqg"; */
+"Zj6-cd-dqg.text" = "Gracias capitán";
+/* Class = "UILabel"; text = "You have successfully completed the survey, your opinion matters and is helping to improve Grintafy for footballers."; ObjectID = "hgR-XT-K0Y"; */
+"hgR-XT-K0Y.text" = "Has completado con éxito la encuesta, tu opinión importa y está ayudando a mejorar Grintafy para los futbolistas.";
+/* Class = "UILabel"; text = "1/"; ObjectID = "i37-JT-osM"; */
+"i37-JT-osM.text" = "1/";
+/* Class = "UILabel"; text = "5"; ObjectID = "pDx-5t-oLy"; */
+"pDx-5t-oLy.text" = "5";
+/* Class = "UILabel"; text = "Football Experts"; ObjectID = "tjj-mr-bRa"; */
+"tjj-mr-bRa.text" = "Expertos en fútbol";
+
+"PT1-6m-sCc.normalTitle" = "Suscribirse";
+"5NF-LJ-lP5.text" = "Felicidades";
+"YIv-Il-VFn.normalTitle" = "continuar";
+"89w-2f-tAZ.text" = "Choose a card";
+"EWl-1L-qIM.normalTitle" = "Subscribe to change card";
+"iTy-7j-hah.text" = "Regulación de suscripción";//"Subscription regulation";
+"gDO-EM-Sy4.text" = "Al suscribirte, aceptas nuestros términos y condiciones de compra. Su suscripción se renovará automáticamente en el intervalo seleccionado hasta que se cancele desde la configuración. El importe del cargo puede cambiar con el aviso. Cancelar en cualquier momento.";//"By subscribing, you agree to our Purchases terms and conditions. Your subscription will auto-renew at your selected interval until you cancel in from the settings. The amount of the charge may change with notice. Cancel any time.";
+"RjT-Fb-xMa.normalTitle" = "Cambiar la tarjeta";//Change Card
+"qR8-SS-WNw.text" = "Elija una tarjeta";//Choose a card
+"vFi-oS-zS2.normalTitle" = "Suscribirse";
+"wY1-qK-JpM.text" = "* Si hace clic en \"cancelar\", no se creará el juego";
+"wJu-5c-ihh.text" = "Acepto recibir el pago de Grintafy bajo sus términos y condiciones";
+"44Q-oG-c5D.normalTitle" = "Agree";
+"zlc-2z-as3.normalTitle" = "Cancel";

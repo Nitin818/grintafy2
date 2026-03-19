@@ -1,0 +1,445 @@
+/* Class = "UITextField"; text = "0"; ObjectID = "0fe-rX-trj"; */
+"0fe-rX-trj.text" = "0";
+
+/* Class = "UIButton"; normalTitle = "NO JUST DECLINE"; ObjectID = "0xf-Rt-QNw"; */
+"0xf-Rt-QNw.normalTitle" = "لا، بس ارفض";
+
+/* Class = "UILabel"; text = "Tap to add"; ObjectID = "1L8-AV-64d"; */
+"1L8-AV-64d.text" = "اضغط للاضافه";
+
+/* Class = "UILabel"; text = "135 Players"; ObjectID = "1NI-kl-amV"; */
+"1NI-kl-amV.text" = "135 لاعبين";
+
+/* Class = "UILabel"; text = "What are you looking for ? "; ObjectID = "1zv-nX-Cir"; */
+"1zv-nX-Cir.text" = "حابب تكتشف أكثر؟";
+
+/* Class = "UIButton"; normalTitle = "Follow"; ObjectID = "3jP-8e-xcX"; */
+"3jP-8e-xcX.normalTitle" = "تابع";
+
+/* Class = "UILabel"; text = "Xavier Pareltad\nxdz"; ObjectID = "3Zj-J9-wlZ"; */
+"3Zj-J9-wlZ.text" = "Xavier Parelta";
+
+/* Class = "UITabBarItem"; title = "Discover"; ObjectID = "5w8-7m-OzB"; */
+"5w8-7m-OzB.title" = "اكتشف";
+
+/* Class = "UIButton"; normalTitle = "SUBMIT"; ObjectID = "6eC-eq-ggE"; */
+"6eC-eq-ggE.normalTitle" = "أرسل";
+
+/* Class = "UILabel"; text = "3 m"; ObjectID = "6Um-bh-EoT"; */
+"6Um-bh-EoT.text" = "3 د";
+
+/* Class = "UIButton"; normalTitle = "Upcoming "; ObjectID = "6wF-dq-bja"; */
+"6wF-dq-bja.normalTitle" = "حجوزات قادمه";
+
+/* Class = "UILabel"; text = "Upcoming booking for a field"; ObjectID = "6yV-9r-Owc"; */
+"6yV-9r-Owc.text" = "حجوزات قادمه لملعب";
+
+/* Class = "UILabel"; text = "3 m"; ObjectID = "8Qf-Bg-Eg1"; */
+"8Qf-Bg-Eg1.text" = "3 د";
+
+/* Class = "UITabBarItem"; title = "Feeds"; ObjectID = "9ND-41-SPn"; */
+"9ND-41-SPn.title" = "مجتمعي";
+
+/* Class = "UILabel"; text = "@peraltexavier"; ObjectID = "09Z-6u-98W"; */
+"09Z-6u-98W.text" = "@peraltexavier";
+
+/* Class = "UILabel"; text = "My Assists"; ObjectID = "Afg-4F-g10"; */
+"Afg-4F-g10.text" = "صناعه";
+
+/* Class = "UILabel"; text = "Games"; ObjectID = "BHr-gk-In5"; */
+"BHr-gk-In5.text" = "تمارين";
+
+/* Class = "UILabel"; text = "13"; ObjectID = "Bts-N5-3VZ"; */
+"Bts-N5-3VZ.text" = "13";
+
+/* Class = "UILabel"; text = "Feed"; ObjectID = "c96-RI-kbI"; */
+//"c96-RI-kbI.text" = "محادثات";
+
+"c96-RI-kbI.text" = "مجتمعي";
+
+/* Class = "UILabel"; text = "Upload score card"; ObjectID = "cBa-BM-Wxj"; */
+"cBa-BM-Wxj.text" = "ارفع نتيجه التمرين";
+
+/* Class = "UILabel"; text = "Nutmegs"; ObjectID = "cix-PC-mxp"; */
+"cix-PC-mxp.text" = "كبري";
+
+/* Class = "UIButton"; normalTitle = "Upload a background image"; ObjectID = "cKd-LH-fgK"; */
+"cKd-LH-fgK.normalTitle" = "اضف صوره غلاف";
+
+/* Class = "UITextField"; text = "0"; ObjectID = "Cpc-2d-LFs"; */
+"Cpc-2d-LFs.text" = "0";
+
+/* Class = "UIButton"; normalTitle = "YES"; ObjectID = "CUQ-uv-N1S"; */
+"CUQ-uv-N1S.normalTitle" = "نعم";
+
+/* Class = "UILabel"; text = "No, upcoming games.You have not joined any game yet"; ObjectID = "cVN-MW-67W"; */
+"cVN-MW-67W.text" = "لا يوجد تمارين قادمه، لم تطلب المشاركة في اي تمرين";
+
+/* Class = "UIButton"; normalTitle = "Discover games"; ObjectID = "d8o-Rp-Zjh"; */
+"d8o-Rp-Zjh.normalTitle" = "اكتشف تمارين";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "zT7-eP-DcV"; */
+"zT7-eP-DcV.normalTitle" = "ابدا تمرين";
+
+/* Class = "UILabel"; text = "Do you want to write the reason for declining request."; ObjectID = "E8U-ns-bKS"; */
+"E8U-ns-bKS.text" = "حابب تكتب سبب للرفض؟";
+
+/* Class = "UILabel"; text = "Comments"; ObjectID = "E31-MO-wFy"; */
+"E31-MO-wFy.text" = "تعليقات";
+
+/* Class = "UIButton"; normalTitle = "Follow"; ObjectID = "Ef0-eJ-JKY"; */
+"Ef0-eJ-JKY.normalTitle" = "تابع";
+
+/* Class = "UILabel"; text = "22 jun · 1:00 pm"; ObjectID = "ef0-vW-QiZ"; */
+"ef0-vW-QiZ.text" = "22 jun · 1:00 pm";
+
+/* Class = "UIButton"; normalTitle = "Past "; ObjectID = "eNe-Vi-Hw5"; */
+"eNe-Vi-Hw5.normalTitle" = "حجوزات سابقه";
+
+/* Class = "UILabel"; text = "Post"; ObjectID = "ENI-bL-ztX"; */
+"ENI-bL-ztX.text" = "تحديث";
+
+/* Class = "UILabel"; text = "Media"; ObjectID = "eUc-vR-FVR"; */
+"eUc-vR-FVR.text" = "ميديا";
+
+/* Class = "UIButton"; normalTitle = "Post"; ObjectID = "f2z-Ji-u82"; */
+"f2z-Ji-u82.normalTitle" = "انشر";
+
+/* Class = "UILabel"; text = "Post to Grintafy"; ObjectID = "fhL-wE-sT2"; */
+"fhL-wE-sT2.text" = "شارك محتوى";
+
+/* Class = "UILabel"; text = "No feed available, create your first feed or follow other players to view theirs"; ObjectID = "fhV-Hi-zFW"; */
+"fhV-Hi-zFW.text" = "هنا تحديثات مجتمعك! اتكلم كوره، ارفع اهدافك و صورك، حدث مجتمعك باخبارك الكرويه و تابع تحديثات الغير";
+
+/* Class = "UILabel"; text = "Nutmegs"; ObjectID = "FLZ-oc-cdC"; */
+"FLZ-oc-cdC.text" = "كبري";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "Fxd-FM-eKM"; */
+"Fxd-FM-eKM.normalTitle" = "ابدا تمرين";
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "GHa-6W-Pwf"; */
+"GHa-6W-Pwf.normalTitle" = "عرض الكل";
+
+/* Class = "UIButton"; normalTitle = "Post"; ObjectID = "gol-Za-35x"; */
+"gol-Za-35x.normalTitle" = "انشر";
+
+/* Class = "UILabel"; text = "Fields"; ObjectID = "gqd-K2-8xp"; */
+"gqd-K2-8xp.text" = "ملاعب";
+
+/* Class = "UILabel"; text = "Naveen"; ObjectID = "gWf-BM-aTb"; */
+"gWf-BM-aTb.text" = "Naveen";
+
+/* Class = "UILabel"; text = "Starts from"; ObjectID = "GyQ-iO-zJu"; */
+"GyQ-iO-zJu.text" = "بدا من";
+
+/* Class = "UILabel"; text = "Street 6, Dubai"; ObjectID = "GZn-Cu-g5R"; */
+"GZn-Cu-g5R.text" = "Street 6, Dubai";
+
+/* Class = "UILabel"; text = "Games"; ObjectID = "Hgl-J3-wIe"; */
+"Hgl-J3-wIe.text" = "تمارين";
+
+/* Class = "UITextField"; text = "0"; ObjectID = "hRT-cl-4e0"; */
+"hRT-cl-4e0.text" = "0";
+
+/* Class = "UILabel"; text = "Notifications"; ObjectID = "hSl-Fx-slY"; */
+"hSl-Fx-slY.text" = "الاشعارات";
+
+/* Class = "UILabel"; text = "Opponent"; ObjectID = "HuJ-An-dL5"; */
+"HuJ-An-dL5.text" = "الخصم";
+
+/* Class = "UILabel"; text = "Location"; ObjectID = "hVd-In-qOe"; */
+"hVd-In-qOe.text" = "المكان";
+
+/* Class = "UILabel"; text = "My Goals"; ObjectID = "I2l-pc-bwV"; */
+"I2l-pc-bwV.text" = "اهدافي";
+
+/* Class = "UILabel"; text = "Xavier Peralta"; ObjectID = "IGq-f7-dfk"; */
+"IGq-f7-dfk.text" = "Xavier Peralta";
+
+/* Class = "UILabel"; text = "Created"; ObjectID = "iOH-Fo-lvB"; */
+//"iOH-Fo-lvB.text" = "تماريني";
+
+"iOH-Fo-lvB.text" = "تماريني المنشأه";
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "ITx-xI-Hy0"; */
+"ITx-xI-Hy0.normalTitle" = "عرض الكل";
+
+"eHj-qi-D2W.normalTitle" = "عرض الكل";
+
+
+/* Class = "UILabel"; text = "Upload score card"; ObjectID = "JIt-Vj-zqe"; */
+"JIt-Vj-zqe.text" = "ارفع نتيجه التمرين";
+
+/* Class = "UIButton"; normalTitle = "Follow players"; ObjectID = "JSq-JK-fzJ"; */
+"JSq-JK-fzJ.normalTitle" = "تابع لاعبين";
+
+/* Class = "UILabel"; text = "Goals"; ObjectID = "jWt-Zj-hC3"; */
+"jWt-Zj-hC3.text" = "اهداف";
+
+/* Class = "UILabel"; text = "Assists"; ObjectID = "kdO-x5-LyK"; */
+"kdO-x5-LyK.text" = "صناعه";
+
+/* Class = "UILabel"; text = "Revenge Match"; ObjectID = "kJ2-HE-fpJ"; */
+"kJ2-HE-fpJ.text" = "Revenge Match";
+
+/* Class = "UILabel"; text = "People you may know"; ObjectID = "KNB-bZ-UMp"; */
+"KNB-bZ-UMp.text" = "لاعبين ممكن تعرفهم";
+
+/* Class = "UILabel"; text = "Xavier Parelta"; ObjectID = "KsL-ee-p8c"; */
+"KsL-ee-p8c.text" = "Xavier Parelta";
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "l1j-Ld-SSE"; */
+"l1j-Ld-SSE.normalTitle" = "عرض الكل";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "LiT-zu-BrX"; */
+"LiT-zu-BrX.text" = "0";
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "lsZ-Wf-GCs"; */
+"lsZ-Wf-GCs.normalTitle" = "عرض الكل";
+
+/* Class = "UILabel"; text = "FOLLOWING"; ObjectID = "LV5-lQ-FGp"; */
+"LV5-lQ-FGp.text" = "متابع";
+
+/* Class = "UILabel"; text = "Home"; ObjectID = "m2m-sH-WOB"; */
+"m2m-sH-WOB.text" = "الرئيسية";
+
+/* Class = "UILabel"; text = "Game invites"; ObjectID = "MeE-Yo-kK8"; */
+"MeE-Yo-kK8.text" = "الدعوات";
+
+/* Class = "UITabBarItem"; title = "Games"; ObjectID = "msp-W0-xv5"; */
+"msp-W0-xv5.title" = "تماريني";
+
+/* Class = "UILabel"; text = "Popular fields near you"; ObjectID = "mwG-6i-c7M"; */
+"mwG-6i-c7M.text" = "ملاعب مشهوره حولك ";
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "N2c-Jr-lD7"; */
+"N2c-Jr-lD7.normalTitle" = "عرض الكل";
+
+/* Class = "UILabel"; text = "Thomas"; ObjectID = "n2r-Ha-ynR"; */
+"n2r-Ha-ynR.text" = "Thomas";
+
+/* Class = "UISearchBar"; placeholder = "Search here"; ObjectID = "nvp-vN-Fzn"; */
+"nvp-vN-Fzn.placeholder" = "ابحث هنا";
+
+/* Class = "UILabel"; text = "Live"; ObjectID = "OBw-Ti-xcX"; */
+"OBw-Ti-xcX.text" = "بث مباشر";
+
+/* Class = "UILabel"; text = "Thomas"; ObjectID = "OG6-nZ-vDm"; */
+"OG6-nZ-vDm.text" = "Thomas";
+
+/* Class = "UIButton"; normalTitle = "Share"; ObjectID = "OhF-4s-FSK"; */
+"OhF-4s-FSK.normalTitle" = "شارك";
+
+/* Class = "UILabel"; text = "Abdul naeem stadium"; ObjectID = "or5-q9-hre"; */
+"or5-q9-hre.text" = "Abdul naeem stadium";
+
+/* Class = "UILabel"; text = "Fields"; ObjectID = "OV6-Ke-MvZ"; */
+"OV6-Ke-MvZ.text" = "ملاعب";
+
+/* Class = "UILabel"; text = "Played"; ObjectID = "oWg-Hs-xyP"; */
+//"oWg-Hs-xyP.text" = "لعبت";
+"oWg-Hs-xyP.text" = "تمارين لعبت";
+
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "P72-YU-31k"; */
+"P72-YU-31k.normalTitle" = "عرض الكل";
+
+/* Class = "UIButton"; normalTitle = "Reject"; ObjectID = "PBe-OH-tb5"; */
+"PBe-OH-tb5.normalTitle" = "رفض";
+
+/* Class = "UILabel"; text = "Player you may know"; ObjectID = "PoK-W5-DdX"; */
+"PoK-W5-DdX.text" = "لاعبين ممكن تعرفهم";
+
+/* Class = "UILabel"; text = "Player you may know"; ObjectID = "pXt-JY-5dK"; */
+"pXt-JY-5dK.text" = "لاعبين ممكن تعرفهم";
+
+/* Class = "UILabel"; text = "Enter the reason"; ObjectID = "Qcg-cZ-uQb"; */
+"Qcg-cZ-uQb.text" = "ادخل السبب";
+
+/* Class = "UILabel"; text = "Players you may know"; ObjectID = "QIG-U6-69w"; */
+"QIG-U6-69w.text" = "لاعبين ممكن تعرفهم";
+
+/* Class = "UILabel"; text = "GOALS"; ObjectID = "QrK-eK-XjV"; */
+"QrK-eK-XjV.text" = "اهداف";
+
+/* Class = "UILabel"; text = "Invites"; ObjectID = "QUx-e6-3mY"; */
+"QUx-e6-3mY.text" = "دعوات";
+
+/* Class = "UILabel"; text = "3 m"; ObjectID = "qxy-zy-yXZ"; */
+"qxy-zy-yXZ.text" = "3 د";
+
+/* Class = "UILabel"; text = "My Bookings"; ObjectID = "rhh-da-r6X"; */
+"rhh-da-r6X.text" = "حجوزاتي";
+
+/* Class = "UILabel"; text = "Popular players near you"; ObjectID = "rRO-m5-tRe"; */
+"rRO-m5-tRe.text" = "فيديوهات مقترحة";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "rvR-TK-nPa"; */
+"rvR-TK-nPa.text" = "اكتشف";
+
+/* Class = "UIButton"; normalTitle = "Post"; ObjectID = "rX6-N9-tv4"; */
+"rX6-N9-tv4.normalTitle" = "انشر";
+
+/* Class = "UIButton"; normalTitle = "Accept"; ObjectID = "Rzz-Y3-ThO"; */
+"Rzz-Y3-ThO.normalTitle" = "موافقه";
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "sA3-a7-AH3"; */
+"sA3-a7-AH3.normalTitle" = "عرض الكل";
+
+/* Class = "UILabel"; text = "No show"; ObjectID = "SAl-qs-32h"; */
+"SAl-qs-32h.text" = "لم يحضر";
+
+/* Class = "UILabel"; text = "My team"; ObjectID = "SPP-oo-kIC"; */
+"SPP-oo-kIC.text" = "فريقي";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "T7N-JE-Fcy"; */
+"T7N-JE-Fcy.text" = "اكتشف";
+
+/* Class = "UILabel"; text = "G Live"; ObjectID = "tBp-fR-h7d"; */
+"tBp-fR-h7d.text" = "قرنتا لايف";
+
+/* Class = "UILabel"; text = "Active games near you"; ObjectID = "TXa-61-vQK"; */
+"TXa-61-vQK.text" = "تمارين نشطه حولك";
+
+"67h-Zc-eok.text" = "لاعبين نشيطين حولك";
+
+/* Class = "UILabel"; text = "Revenge Match"; ObjectID = "U6m-au-woM"; */
+"U6m-au-woM.text" = "Revenge Match";
+
+/* Class = "UILabel"; text = "Games"; ObjectID = "ukY-Qi-5PR"; */
+"ukY-Qi-5PR.text" = "تمارين";
+
+/* Class = "UILabel"; text = "Players "; ObjectID = "uLU-OI-seH"; */
+"uLU-OI-seH.text" = "تقييم لاعبين";
+
+/* Class = "UILabel"; text = "556"; ObjectID = "uM7-nU-DEk"; */
+"uM7-nU-DEk.text" = "556";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "uSF-VW-rDC"; */
+"uSF-VW-rDC.normalTitle" = "الغاء";
+
+/* Class = "UIButton"; normalTitle = "Reply"; ObjectID = "VAt-XF-xAw"; */
+"VAt-XF-xAw.normalTitle" = "رد";
+
+/* Class = "UIButton"; normalTitle = "Create feed"; ObjectID = "VhE-IA-yL9"; */
+"VhE-IA-yL9.normalTitle" = "اتكلم كوره";
+
+/* Class = "UITabBarItem"; title = "Notifications"; ObjectID = "vYt-gI-Yf2"; */
+"vYt-gI-Yf2.title" = "الاشعارات";
+
+/* Class = "UILabel"; text = "Players"; ObjectID = "WGI-SQ-uUq"; */
+"WGI-SQ-uUq.text" = "تقييم لاعبين";
+
+/* Class = "UILabel"; text = "Game requests"; ObjectID = "Wq5-K6-GtA"; */
+"Wq5-K6-GtA.text" = "طلباتي للعب";
+
+/* Class = "UILabel"; text = "FOLLOWERS"; ObjectID = "WUg-8R-Tdc"; */
+"WUg-8R-Tdc.text" = "متابعين";
+
+/* Class = "UILabel"; text = "Score"; ObjectID = "X1C-96-8u3"; */
+"X1C-96-8u3.text" = "نتيجه";
+
+/* Class = "UILabel"; text = "Players"; ObjectID = "xe9-bI-pah"; */
+"xe9-bI-pah.text" = "لاعبين";
+
+/* Class = "UILabel"; text = "Requests"; ObjectID = "Xgu-a8-eUa"; */
+"Xgu-a8-eUa.text" = "طلبات";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Xke-qq-JNq"; */
+"Xke-qq-JNq.text" = "0";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "xLX-vw-24J"; */
+"xLX-vw-24J.text" = "Label";
+
+/* Class = "UILabel"; text = "125"; ObjectID = "XvW-5U-Cfa"; */
+"XvW-5U-Cfa.text" = "125";
+
+/* Class = "UILabel"; text = "22 jun · 1:00 pm"; ObjectID = "y2Z-eH-NVY"; */
+"y2Z-eH-NVY.text" = "22 jun · 1:00 م";
+
+/* Class = "UIButton"; normalTitle = "View all"; ObjectID = "y3a-zY-hIX"; */
+"y3a-zY-hIX.normalTitle" = "عرض الكل";
+
+/* Class = "UILabel"; text = "Joined"; ObjectID = "yFY-jV-2al"; */
+"yFY-jV-2al.text" = "انضم";
+
+/* Class = "UILabel"; text = "Xavier Parelta"; ObjectID = "ykK-Aj-wTD"; */
+"ykK-Aj-wTD.text" = "Xavier Parelta";
+
+/* Class = "UILabel"; text = "You have not created any game yet"; ObjectID = "yMv-l6-Kn3"; */
+"yMv-l6-Kn3.text" = "هنا عالم تمارينك‫!‬ جميع التمارين الخاصه بك تظهر هنا";
+
+/* Class = "UILabel"; text = "ads"; ObjectID = "yOh-as-aBF"; */
+"yOh-as-aBF.text" = "دعايه";
+
+/* Class = "UIButton"; normalTitle = "Invite"; ObjectID = "YXV-FZ-ryV"; */
+"YXV-FZ-ryV.normalTitle" = "دعوه";
+
+"gxT-sn-Ut0.normalTitle" = "دعوه";
+
+/* Class = "UILabel"; text = "My games"; ObjectID = "yYG-6w-y23"; */
+"yYG-6w-y23.text" = "تماريني";
+
+/* Class = "UILabel"; text = "3 m"; ObjectID = "Z3g-cA-JdB"; */
+"Z3g-cA-JdB.text" = "3 m";
+
+/* Class = "UILabel"; text = "Upcoming"; ObjectID = "ZD5-9z-JQW"; */
+"ZD5-9z-JQW.text" = "تمارين قادمه";
+
+/* Class = "UIButton"; normalTitle = "Submit scores to post this card"; ObjectID = "zta-P1-BBF"; */
+"zta-P1-BBF.normalTitle" = "ادخل النتيجه للارسال";
+
+"U3s-fc-Mbn.normalTitle" = "أضف نتيجه";
+
+"Sgo-GB-5QB.normalTitle" = "المكان";
+
+"dwq-tC-bd0.text" = "تعليقات";
+
+//workout
+"ioS-Wi-AO5.text" = "جهز نفسك";
+//Games
+"YCw-6G-rK4.text" = "تمارين";
+
+//Players
+"fQY-vX-Ebt.text" = "لاعبين";
+
+"B61-kf-eoC.text" = "ملاعب";
+
+"qxi-Ri-jc9.normalTitle" = "اتابعه";
+"6W3-xK-MAR.normalTitle" = "لك";
+
+"m0h-hZ-7yb.text" = "فريق ال";
+
+"ieD-nZ-AH2.text" = "اهداف";
+"tde-Dk-meu.text" = "صناعه";
+"HGG-B5-CAZ.text" = "كبري";
+
+"fKF-78-0ln.text" = "فريقي";
+"zgA-yb-UL4.text" = "الخصوم";
+
+
+"uWY-dE-OYa.text" = "فريق ال"; // Team of the
+"E2S-04-dmg.text" = "فريق ال";
+
+"Ypz-Tz-GXL.text" = "الخصم"; //opponents
+"LaT-7h-0yk.text" = "فريقي"; //my team
+
+"GOo-jb-es1.text" = "اهداف"; //GOALS
+"Sdn-dD-dXA.text" = "صناعه"; //ASSISTS
+"CgA-lw-KCy.text" = "كبري"; //NUTMEGS
+
+"57A-wf-KOy.text" = "الخصم"; //opponents
+"5pa-Um-wTW.text" = "فريقي"; //my team
+
+"EZe-tL-4bW.text" = "اهداف"; //GOALS
+"E5I-ZS-sci.text" = "صناعه"; //ASSISTS
+"yad-sd-WTE.text" = "كبري"; //NUTMEGS
+
+"0Jf-Ar-egB.normalTitle" = "اقرأ المزيد"; //readmore
+"WVh-fG-6bU.normalTitle" = "اقرأ المزيد"; //readmore
+"Ksz-Qx-G2U.normalTitle" = "اقرأ المزيد"; //readmore
+"34f-qF-8km.normalTitle" = "اقرأ المزيد"; //readmore
+"Mvc-jA-3s5.normalTitle" = "اقرأ المزيد"; //readmore
+
+"cgs-qo-99z.text" = "تجارب الأداء";
+"F2n-vU-mNf.text" = "اكاديميات";

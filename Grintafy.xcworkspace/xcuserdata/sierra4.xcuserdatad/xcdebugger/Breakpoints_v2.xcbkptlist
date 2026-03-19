@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.ExceptionBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            scope = "0"
+            stopOnStyle = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/ViewController/NavigationController/CustomNavigationController.swift"
+            timestampString = "522418623.064007"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "19"
+            endingLineNumber = "19"
+            landmarkName = "viewDidLoad()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/Model/VerifyMoileNoModal/FillLoginDetailsModal.swift"
+            timestampString = "522422801.735936"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "14"
+            endingLineNumber = "14"
+            landmarkName = "FillLoginDetailsModal"
+            landmarkType = "3">
+            <Locations>
+               <Location
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Grintafy.FillLoginDetailsModal.data.getter : Swift.Optional&lt;Grintafy.FilldetailData&gt;"
+                  moduleName = "Grintafy"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sierra4/Desktop/Grintafy%2022%20july/Grintafy/MVC/Model/VerifyMoileNoModal/FillLoginDetailsModal.swift"
+                  timestampString = "522422906.433229"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "14"
+                  endingLineNumber = "14"
+                  offsetFromSymbolStart = "25">
+               </Location>
+               <Location
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Grintafy.FillLoginDetailsModal.data.setter : Swift.Optional&lt;Grintafy.FilldetailData&gt;"
+                  moduleName = "Grintafy"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sierra4/Desktop/Grintafy%2022%20july/Grintafy/MVC/Model/VerifyMoileNoModal/FillLoginDetailsModal.swift"
+                  timestampString = "522422906.435524"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "14"
+                  endingLineNumber = "14"
+                  offsetFromSymbolStart = "50">
+               </Location>
+               <Location
+                  shouldBeEnabled = "No"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Grintafy.FillLoginDetailsModal.init (map : ObjectMapper.Map) -&gt; Swift.Optional&lt;Grintafy.FillLoginDetailsModal&gt;"
+                  moduleName = "Grintafy"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sierra4/Desktop/Grintafy%2022%20july/Grintafy/MVC/Model/VerifyMoileNoModal/FillLoginDetailsModal.swift"
+                  timestampString = "522422906.437836"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "14"
+                  endingLineNumber = "14"
+                  offsetFromSymbolStart = "88">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/API/APIManager.swift"
+            timestampString = "522424145.144627"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "67"
+            endingLineNumber = "67"
+            landmarkName = "request(with:completion:loader:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/ViewController/LoginAndSignup/LoginViewController.swift"
+            timestampString = "522499288.38711"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "108"
+            endingLineNumber = "108"
+            landmarkName = "btnRemeberMe(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/ViewController/SetUpProfileViewController/TechnicalSkillViewController.swift"
+            timestampString = "522503777.232716"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "45"
+            endingLineNumber = "45"
+            landmarkName = "setupUI()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/ViewController/SetUpProfileViewController/TechnicalSkillViewController.swift"
+            timestampString = "522503777.232716"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "44"
+            endingLineNumber = "44"
+            landmarkName = "setupUI()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Grintafy.TechnicalSkillViewController.setupUI () -&gt; ()"
+                  moduleName = "Grintafy"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sierra4/Desktop/Grintafy%2022%20july/Grintafy/MVC/ViewController/SetUpProfileViewController/TechnicalSkillViewController.swift"
+                  timestampString = "522506683.287177"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "44"
+                  endingLineNumber = "44"
+                  offsetFromSymbolStart = "64">
+               </Location>
+               <Location
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Grintafy.TechnicalSkillViewController.(setupUI () -&gt; ()).(closure #1)"
+                  moduleName = "Grintafy"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sierra4/Desktop/Grintafy%2022%20july/Grintafy/MVC/ViewController/SetUpProfileViewController/TechnicalSkillViewController.swift"
+                  timestampString = "522506683.289432"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "45"
+                  endingLineNumber = "45"
+                  offsetFromSymbolStart = "20">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/ViewController/SetUpProfileViewController/SetUpProfileViewController.swift"
+            timestampString = "522506681.977601"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "116"
+            endingLineNumber = "116"
+            landmarkName = "actionNext(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

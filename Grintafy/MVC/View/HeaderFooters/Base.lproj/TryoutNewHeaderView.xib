@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-book.otf">
+            <string>CircularStd-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="QUG-zv-cN4" customClass="TryoutNewHeaderView" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="441" height="81"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="QzS-Hh-BVu">
+                    <rect key="frame" x="0.0" y="0.0" width="441" height="81"/>
+                    <subviews>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="bg_create_game_detail" translatesAutoresizingMaskIntoConstraints="NO" id="b3K-Un-6TI">
+                            <rect key="frame" x="0.0" y="0.0" width="441" height="81"/>
+                        </imageView>
+                        <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="9F9-ku-lqI">
+                            <rect key="frame" x="10" y="8" width="210" height="32"/>
+                            <subviews>
+                                <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uer-Vd-vsi" customClass="AnimatableButton" customModule="IBAnimatable">
+                                    <rect key="frame" x="0.0" y="0.0" width="100" height="32"/>
+                                    <color key="backgroundColor" name="colorLightGreen"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="100" id="i8A-s9-IKg"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="14"/>
+                                    <state key="normal" title="Upcoming">
+                                        <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </state>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="4"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                            <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                            <real key="value" value="1"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="forYouAllClick:" destination="QUG-zv-cN4" eventType="touchUpInside" id="Yft-vD-KKI"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" clipsSubviews="YES" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="B1P-FG-RMj" customClass="AnimatableButton" customModule="IBAnimatable">
+                                    <rect key="frame" x="110" y="0.0" width="100" height="32"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="14"/>
+                                    <state key="normal" title="Expired">
+                                        <color key="titleColor" name="colorLightGreen"/>
+                                    </state>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="4"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                            <color key="value" name="colorLightGreen"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                            <real key="value" value="1"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="forYouAllClick:" destination="QUG-zv-cN4" eventType="touchUpInside" id="qTw-6S-mle"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="32" id="58G-ne-0kP"/>
+                            </constraints>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" red="0.050980392159999999" green="0.074509803920000006" blue="0.047058823530000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstItem="b3K-Un-6TI" firstAttribute="top" secondItem="QzS-Hh-BVu" secondAttribute="top" id="8Gi-fN-Dbz"/>
+                        <constraint firstItem="b3K-Un-6TI" firstAttribute="leading" secondItem="QzS-Hh-BVu" secondAttribute="leading" id="Dzb-eH-QAx"/>
+                        <constraint firstAttribute="trailing" secondItem="b3K-Un-6TI" secondAttribute="trailing" id="W91-vV-VTo"/>
+                        <constraint firstItem="9F9-ku-lqI" firstAttribute="leading" secondItem="QzS-Hh-BVu" secondAttribute="leading" constant="10" id="XdM-kh-r7x"/>
+                        <constraint firstItem="9F9-ku-lqI" firstAttribute="top" secondItem="QzS-Hh-BVu" secondAttribute="top" constant="8" id="boX-wW-8Mt"/>
+                        <constraint firstAttribute="bottom" secondItem="b3K-Un-6TI" secondAttribute="bottom" id="w0y-nW-QM1"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="QIz-fP-8XQ"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="QzS-Hh-BVu" firstAttribute="top" secondItem="QUG-zv-cN4" secondAttribute="top" id="DAJ-j8-mvz"/>
+                <constraint firstItem="QIz-fP-8XQ" firstAttribute="trailing" secondItem="QzS-Hh-BVu" secondAttribute="trailing" id="oEi-O9-hNb"/>
+                <constraint firstItem="QzS-Hh-BVu" firstAttribute="leading" secondItem="QIz-fP-8XQ" secondAttribute="leading" id="pI5-kg-vux"/>
+                <constraint firstAttribute="bottom" secondItem="QzS-Hh-BVu" secondAttribute="bottom" id="u6q-Ad-ZMo"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="viewMain" destination="QzS-Hh-BVu" id="wMd-Le-Ebs"/>
+                <outletCollection property="btnAllForYou" destination="uer-Vd-vsi" collectionClass="NSMutableArray" id="DfH-1C-sJc"/>
+                <outletCollection property="btnAllForYou" destination="B1P-FG-RMj" collectionClass="NSMutableArray" id="7hQ-XU-Zz9"/>
+            </connections>
+            <point key="canvasLocation" x="118.32061068702289" y="-300.35211267605638"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="B1P-FG-RMj">
+            <size key="intrinsicContentSize" width="48" height="30"/>
+        </designable>
+        <designable name="uer-Vd-vsi">
+            <size key="intrinsicContentSize" width="65" height="30"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="bg_create_game_detail" width="780" height="3252"/>
+        <namedColor name="colorLightGreen">
+            <color red="0.25882352941176473" green="0.77254901960784317" blue="0.35294117647058826" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

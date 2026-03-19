@@ -1,0 +1,107 @@
+/* Class = "UISearchBar"; placeholder = "Search here"; ObjectID = "6gr-Bd-PFw"; */
+"6gr-Bd-PFw.placeholder" = "ابحث";
+
+/* Class = "UILabel"; text = "Price  :"; ObjectID = "6MY-2S-JHI"; */
+"6MY-2S-JHI.text" = "القطه :";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "48f-g7-cPx"; */
+"48f-g7-cPx.text" = "تمرين تحدي";
+
+/* Class = "UILabel"; text = "Add all players to group"; ObjectID = "aMK-6H-rpa"; */
+"aMK-6H-rpa.text" = "أضف الكل للمجموعة";
+
+/* Class = "UILabel"; text = "Messages"; ObjectID = "bvp-K1-CVM"; */
+"bvp-K1-CVM.text" = "الرسائل";
+
+/* Class = "UIButton"; normalTitle = "Players"; ObjectID = "byR-6o-ReB"; */
+"byR-6o-ReB.normalTitle" = "لاعبين";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "cD2-V5-DGd"; */
+"cD2-V5-DGd.text" = "اكتشف";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "CNc-80-g8Y"; */
+"CNc-80-g8Y.normalTitle" = "التالي";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "eSJ-Lz-rI8"; */
+"eSJ-Lz-rI8.normalTitle" = "إلغاء";
+
+/* Class = "UILabel"; text = "Group info"; ObjectID = "fqm-cL-sNa"; */
+"fqm-cL-sNa.text" = "معلومات المجموعة";
+
+/* Class = "UILabel"; text = "Create a group"; ObjectID = "FRR-dt-brx"; */
+"FRR-dt-brx.text" = "أنشئ مجموعة";
+
+/* Class = "UILabel"; text = "Created on --"; ObjectID = "G4j-fi-OO7"; */
+"G4j-fi-OO7.text" = "أنشات في --";
+
+/* Class = "UIButton"; normalTitle = "Delete group"; ObjectID = "gDU-1K-ofn"; */
+"gDU-1K-ofn.normalTitle" = "امسح المجموعة";
+
+/* Class = "UIButton"; normalTitle = "Players"; ObjectID = "gpd-X8-BfW"; */
+"gpd-X8-BfW.normalTitle" = "لاعبين";
+
+/* Class = "UILabel"; text = "Add all players"; ObjectID = "hmH-GR-rMu"; */
+"hmH-GR-rMu.text" = "أضف الكل";
+
+/* Class = "UIButton"; normalTitle = "Add players"; ObjectID = "Hul-6O-jSf"; */
+"Hul-6O-jSf.normalTitle" = "ضيف لاعبين";
+
+/* Class = "UILabel"; text = "Players"; ObjectID = "Isf-2L-B9f"; */
+"Isf-2L-B9f.text" = "لاعبين";
+
+/* Class = "UILabel"; text = "Preview"; ObjectID = "KnY-Lx-aFp"; */
+"KnY-Lx-aFp.text" = "عرض";
+
+/* Class = "UIButton"; normalTitle = "Groups"; ObjectID = "Mgl-lx-F9X"; */
+"Mgl-lx-F9X.normalTitle" = "المجموعات";
+
+/* Class = "UIButton"; normalTitle = "Leave group"; ObjectID = "mmf-E7-rhk"; */
+"mmf-E7-rhk.normalTitle" = "غادر المجموعة";
+
+/* Class = "UIButton"; normalTitle = "Follow"; ObjectID = "MZP-o0-LWo"; */
+"MZP-o0-LWo.normalTitle" = "تابع";
+
+/* Class = "UIButton"; normalTitle = "Add all"; ObjectID = "o8X-Z4-pAp"; */
+"o8X-Z4-pAp.normalTitle" = "أضف الكل";
+
+/* Class = "UILabel"; text = "Previous Games Chat"; ObjectID = "OgN-qn-oAf"; */
+"OgN-qn-oAf.text" = "التمارين السابقة";
+
+/* Class = "UIButton"; normalTitle = "Invite"; ObjectID = "Oyw-xX-LtC"; */
+"Oyw-xX-LtC.normalTitle" = "ادعو";
+
+/* Class = "UIButton"; normalTitle = "+ Add a group picture"; ObjectID = "QWP-pK-7Jl"; */
+"QWP-pK-7Jl.normalTitle" = "+ أضف صورة للمجموعة";
+
+/* Class = "UITextField"; placeholder = "Enter group name"; ObjectID = "rIm-ZW-pV3"; */
+"rIm-ZW-pV3.placeholder" = "أدخل اسم المجموعة";
+
+/* Class = "UILabel"; text = "What are you looking for ? "; ObjectID = "RP0-ag-63k"; */
+"RP0-ag-63k.text" = "ايش حابب تكتشف؟";
+
+/* Class = "UILabel"; text = "Goals"; ObjectID = "SMl-6j-Aek"; */
+"SMl-6j-Aek.text" = "اهداف";
+
+/* Class = "UIButton"; normalTitle = "Edit info"; ObjectID = "txL-bp-pZ5"; */
+"txL-bp-pZ5.normalTitle" = "تعديل";
+
+/* Class = "UIButton"; normalTitle = "Done"; ObjectID = "wLq-Yr-Uda"; */
+"wLq-Yr-Uda.normalTitle" = "تم";
+
+/* Class = "UITabBarItem"; title = "Messages"; ObjectID = "XsM-0o-3bB"; */
+"XsM-0o-3bB.title" = "رسائل";
+
+/* Class = "UIButton"; normalTitle = "Player from past games"; ObjectID = "ZH1-eM-cG8"; */
+"ZH1-eM-cG8.normalTitle" = "لاعبين من اخر تمارين";
+
+/* Class = "UILabel"; text = "Add people to your group"; ObjectID = "zlf-W0-pYe"; */
+"zlf-W0-pYe.text" = "ضيف لاعبين للمجموعة";
+
+//Only admin is allowed to messsage
+"FfA-FG-yYB.text" = "يسمح للمسؤول فقط بإرسال الرسائل";
+
+"Fly-KQ-mL5.normalTitle" = "الكل";
+
+"TZM-GG-zaO.normalTitle" = "غير مقروءة";
+
+"2fe-vn-LIL.text" = "العنوان";

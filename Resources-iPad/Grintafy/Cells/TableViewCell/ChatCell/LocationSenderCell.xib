@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.iPad.XIB" version="3.0" toolsVersion="14490.70" targetRuntime="iOS.CocoaTouch" variant="6xAndEarlier" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14490.49"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" semanticContentAttribute="forceLeftToRight" selectionStyle="none" indentationWidth="10" reuseIdentifier="locationSenderCell" rowHeight="195" id="dYd-3a-Lzg" customClass="LocationSenderCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="195"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" semanticContentAttribute="forceLeftToRight" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="dYd-3a-Lzg" id="jMF-iS-6S0">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="194"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" semanticContentAttribute="forceLeftToRight" translatesAutoresizingMaskIntoConstraints="NO" id="haF-T3-MQX">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="26"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="751" text="Today" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="a4D-du-XE4">
+                                <rect key="frame" x="16" y="8" width="288" height="18"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                <fontDescription key="fontDescription" name="Campton-Light" family="Campton" pointSize="14"/>
+                                <color key="textColor" red="0.62" green="0.62" blue="0.62" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="a4D-du-XE4" secondAttribute="trailing" constant="16" id="BMR-sY-fR5"/>
+                            <constraint firstItem="a4D-du-XE4" firstAttribute="top" secondItem="haF-T3-MQX" secondAttribute="top" constant="8" id="DkU-du-L4W"/>
+                            <constraint firstAttribute="bottom" secondItem="a4D-du-XE4" secondAttribute="bottom" id="HSt-0r-1j5"/>
+                            <constraint firstAttribute="height" constant="26" id="ItX-hY-Qa9"/>
+                            <constraint firstItem="a4D-du-XE4" firstAttribute="leading" secondItem="haF-T3-MQX" secondAttribute="leading" constant="16" id="eoi-k9-itS"/>
+                        </constraints>
+                    </view>
+                    <view contentMode="scaleToFill" semanticContentAttribute="forceLeftToRight" translatesAutoresizingMaskIntoConstraints="NO" id="gNx-y3-kiF" customClass="AnimatableView" customModule="IBAnimatable">
+                        <rect key="frame" x="119" y="34" width="185" height="156"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Dik-2X-MMG">
+                                <rect key="frame" x="4" y="4" width="177" height="118"/>
+                                <color key="backgroundColor" red="0.1215686275" green="0.12941176469999999" blue="0.14117647059999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="6"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <view contentMode="scaleToFill" semanticContentAttribute="forceLeftToRight" verticalHuggingPriority="1000" verticalCompressionResistancePriority="999" translatesAutoresizingMaskIntoConstraints="NO" id="d6e-7W-joh">
+                                <rect key="frame" x="0.0" y="126" width="185" height="26"/>
+                                <subviews>
+                                    <label opaque="NO" contentMode="left" semanticContentAttribute="forceLeftToRight" horizontalHuggingPriority="251" verticalHuggingPriority="1000" verticalCompressionResistancePriority="1000" text="12:20 pm" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9td-f7-isd" customClass="SRCopyableLabel" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="119" y="2" width="51" height="22"/>
+                                        <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                        <color key="textColor" white="0.0" alpha="0.49539811639999998" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" semanticContentAttribute="forceLeftToRight" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_clock" translatesAutoresizingMaskIntoConstraints="NO" id="NhC-OW-s8z">
+                                        <rect key="frame" x="174" y="12" width="1" height="1"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                <constraints>
+                                    <constraint firstAttribute="right" secondItem="NhC-OW-s8z" secondAttribute="right" constant="10" id="0bA-pO-FoE"/>
+                                    <constraint firstItem="NhC-OW-s8z" firstAttribute="left" secondItem="9td-f7-isd" secondAttribute="right" constant="4" id="KCK-cN-DDb"/>
+                                    <constraint firstAttribute="bottom" secondItem="9td-f7-isd" secondAttribute="bottom" constant="2" id="Va9-iw-p8j"/>
+                                    <constraint firstItem="9td-f7-isd" firstAttribute="top" secondItem="d6e-7W-joh" secondAttribute="top" constant="2" id="cvh-7h-YFf"/>
+                                    <constraint firstItem="9td-f7-isd" firstAttribute="left" relation="greaterThanOrEqual" secondItem="d6e-7W-joh" secondAttribute="left" id="lXf-Uh-0JF"/>
+                                    <constraint firstItem="NhC-OW-s8z" firstAttribute="centerY" secondItem="9td-f7-isd" secondAttribute="centerY" id="pn0-Qu-DrS"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" red="0.85882352939999995" green="0.98039215690000003" blue="0.75686274509999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Dik-2X-MMG" firstAttribute="width" secondItem="Dik-2X-MMG" secondAttribute="height" multiplier="1.5:1" id="3dT-yA-9Ni"/>
+                            <constraint firstItem="Dik-2X-MMG" firstAttribute="leading" secondItem="gNx-y3-kiF" secondAttribute="leading" constant="4" id="ABd-7u-nb8"/>
+                            <constraint firstItem="d6e-7W-joh" firstAttribute="left" secondItem="gNx-y3-kiF" secondAttribute="left" id="FjT-Am-L0a"/>
+                            <constraint firstItem="Dik-2X-MMG" firstAttribute="top" secondItem="gNx-y3-kiF" secondAttribute="top" constant="4" id="KVZ-HI-2WZ"/>
+                            <constraint firstItem="d6e-7W-joh" firstAttribute="top" secondItem="Dik-2X-MMG" secondAttribute="bottom" constant="4" id="R18-hE-oKp"/>
+                            <constraint firstAttribute="right" secondItem="d6e-7W-joh" secondAttribute="right" id="du7-Zf-8Mh"/>
+                            <constraint firstAttribute="trailing" secondItem="Dik-2X-MMG" secondAttribute="trailing" constant="4" id="fMm-Gj-DZm"/>
+                            <constraint firstAttribute="bottom" secondItem="d6e-7W-joh" secondAttribute="bottom" constant="4" id="yvG-Aa-gYC"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="_cornerSides" value="topLeft, bottomRight , bottomLeft"/>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="12"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="0.93333333330000001" green="0.93333333330000001" blue="0.93333333330000001" alpha="1" colorSpace="calibratedRGB"/>
+                <constraints>
+                    <constraint firstAttribute="right" secondItem="haF-T3-MQX" secondAttribute="right" id="5b3-zz-9g2"/>
+                    <constraint firstItem="gNx-y3-kiF" firstAttribute="top" secondItem="haF-T3-MQX" secondAttribute="bottom" constant="8" id="Fjp-nE-C4h"/>
+                    <constraint firstAttribute="right" secondItem="gNx-y3-kiF" secondAttribute="right" constant="16" id="exo-HU-8OW"/>
+                    <constraint firstItem="gNx-y3-kiF" firstAttribute="left" relation="greaterThanOrEqual" secondItem="jMF-iS-6S0" secondAttribute="left" constant="24" id="jdP-b9-9pn"/>
+                    <constraint firstItem="haF-T3-MQX" firstAttribute="top" secondItem="jMF-iS-6S0" secondAttribute="top" id="n5G-HQ-Ok9"/>
+                    <constraint firstItem="gNx-y3-kiF" firstAttribute="width" secondItem="jMF-iS-6S0" secondAttribute="width" multiplier="0.578" id="unr-WI-EaD"/>
+                    <constraint firstItem="haF-T3-MQX" firstAttribute="left" secondItem="jMF-iS-6S0" secondAttribute="left" id="vKR-nT-6CZ"/>
+                    <constraint firstAttribute="bottom" secondItem="gNx-y3-kiF" secondAttribute="bottom" constant="4" id="xqG-Vy-6fH"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" red="0.93333333330000001" green="0.93333333330000001" blue="0.93333333330000001" alpha="1" colorSpace="calibratedRGB"/>
+            <connections>
+                <outlet property="chatTimeViewHeightConstraint" destination="ItX-hY-Qa9" id="Bfv-XU-a4z"/>
+                <outlet property="imgSentStatus" destination="NhC-OW-s8z" id="u1M-rc-kHJ"/>
+                <outlet property="imgView" destination="Dik-2X-MMG" id="gh8-lN-AN7"/>
+                <outlet property="lblChatDate" destination="a4D-du-XE4" id="PuT-wr-WVW"/>
+                <outlet property="lblMessageTime" destination="9td-f7-isd" id="lnS-cz-src"/>
+                <outlet property="subViewChatBubble" destination="gNx-y3-kiF" id="oOu-M1-xHn"/>
+            </connections>
+            <point key="canvasLocation" x="36.799999999999997" y="62.518740629685162"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ic_clock" width="14" height="14"/>
+    </resources>
+</document>

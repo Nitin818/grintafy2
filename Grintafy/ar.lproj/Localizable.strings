@@ -1,0 +1,3075 @@
+
+"Pay Online" = "الدفع الإلكتروني";
+/* (No Comment) */
+"*Game chats will automatically disappear after 24 hr" = "*  محادثات التمرين ستختفي بعد 24 ساعه من بعد إنتهاء التمرين";
+
+/* (No Comment) */
+"Accept" = "أوافق";
+
+/* (No Comment) */
+"Add" = "أضف";
+
+/* (No Comment) */
+"AddAComment" = "أكتب رسالتك هنا‫...‬";
+
+/* (No Comment) */
+"Added" = "تم الإضافه";
+
+/* (No Comment) */
+"Age" = "العمر";
+
+/* (No Comment) */
+"alert.agreeTermsConditions" = "يرجى الموافقة على الشروط والأحكام";
+
+/* (No Comment) */
+"alert.blockUser" = "هل أنت متأكد من حظر هذا اللاعب؟";
+
+/* (No Comment) */
+"alert.BookingBefore24Hrs" = "لا يمكن الدفع كاش في حالة حجز فترة أقرب من ٢٤ ساعه";
+
+/* (No Comment) */
+"alert.cameraPermission" = "الرجاء تمكين إذن الكاميرا من الإعدادات";
+
+/* (No Comment) */
+"alert.cancelGameEvent" = "هل تريد بالتأكيد إلغاء حدث التمرين هذا؟";
+
+/* (No Comment) */
+"alert.cashPayment" = "عندك ٢٤ ساعه لدفع مبلغ الحجز للحارس أو صاحب الملعب ، سيتم إلغاء حجزك تلقائيا في حال لم يتم دفع المبلغ في الوقت المحدد";
+
+/* (No Comment) */
+"alert.chooseContryFirst" = "الرجاء إختيار الدولة أولا";
+
+/* (No Comment) */
+"alert.chooseCountryCode" = "الرجاء إختيار رمز البلد";
+
+/* (No Comment) */
+"alert.chooseCoverPhoto" = "إضافة صورة شخصية";
+
+/* (No Comment) */
+"alert.choosePlayersNeeded" = "الرجاء إدخال عدد اللاعبين المطلوب";
+
+/* (No Comment) */
+"alert.deviceDoesnotSupprtEmail" = "تعذر إرسال بريد إلكتروني. يرجى التحقق من تهيئة البريد الإلكتروني وإعادة المحاولة";
+
+/* (No Comment) */
+"alert.downPaymentAmount" = "دفع العربون يضمن لك حجزك، تقدر تدفع باقي المبلغ في الملعب. الرجاء ملاحظة أنه في حالة عدم الحضور أو الإلغاء ، ممكن إسمك يندرج تحت القائمه السوداء الي راح تمنعك من الحجز في الملعب مرة اخرى";
+
+/* (No Comment) */
+"alert.enter5DigitCode" = "الرجاء إدخال الرمز المكون من 6 أرقام";
+
+/* (No Comment) */
+"alert.enterBio" = "الرجاء إدخال معلومات عنك كلاعب";
+
+/* (No Comment) */
+"alert.enterCity" = "الرجاء إدخال مدينتك";
+
+"alert.enterCountry" = "الرجاء إختر بلد";
+
+
+/* (No Comment) */
+"alert.enterDescription" = "أكتب عن تجربة الأداء";
+
+/* (No Comment) */
+"alert.enterDOB" = "الرجاء إدخال تاريخ الميلاد";
+
+/* (No Comment) */
+"alert.enterEmail" = "الرجاء إدخال البريد الإكتروني";
+
+/* (No Comment) */
+"alert.enterFullName" = "الرجاء إدخال الإسم كاملا";
+
+/* (No Comment) */
+"alert.enterGameDuration" = "الرجاء إدخال المدة ";
+
+/* (No Comment) */
+"alert.enterNationality" = "الرجاء إختيار الجنسية";
+
+/* (No Comment) */
+"alert.enterNewPassword" = "الرجاء إدخال كلمة المرور الجديدة";
+
+/* (No Comment) */
+"alert.enterOldPassword" = "الرجاء إدخال كلمة المرور القديمة";
+
+/* (No Comment) */
+"alert.enterPassword" = "الرجاء إدخال كلمه السر";
+
+/* (No Comment) */
+"alert.enterPhoneNumber" = "الرجاء إدخال رقم الجوال";
+
+/* (No Comment) */
+"alert.enterPlayerPosition" = "الرجاء إختيار مركز اللاعب";
+
+/* (No Comment) */
+"alert.enterPrice" = "الرجاء إدخال المبلغ";
+
+/* (No Comment) */
+"alert.enterPrimaryPosition" = "الرجاء إدخال المركز الأساسي";
+
+/* (No Comment) */
+"alert.enterSecondaryPosition" = "الرجاء إدخال المركز الثانوي";
+
+/* (No Comment) */
+"alert.enterState" = "الرجاء إختيار منطقتك";
+
+/* (No Comment) */
+"alert.enterTitle" = "الرجاء إدخال العنوان";
+
+/* (No Comment) */
+"alert.enterUserName" = "الرجاء إدخال إسم المستخدم";
+
+/* (No Comment) */
+"alert.enterValidEmail" = "أدخل الإيميل الصحيح";
+
+/* (No Comment) */
+"alert.enterValidPhoneNumber" = "الرجاء إدخال رقم جوال صحيح";
+
+/* (No Comment) */
+"alert.enterValidUserName" = "أدخل إسم مستخدم صحيح";
+
+/* (No Comment) */
+"alert.forceUpdate" = "يوجد تحديث للطبيق، الرجاء التحديث للإستمتاع بالمميزات الجديدة";
+
+/* (No Comment) */
+"alert.ImageOrVideoUpload" = "تقدر ترفع فيديو أو صورة في وقت واحد ";
+
+/* (No Comment) */
+"alert.lengthMustBeAtleast6Digit" = "كلمه المرور لابد أن تكون من ٦ أحرف أو أرقام على الأقل";
+
+/* (No Comment) */
+"alert.maxLimitReached" = "تم الوصول إلى الحد الأقصى";
+
+/* (No Comment) */
+"alert.newAndConfirmedPasswordDonotMatch" = "كلمة المرور المدخلة غير مطابقة";
+
+/* (No Comment) */
+"alert.newVerificationCodeSent" = "تم إرسال رمز التحقق الجديد";
+
+/* (No Comment) */
+"alert.noDataAvailable" = "لا يوجد بيانات";
+
+/* (No Comment) */
+"alert.normalUpdate" = "يوجد تحديث جديد للتطبيق بمميزات إضافيه، هل تود التحديث الان؟";
+
+/* (No Comment) */
+"alert.passwordLength" = "الرجاء إدخال كلمة سر مكونه من ٦ رموز على الاقل";
+
+/* (No Comment) */
+"alert.passwordUpdated" = "تم تغيير كلمة المرور";
+
+/* (No Comment) */
+"alert.payFullAmount" = "أفضل طريقة للحجز! عندك كامل الصلاحية من إلغاء الحجز و الحصول على المبلغ كامل إذا تم الإلغاء قبل ٤٨ من وقت الحجز، راح يرجعلك ٥٠٪ من المبلغ اذا تم إلغاء قبل ٢٤ ساعه و راح تخسر المبلغ إذا تم إلغاء قبل التمرين بساعات قليلة.";
+
+/* (No Comment) */
+"alert.payOnSite" = "حجزك غير مؤكد حتى تتم الموافقة من صاحب الملعب على طلب دفعك وقت التمرين";
+
+/* (No Comment) */
+"alert.phoneNumberIsNumeric" = "لابد من إدخال أرقام فقط في رقم الجوال";
+
+/* (No Comment) */
+"alert.photoPermission" = "الرجاء تمكين إذن الصور من الإعدادات";
+
+/* (No Comment) */
+"alert.pleaseConfirmYourPassword" = "الرجاء تأكيد كلمة المرور";
+
+/* (No Comment) */
+"alert.PrimarySecondaryPositionCanNotBeSame" = "مركزك الأساسي و الثانوي لازم يكونو مختلفين";
+
+/* (No Comment) */
+"alert.profileUpdated" = "تم تحديث ملفك الرياضي";
+
+/* (No Comment) */
+"alert.PromoApplied" = "تم تطبيق كودالخصم بنجاح";
+
+/* (No Comment) */
+"alert.selectDate&Slot" = "الرجاء اختيار اليوم و الوقت";
+
+/* (No Comment) */
+"alert.sessionExpired" = "قام شخص آخر بتسجيل الدخول بإستخدام بياناتك، الرجاء تسجيل الدخول مرة أخرى للمتابعة";
+
+/* (No Comment) */
+"alert.StandByMsg" = "قائمة التمرين أكتملت، حابب تسجل قي قائمة الإنتظار؟";
+
+/* (No Comment) */
+"alert.sureToDeleteItem" = "متأكد من الحذف؟";
+
+/* (No Comment) */
+"alert.sureToUnfollow" = "متأكد من إلغاء المتابعة؟";
+
+/* (No Comment) */
+"alert.TurnOnCameraPermission" = "التطبيق لايملك صلاحية تشغيل الكاميرا، الرجاء الدخول للإعدادات وإعطاء الصلاحية للتطبيق";
+
+/* (No Comment) */
+"alert.TurnOnGallaryPermission" = "التطبيق لايملك صلاحية عرض صورك، الرجاء الدخول للإعدادات و إعطاء الصلاحية للتطبيق.";
+
+/* Localizable.strings
+ Grintafy
+ 
+ Created by Aseem 14 on 28/07/17.
+ Copyright © 2017 com.example. All rights reserved. */
+"alert.TurnOnLocationPermission" = "التطبيق لايملك صلاحية معرفة موقعك، الرجاء الدخول للإعدادات وإعطاء الصلاحية للتطبيق.";
+
+/* (No Comment) */
+"alert.unBlockUser" = "هل أنت متأكد من إلغاء حظر هذا اللاعب؟";
+
+/* (No Comment) */
+"alert.withdrawGame" = "متأكد من الإعتذار عن التمرين؟";
+
+/* (No Comment) */
+"alert.withdrawGameAsStandBy" = "متأكد من الإعتذار عن التسجيل في قائمة الإنتظار؟";
+
+/* (No Comment) */
+"alertCancelBooking" = "متأكد تبغى تلغي حجزك؟";
+
+/* (No Comment) */
+"alertHelpSuceess" = "شكرا لتواصلك معنا، سيتم مراجعة الرسالة و الرد بأقرب وقت‫.";
+
+/* (No Comment) */
+"alertReportSuceess" = "تم إرسال مشكلتك";
+
+/* (No Comment) */
+"alertTitle.alert" = "تنبيه";
+
+/* (No Comment) */
+"alertTitle.cancel" = "لا";
+//"إلغاء";
+
+/* (No Comment) */
+"alertTitle.enableCameraAccess" = "تمكين الدخول إلى الكاميرا";
+
+/* (No Comment) */
+"alertTitle.enablePhotosAccess" = "تمكين الدخول إلى الصور";
+
+/* (No Comment) */
+"alertTitle.error" = "خطأ";
+
+/* (No Comment) */
+"alertTitle.login" = "تم تسجيل الدخول بنجاح";
+
+/* (No Comment) */
+"alertTitle.logout" = "تسجيل خروج";
+
+/* (No Comment) */
+"alertTitle.ok" = "نعم";
+
+/* (No Comment) */
+"alertTitle.oops" = "تنبيه";
+//"حدث خطأ ما";
+
+/* (No Comment) */
+"alertTitle.PhoneNoEnglish" = "الرجاء الإدخال بالأرقام الإنجليزية";
+
+/* (No Comment) */
+"alertTitle.success" = "نجاح";
+
+/* (No Comment) */
+"alertTitle.sureToLogout" = "هل أنت متأكد من تسجيل الخروج من التطبيق؟";
+
+/* (No Comment) */
+"All" = "الكل";
+
+/* (No Comment) */
+"AllowMicrophoneAccess" = "الرجاء الموافقة على إستخدام المايك";
+
+/* (No Comment) */
+"AppLinkWillBeHere" = "رابط البرنامج هنا";
+
+/* (No Comment) */
+"Approved" = "أوافق";
+
+/* (No Comment) */
+"Are you sure you want to delete this chat?" = "هل أنت متأكد من حذف المحادثه؟ ";
+
+/* (No Comment) */
+"Are you sure you want to delete this group?" = "هل أنت متأكد من حذف المجموعة ؟  في حال الحذف سيتم حذف المجموعة من باقي اللاعبين";
+
+/* (No Comment) */
+"Are you sure you want to leave this group?" = "هل انت متأكد من مغادرة المجموعة ؟";
+
+/* (No Comment) */
+"AreYouSureToCancelRequset" = "متأكد من إلغاء الدعوة؟";
+
+/* (No Comment) */
+"MultipleUninviteRequest" = "هل أنت متأكد من إلغاء";
+
+/* (No Comment) */
+"MultipleUninviteExtended" = "دعوات ؟";
+
+/* (No Comment) */
+"AreYouSureToCancelTheBooking" = "متأكد تبغى تلغي الحجز؟";
+
+/* (No Comment) */
+"AreYouSureYouWantToLinkThisGame?" = "متأكد تبغى تربط التمرين؟";
+
+/* (No Comment) */
+"Arrays.bookingType.oneTime" = "مرة واحدة";
+
+/* (No Comment) */
+"Arrays.bookingType.recurrent" = "متكررة";
+
+/* (No Comment) */
+"Arrays.repetitionPeriod.monthly" = "شهري";
+
+/* (No Comment) */
+"Arrays.repetitionPeriod.weekly" = "أسبوعي";
+
+/* (No Comment) */
+"Audio" = "صوت";
+
+/* (No Comment) */
+"BIOText" = "مستخدم جديد للتطبيق، حستخدمه للحجز. العب. أتكلم كورة!";
+
+/* (No Comment) */
+"Blocked_User" = "مستخدمين محجوبين";
+
+/* (No Comment) */
+"blocked_Users" = "الحسابات المحظورة";
+
+"disable_nearby_game_notifications" = "إيقاف تنبيهات التمارين لخاصية القريبين منك.";
+
+"enable_nearby_game_notifications" = "تفعيل تنبيهات التمارين لخاصية القريبين منك.";
+
+"change_nearby_game_notifications" = "تنبيهات التمارين لخاصية القريبين منك";
+
+"change_app_mode" = "شاشة العرض";
+
+"receive_nearby_game_notifications" = "تفعيل تنبيهات التمارين لخاصية القريبين منك";
+
+/* (No Comment) */
+"BlockedByOtherMessage" = "تم حظرك من مراسلة هذا المستخدم";
+
+/* (No Comment) */
+"BlockMessage" = "لا تستطيع الإرسال  لقد قمت بحظر هذا اللاعب";
+
+/* (No Comment) */
+"bookingConfirmPopUp" = "تم إرسال طلب اللعب لمنظم التمرين ,سيتم الرد على طلبك قريبا";
+
+/* (No Comment) */
+"Both" = "الكل";
+
+/* (No Comment) */
+"btnTitle.WithDrawFromStandBy" = "أعتذر من قائمة الإنتظار";
+
+/* (No Comment) */
+"buttonTitle.bookAField" = "أحجز ملعب";
+
+/* (No Comment) */
+"buttonTitle.bookSAR" = "حجز ريال";
+
+/* (No Comment) */
+"buttonTitle.camera" = "كاميرا";
+
+/* (No Comment) */
+"buttonTitle.cancel" = "الغاء";
+
+"Cancel" = "إلغاء";
+
+/* (No Comment) */
+"buttonTitle.delete" = "حذف";
+
+/* (No Comment) */
+"buttonTitle.done" = "نعم";
+
+/* (No Comment) */
+"buttonTitle.Finish" = "إنهاء";
+
+/* (No Comment) */
+"buttonTitle.invite" = "ادعو";
+
+/* (No Comment) */
+"buttonTitle.needAction" = "يلزم إتخاذ إجراء";
+
+/* (No Comment) */
+"buttonTitle.next" = "التالي";
+
+/* (No Comment) */
+"buttonTitle.noReviews" = "لا يوجد تقييم";
+
+/* (No Comment) */
+"buttonTitle.ok" = "اوكي";
+
+/* (No Comment) */
+"buttonTitle.pickUpGame" = "إبدا تمرين";
+
+/* (No Comment) */
+"buttonTitle.postFeed" = "شارك محتوى";
+
+/* (No Comment) */
+"buttonTitle.rate" = "قيم";
+
+/* (No Comment) */
+"buttonTitle.rejected" = "رفض";
+
+/* (No Comment) */
+"buttonTitle.reviews" = "التقييم";
+
+/* (No Comment) */
+"buttonTitle.selectBookingDates" = "إختر تاريخ الحجز";
+
+/* (No Comment) */
+"buttonTitle.settings" = "الإعدادات";
+
+/* (No Comment) */
+"buttonTitle.Skip" = "تخطى";
+
+/* (No Comment) */
+"buttonTitle.submit" = "ارسال";
+
+/* (No Comment) */
+"buttonTitle.unfollow" = "إلغاء المتابعة";
+
+/* (No Comment) */
+"buttonTitle.viewAll" = "عرض الكل";
+
+/* (No Comment) */
+"Camera" = "كاميرا";
+
+/* (No Comment) */
+"Cancel Event" = "ألغي التمرين";
+
+/* (No Comment) */
+"cancel_booking" = "ألغي الحجز";
+
+/* (No Comment) */
+"CancelBookingTerms" = "قروب التمرين أفضل طريقة للحجز! عندك كامل الصلاحيات من إلغاء الحجز و الحصول على المبلغ كامل إذا تم الإلغاء قبل ٤٨ من وقت الحجز، راح يرجعلك ٥٠٪ من المبلغ اذا تم الإلغاء قبل ٢٤ ساعه و راح تخسر المبلغ اذا تم الإلغاء قبل التمرين بساعات قليلة.";
+
+/* (No Comment) */
+"change_language" = "لغة التطبيق";
+
+/* (No Comment) */
+"change_password" = "غير كلمة المرور";
+
+/* (No Comment) */
+"Chat group" = "قروب التمرين";
+
+/* (No Comment) */
+"CheckOutThisField" = "شوف تفاصيل الملعب";
+
+/* (No Comment) */
+"ChooseDate" = "إختر التاريخ";
+
+/* (No Comment) */
+"chooseLocationOptionsTitle.BookAField" = "أحجز عن طريق التطبيق";
+
+/* (No Comment) */
+"chooseLocationOptionsTitle.MyBookings" = "حجوزاتي السابقة";
+
+/* (No Comment) */
+"chooseLocationOptionsTitle.PickANewLocation" = "ملعب أو حجز خارج التطبيق";
+
+/* (No Comment) */
+"Comments" = "تعليق";
+
+/* (No Comment) */
+"Competitive" = "تحدي";
+
+/* (No Comment) */
+"Confirm" = "الرجاء التأكيد";
+"ConfirmAccount" = "تأكيد";
+"Didn’t receive the code?" = "لم يصل رمز التفعيل ؟";
+"Resend" = "ثانية";
+
+/* (No Comment) */
+"Confirm and add grinta live (SAR %@)" = "تأكيد طلب قرنتا لايف للتمرين لايف (SAR %@)";
+
+/* (No Comment) */
+"ConfirmCashBooking" = "أكد الحجز بالدفع كاش";
+
+/* (No Comment) */
+"Contact us" = "تواصل معنا";
+
+/* (No Comment) */
+"Promo code copied." = "تم نسخ الرمز";
+"Copied to clipboard" = "تم نسخ الرمز";
+
+/* (No Comment) */
+"Created" = "التمارين المنشأة";
+//"Created" = "تماريني المنشأة";
+/* (No Comment) */
+"Created on" = "أنشات في";
+
+/* (No Comment) */
+"created_game_placeholder" = "هنا عالم تمارينك‫!‬ جميع التمارين الخاصه بك تظهر هنا";
+
+/* (No Comment) */
+"Date" = "التاريخ";
+
+/* (No Comment) */
+"Dates" = "التواريخ";
+
+/* (No Comment) */
+"day" = "يوم";
+
+/* (No Comment) */
+"defaultBIOText" = "مستخدم جديد للتطبيق، حستخدمه للحجز. ألعب. أتكلم كوره!";
+
+/* (No Comment) */
+"Delete Chat" = "مسح المحادثة";
+
+/* (No Comment) */
+//"DeletePost" = حذف المشاركة";
+
+
+"DeletePost" = "حذف المحتوى";
+
+/* (No Comment) */
+"Detail" = "التفاصيل";
+
+///* (No Comment) */
+//"Discount" = "التخفيض";
+
+/* (No Comment) */
+"Distance:" = "المسافة :";
+
+/* (No Comment) */
+"Do you want to remove" = "هل تريد إزالة";
+
+/* (No Comment) */
+"Do you want to send notification to joined players?" = "حابب ترسل إشعار للعيبه ؟";
+
+/* (No Comment) */
+"Duration:" = "مدة التمرين :";
+
+/* (No Comment) */
+"Edit Game" = "عدل التمرين";
+
+/* (No Comment) */
+"Edit group info" = "تعديل";
+
+/* (No Comment) */
+"edit_profile" = "تعديل الملف الرياضي";
+
+/* (No Comment) */
+"EnterDescription" = "اكتب وصف للمشكلة";
+
+/* (No Comment) */
+"EventHasBeenCancelled" = "تم إلغاء التمرين ";
+
+/* (No Comment) */
+"field_details" = "معلومات الملعب";
+
+/* (No Comment) */
+"filersDiscoverGame.ageGroup" = "الفئه العمريه";
+
+/* (No Comment) */
+"filersDiscoverGame.distance" = "المسافة";
+
+/* (No Comment) */
+"filersDiscoverGame.gameType" = "نوع التمرين";
+
+/* (No Comment) */
+"filersDiscoverGame.matchType" = "نوع التمرين";
+
+/* (No Comment) */
+"filersDiscoverGame.priceRange" = "السعر";
+
+/* (No Comment) */
+"filterRangeDiscoverGame.0km10000KM" = "0 كم - 10000كم";
+
+/* (No Comment) */
+"filterRangeDiscoverGame.matchType" = "نوع التمرين";
+
+/* (No Comment) */
+"filterRangeDiscoverGame.SAR0SAR1000" = "ريال 0 - ريال 1000";
+
+/* (No Comment) */
+"filters.all" = "الكل";
+
+/* (No Comment) */
+"filters.grass" = "عشب طبيعي";
+
+/* (No Comment) */
+"filters.sauna" = "ساونا";
+
+/* (No Comment) */
+"filters.swimmingPool" = "مسبح";
+
+/* (No Comment) */
+"filters.turf" = "عشب صناعي";
+
+/* (No Comment) */
+"FilterTitle.ageGroup" = "الفئه العمريه";
+
+"Number of ratings" = "عدد التقييم";
+
+/* (No Comment) */
+"FilterTitle.chooseMatchType" = "نوع التمرين";
+
+/* (No Comment) */
+"FilterTitle.distance" = "المسافة";
+
+/* (No Comment) */
+"FilterTitle.price" = "السعر";
+
+/* (No Comment) */
+"FilterTitle.rangeValueDistance" = "2 كم - 6 كم";
+
+/* (No Comment) */
+"FilterTitle.rangeValueFieldType" = "5*5 - 11*11";
+
+/* (No Comment) */
+"FilterTitle.rangeValuePrice" = "ريال 20 -  ريال 200";
+
+/* (No Comment) */
+"FOLLOWER" = "متابعون";
+
+/* (No Comment) */
+"FOLLOWERS" = "متابعين";
+
+/* (No Comment) */
+"Forgot login details?" = "نسيت ملعومات الدخول؟";
+
+/* (No Comment) */
+"Friendly" = "حبي";
+
+/* (No Comment) */
+"Game Organised" = "تمرين منظم";
+
+/* (No Comment) */
+"Game Organized Notifications Off" = "تم إيقاف التنبيه لما ينظم تمرين";
+
+/* (No Comment) */
+"Game Organized Notifications On" = "تم تفعيل التنبيه لما ينظم تمرين";
+
+/* (No Comment) */
+"GameDescripionText" = "إكتب شيء عن التمرين";
+
+/* (No Comment) */
+"Gamedetails" = "تفاصيل التمرين";
+
+/* (No Comment) */
+"gameInviteSent" = "تم إرسال الدعوة بنجاح";
+
+/* (No Comment) */
+"GameLeftMessage" = "أنت خرجت من هذا التمرين‫.‬";
+
+/* (No Comment) */
+"GameOverMessage" = "التمرين انتهى‫.‬";
+
+/* (No Comment) */
+"gameRequest" = "أطلب اللعب";
+
+/* (No Comment) */
+"GameRequestCancelledSuccessfully" = "تم إلغاء طلب اللعب";
+
+/* (No Comment) */
+"GameRequestSendSuccessfully" = "طلب اللعب أرسل بنجاح";
+
+/* (No Comment) */
+"Games" = "التمارين";
+
+/* (No Comment) */
+"Games Organised" = "تمارين منظمة";
+
+/* (No Comment) */
+"GoalsShouldNotBeGreaterThanMyTeamGoals" = "أهدافك أكثر من عدد فريقك! تأكد من الأرقام";
+
+/* (No Comment) */
+"Grass" = "عشب طبيعي";
+
+/* (No Comment) */
+"GrintafyIsAGreatApplication" = "قرنتافاي تطبيق رهيب";
+
+/* (No Comment) */
+"Group admin" = "منظم المجموعة";
+
+/* (No Comment) */
+"Group chats" = "محادثات المجموعة ";
+
+/* (No Comment) */
+"Group member" = "عضو المجموعة";
+
+/* (No Comment) */
+"Group members" = "عضو المجموعة";
+
+/* (No Comment) */
+"groups" = " مجموعة";
+
+/* (No Comment) */
+"h" = "س";
+
+/* (No Comment) */
+"Help" = "مساعدة";
+
+/* (No Comment) */
+"Hold the button to record audio." = "إستمر بالضغط على أيقونة المايك لتسجيل الرسالة الصوتية";
+
+/* (No Comment) */
+"Home" = "الرئيسية";
+
+/* (No Comment) */
+//"images" = "صور";
+"images" = "صور";
+
+/* (No Comment) */
+"InValidWebUrl" = "الموقع المدخل غير صحيح";
+
+/* (No Comment) */
+"Invites" = "الدعوات";
+
+/* (No Comment) */
+"invitesGamePlaceholder" = "الطلبات المرسلة لك للإنضمام لتمارين الأخرين تظهر هنا";
+
+/* (No Comment) */
+"is typing..." = "يكتب…";
+
+/* (No Comment) */
+"Join" = "انضم";
+
+/* (No Comment) */
+"Join Game Notifications Off" = "تم إيقاف التنبيه لما يسجل في تمرين";
+
+/* (No Comment) */
+"Join Game Notifications On" = "تم تفعيل التنبيه لما يسجل في تمرين";
+
+"Game Invite Notify Off" = "ايقاف اشعارات الدعوة للتمارين";
+"Game Invite Notify On" = "تشغيل اشعارات الدعوة للتمارين";
+
+/* (No Comment) */
+"joined" = "المنضمين";
+
+/* (No Comment) */
+"Joined_invite" = "منضم للتمرين";
+
+/* (No Comment) */
+//"JoinedPlayer" = "لاعبين منضمين";
+"JoinedPlayer" = "اللاعبين المشاركين";
+/* (No Comment) */
+"jsonFormatFailure" = "نعذر لك ، نقوم بتحديث خوادم التطبيق ، الرجاء المحاولة بعد قليل .";
+
+/* (No Comment) */
+"Km" = "كم";
+
+/* (No Comment) */
+"kmAway" = "على بعد كم";
+
+"kmAwayManOf" = "على بعد";
+
+/* (No Comment) */
+"LabelTitle.comment" = "تعليق";
+
+/* (No Comment) */
+"LabelTitle.comments" = "تعليق";
+
+/* (No Comment) */
+"LabelTitle.day" = "يوم";
+
+/* (No Comment) */
+"LabelTitle.followers" = "المتابعون";
+
+/* (No Comment) */
+"LabelTitle.followersCapital" = "متابعون";
+
+/* (No Comment) */
+"LabelTitle.following" = "يتابع";
+
+/* (No Comment) */
+"LabelTitle.followingCapital" = "يتابع";
+
+/* (No Comment) */
+"LabelTitle.h" = "س";
+
+/* (No Comment) */
+"LabelTitle.joined" = "إنضم";
+
+/* (No Comment) */
+"LabelTitle.kmAway" = "على بعد كم";
+
+/* (No Comment) */
+"LabelTitle.like" = "إعجاب";
+
+/* (No Comment) */
+"LabelTitle.likes" = "إعجاب";
+
+/* (No Comment) */
+"LabelTitle.m" = "د";
+
+/* (No Comment) */
+"LabelTitle.Month" = "شهر";
+
+"LabelTitle.year" = "عام";
+
+/* (No Comment) */
+"LabelTitle.noFeeds" = "لا يوجد أي تحديث";
+
+/* (No Comment) */
+"LabelTitle.noFields" = "لا يوجد ملاعب";
+
+/* (No Comment) */
+"LabelTitle.noGames" = "لا يوجد تمارين متاحه";
+
+/* (No Comment) */
+"LabelTitle.noSlots" = "لا يوجد أوقات متاحه";
+
+/* (No Comment) */
+"LabelTitle.now" = "الاّن";
+
+/* (No Comment) */
+"LabelTitle.paymentSuccessful" = "تم الدفع بنجاح";
+
+/* (No Comment) */
+"LabelTitle.postedText" = "نشر نص";
+
+/* (No Comment) */
+"LabelTitle.postsCapital" = "المشاركات";
+
+/* (No Comment) */
+"Last seen" = "اّخر مشاهدة منذ";
+
+/* (No Comment) */
+"left" = "لإنتهاء قروب التمرين";
+
+/* (No Comment) */
+"less" = "أقل...";
+
+/* (No Comment) */
+"Liked fields" = "ملاعبي المفضلة";
+
+/* (No Comment) */
+"Likes" = "إعجاب";
+
+/* (No Comment) */
+"Live Game Notifications Off" = "تم إيقاف التنبيه لما يلعب قرنتا لايف";
+
+/* (No Comment) */
+"Live Game Notifications On" = "تم تفعيل التنبيه لما يلعب قرنتا لايف";
+
+/* (No Comment) */
+"Logout" = "تسجيل خروج";
+
+/* (No Comment) */
+"m" = "د";
+
+/* (No Comment) */
+"man_of_the_match" = "أفضل لاعب في التمرين";
+
+/* (No Comment) */
+"manage_payment" = "التفاصيل المالية";
+
+/* (No Comment) */
+"member" = "عضو";
+
+/* (No Comment) */
+"members" = "عضو";
+
+/* (No Comment) */
+"mon" = "ش";
+
+/* (No Comment) */
+"month.apr" = "أبريل";
+
+/* (No Comment) */
+"month.aug" = "أغسطس";
+
+/* (No Comment) */
+"month.dec" = "ديسمبر";
+
+/* (No Comment) */
+"month.feb" = "فبراير";
+
+/* (No Comment) */
+"month.jan" = "يناير";
+
+/* (No Comment) */
+"month.july" = "يوليو";
+
+/* (No Comment) */
+"month.jun" = "يونيو";
+
+/* (No Comment) */
+"month.mar" = "مارس";
+
+/* (No Comment) */
+"month.may" = "مايو";
+
+/* (No Comment) */
+"month.nov" = "نوفمبر";
+
+/* (No Comment) */
+"month.oct" = "أكتوبر";
+
+/* (No Comment) */
+"month.sept" = "سبتمبر";
+
+/* (No Comment) */
+"more" = "مزيد...";
+
+/* (No Comment) */
+"My Bookings" = "حجوزاتي";
+
+/* (No Comment) */
+"MyExistingBookings" = "ملعب محجوز من التطبيق";
+
+/* (No Comment) */
+"NeedAction" = "تحتاج ترد";
+
+/* (No Comment) */
+"NeedActionCap" = "تحتاج ترد";
+
+/* (No Comment) */
+"NewBooking" = "حجز جديد";
+
+/* (No Comment) */
+"No" = "لا";
+
+/* (No Comment) */
+"No Show" = "لم يحضر";
+
+/* (No Comment) */
+"NoBookedGame" = "لا يوجد تمارين";
+
+/* (No Comment) */
+"NoBookingFound" = "لا يوجد حجوزات";
+
+/* (No Comment) */
+"NoCommentFound" = "لا يوجد تعليقات";
+
+/* (No Comment) */
+"noFields" = "لا توجد حقول متاحة لتحديد الموقع";
+
+/* (No Comment) */
+"NoGamesAreAvailableToLocate" = "لا يوجد تمارين";
+
+/* (No Comment) */
+"NoInternetConnection" = "لا يوجد إتصال بالإنترنت";
+
+/* (No Comment) */
+"NoNotificationFound" = "لا يوجد أي إشعار";
+
+/* (No Comment) */
+"noplayerfound" = "لم يتم العثور على أي لاعب";
+
+/* (No Comment) */
+"NotRatedAllSkills" = "فاتتك بعض التقييمات ، سيتم تصنيفها تلقائيًا على إنها 0 ، هل أنت متأكد أنك تريد إكمال التقييم؟";
+
+/* (No Comment) */
+"Notselected" = "لم يتم اختياره";
+
+/* (No Comment) */
+"now" = "الاّن";
+
+/* (No Comment) */
+"OFF" = "إيقاف";
+
+/* (No Comment) */
+"Ongoing game chats" = "محادثات التمارين القائمة ";
+
+/* (No Comment) */
+"Online" = "اونلاين";
+
+"Online Payment" = "الدفع الالكتروني";
+
+/* (No Comment) */
+"OnlyAlphabetsAndEnglishNumberAreAllowed" = "مسموح بإدخال أحرف و أرقام فقط";
+
+/* (No Comment) */
+"OutsideGrintfyFields" = "ملعب خارج التطبيق";
+
+//These are no more required in new tutorials
+/*
+"pageText.subtitleTextBookAField" = "انشئ ملفك الرياضي. نظم أو إلعب تمارين. إحجز ملاعب. أتكلم كوره";
+"pageText.subtitleTextDiscoverGames" = "شوف مين منظم تمارين حواليك، أطلب اللعب و شوف مين تاني لاعب";
+"pageText.subtitleTextFindAField" = "ابحث عن ملاعبك المفضله، شوف صورها، خدماتها و كيف توصلها";
+"pageText.subtitleTextPaymentMadeEasy" = "إحجز الملعب في الوقت اللي يناسبك وإدفع كاش ولا فيزا، كامل المبلغ ولا عربون";
+"pageText.subtitleTextPeepUrProfile" = "كون ملفك الرياضي وشارك أصدقائك والأخرين بإنجازاتك";
+"pageText.titleTextBookAField" = "منصه اجتماعية لكورتك";
+"pageText.titleTextDiscoverGames" = "العب تمرين في أي وقت";
+"pageText.titleTextFindAField" = "إكتشف الملاعب";
+"pageText.titleTextPaymentMadeEasy" = "الحجز صار أسهل";
+"pageText.titleTextPeepUrProfile" = "أنشئ ملفك الرياضي";
+ */
+
+
+
+"pageText.titleCreateAndBuildYourFootballCV" = "أنشئ وطور ملفك الكروي";
+"pageText.titlefootballperformance" = "تابع مستوى أدائك الكروي";
+"pageText.titleDiscoverGamesAndPlayersAroundYou" = "إكتشف مباريات، تمارين، لاعبين حولك";
+"pageText.titleUploadVideosAndPicturesOfYourGoals" = "إرفع فيديو وصور لأهدافك ومهاراتك";
+"pageText.titleRatePlayersAndVoteForTheBest" = "قيم اللاعبين وصوت للأفضل";
+"pageText.titleFighttobe" = "خلي هدفك أنك تكون من النخبة";
+"pageText.titleTryToMakeItToTheBestList" = "حاول أن تكون في قائمة الأفضل";
+
+
+/* (No Comment) */
+"Password" = "كلمة المرور";
+
+/* (No Comment) */
+"PastBooking" = "حجوزات قديمة";
+
+/* (No Comment) */
+"Pay SAR" = "ادفع ريال";
+
+/* (No Comment) */
+"payment_details" = "تفاصيل الدفع";
+
+/* (No Comment) */
+"paymentMode.cash" = "كاش";
+
+/* (No Comment) */
+"paymentMode.online" = "الدفع الاكتروني";
+
+/* (No Comment) */
+"PaymentSuccessful" = "تم الدفع بنجاح";
+
+/* (No Comment) */
+"paymentType.downpayment" = "العربون";
+
+/* (No Comment) */
+"paymentType.Full" = "كامل المبلغ";
+
+/* (No Comment) */
+"paymentType.zeroPayement" = "الدفع في الملعب";
+
+/* (No Comment) */
+"Pending" = "تحت الإجراء";
+
+/* (No Comment) */
+"PhotoLibrary" = "مكتبة الصور";
+
+/* (No Comment) */
+"pickerTitle.gallary" = "معرض الصور";
+
+/* (No Comment) */
+"pickerTitle.photoLibrary" = "مكتبة الصور";
+
+/* (No Comment) */
+"pickerTitle.pleaseSelect" = "الرجاء إختيار";
+
+/* (No Comment) */
+"pickerTitle.selectDate" = "إختر التاريخ";
+
+/* (No Comment) */
+"pickerTitle.selectDOB" = "إختر تاريخ الميلاد";
+
+/* (No Comment) */
+"pickerTitle.selectTime" = "إختر الوقت";
+
+/* (No Comment) */
+//"Played" = "تمارين لعبت";
+
+"Played" = "السابقة";
+
+/* (No Comment) */
+"playedGamePlaceholder" = "جميع تمارينك المنتهيه تظهر هنا";
+
+/* (No Comment) */
+"player" = "لاعب";
+
+/* (No Comment) */
+"Player Details" = "معلومات اللعيبة ";
+
+/* (No Comment) */
+"player selected" = "تم تحديد اللعيبة";
+
+/* (No Comment) */
+"PlayerPosition" = "مركز اللاعب";
+
+/* (No Comment) */
+"Players" = "قائمة اللاعبين";
+
+/* (No Comment) */
+"players selected" = "تم تحديد اللعيبة";
+
+/* (No Comment) */
+"Please edit info to continue" = "يرجى تعديل المعلومات للمتابعة.";
+
+/* (No Comment) */
+"Please enter group name" = "أدخل إسم المجموعة";
+
+/* (No Comment) */
+"Please enter remark." = "الرجاء إدخال ملاحظتك";
+
+/* (No Comment) */
+"Please enter team name." = "الرجاء إدخال إسم الفريق";
+
+/* (No Comment) */
+"Please select players for group" = "الرجاء إختر شخص على الأقل ";
+
+/* (No Comment) */
+"PleaseEnterFieldType" = "الرجاء إدخال نوع الملعب";
+
+/* (No Comment) */
+"PleaseEnterLocation" = "مكان التمرين";
+
+/* (No Comment) */
+"PleaseEnterMatchType" = "الرجاء إختيار نوع التمرين";
+
+/* (No Comment) */
+"positionsLeftOf" = "مراكز متوفرة من ";
+
+/* (No Comment) */
+"Post Notifications Off" = "تم إيقاف التنبيه لما يتكلم كورة";
+
+/* (No Comment) */
+"Post Notifications On" = "تم تفعيل التنبيه لما يتكلم كورة";
+
+/* (No Comment) */
+"PostCanNotBeEmpty" = "لا يمكن للمحادثة أن تكون فاضية";
+
+/* (No Comment) */
+//"posted" = "تحديث";
+"posted" = "شارك";
+/* (No Comment) */
+//"posted_a_image" = "صورة مرسلة";
+"posted_a_image"  = "شارك ميديا";
+
+/*(No Comment) */
+"posted_a_media" = "شارك ميديا";
+
+/* (No Comment) */
+"posted_a_video" = "أرسل فيديو";
+
+/* (No Comment) */
+"posted_score_card" = "نتيجة تمرين";
+
+/* (No Comment) */
+"PostedAScoreCard" = "نتيجة تمرين";
+
+
+"string.posts" = "المشاركات";
+"PostsProfile" = "المنشورات";
+"Game_Ongoing" = "التمرين بيتلعب";
+
+/* (No Comment) */
+"POSTS" = "المشاركات";
+
+"VIDEOS" = "الفيديوهات";
+
+/* (No Comment) */
+"Price" = "المبلغ";
+
+/* (No Comment) */
+"Price:" = "المبلغ :";
+
+/* (No Comment) */
+"privacy_policy" = "سياسة الخصوصية";
+
+/* (No Comment) */
+"Private" = "خاص";
+
+/* (No Comment) */
+"Profile" = "الملف الرياضي";
+
+/* (No Comment) */
+"Promotions" = "العروض";
+
+/* (No Comment) */
+"Public" = "عام";
+
+/* (No Comment) */
+"Rate" = "قييم";
+
+/* Accessibility label for star rating control. */
+"Rating" = "التقييم";
+
+/* (No Comment) */
+"RatingDetails" = "تفاصيل التقييم";
+
+/* (No Comment) */
+"RECURRENT" = "متكرر";
+
+/* (No Comment) */
+"Reject" = "أرفض";
+
+//"Remove" = "إزالة";
+
+/* (No Comment) */
+"Report" = "البلاغ عن الفيديو";
+
+/* (No Comment) */
+"report_a_problem" = "الإبلاغ عن مشكلة";
+
+"Game fee is expensive" = "رسوم التمرين غالية";
+"Field is too far away" = "الملعب بعيد عني";
+"Game time doesn’t suit me" = "وقت التمرين غير مناسب";
+"I changed my mind" = "غيرت رأيي";
+"Other" = "اخرى";
+
+/* (No Comment) */
+"Requested" = "طلبات مٌرسله";
+
+/* (No Comment) */
+"requestedGamePlaceholder" = "جميع طلباتك للإنضمام للتمارين تظهر هنا";
+
+/* (No Comment) */
+"Review" = "تقييم";
+
+/* (No Comment) */
+"Reviews" = "تقييم";
+
+/* (No Comment) */
+"Sand" = "رملي";
+
+/* (No Comment) */
+//"SAR" = "ريال";
+
+/* (No Comment) */
+"Save" = "حفظ";
+
+/* (No Comment) */
+"ScoreCardCanNotBeEmpty" = "لازم تكتب نتيجة التمرين";
+
+/* (No Comment) */
+"Select location" = "إختر المكان";
+
+/* (No Comment) */
+"select_game" = "تفاصيل التمرين";
+
+/* (No Comment) */
+"selectGroup" = "الرجاء إختيار القروب أو مجموعة قروبات لإرسال دعوة التمرين";
+
+/* (No Comment) */
+"SelectLocation" = "مكان التمرين";
+
+/* (No Comment) */
+"Send this audio?" = "متأكد من إرسال الرسالة الصوتية ؟";
+
+/* (No Comment) */
+"Settings" = "الإعدادات";
+
+/* (No Comment) */
+"settings.changePassword" = "تغير كلمة السر";
+
+/* (No Comment) */
+"settings.editProfile" = "تعديل الملف الرياضي";
+
+/* (No Comment) */
+"settings.emailAddress" = "البريد الإلكتروني";
+
+/* (No Comment) */
+"settings.managePayment" = "إدارة بطاقات الدفع";
+
+/* (No Comment) */
+"settings.privacyPolicy" = "سياسة الخصوصية";
+
+/* (No Comment) */
+"settings.reportAProblem" = "الإبلاغ عن مشكلة";
+
+/* (No Comment) */
+"settings.termsOfService" = "شروط الخدمة";
+
+/* (No Comment) */
+"settings.username" = "إسم المستخدم";
+
+/* (No Comment) */
+"Share App" = "شارك التطبيق";
+
+/* (No Comment) */
+"sortDiscoverGame.dateSoonerFirst" = "التاريخ : الأقرب أولا";
+
+/* (No Comment) */
+"sortDiscoverGame.distanceNearestFirst" = "المسافة: أقرب أولا";
+
+/* (No Comment) */
+"sortDiscoverGame.priceHighestToLow" = "السعر: من الأعلى إلى الأقل";
+
+/* (No Comment) */
+"sortDiscoverGames.distanceNearestFirst" = "المسافة: أقرب أولا";
+
+/* (No Comment) */
+"sortDiscoverGames.priceHighestToLow" = "السعر: من الأعلى إلى الأقل";
+
+/* (No Comment) */
+"sortDiscoverGames.priceLowestToHighest" = "السعر: الأقل إلى الأعلى";
+
+/* (No Comment) */
+"sortFields.averageReviews" = "متوسط التقييم";
+
+/* (No Comment) */
+"sortFields.distanceNearestFirst" = "المسافة: أقرب أولا";
+
+/* (No Comment) */
+"sortFields.priceHighestToLowest" = "السعر: من الأعلى إلى الأقل";
+
+/* (No Comment) */
+"sortFields.pricelowestToHighest" = "السعر: الأقل إلى الأعلى";
+
+/* (No Comment) */
+"sortFields.ratingHighestFirst" = "التقييم: الأعلى أولا";
+
+/* (No Comment) */
+"sortFields.ratingLowestFirst" = "التصنيف: الأقل أولا";
+
+/* (No Comment) */
+"sortFields.sizeLargestFirst" = "المساحه: أكبر أولا";
+
+/* (No Comment) */
+"sortFields.sizeSmallestFirst" = "المساحه: أصغر أولا";
+
+/* (No Comment) */
+"Stand-by player" = "لاعبين في قائمة الإنتظار";
+
+/* (No Comment) */
+"StandBy" = "قائمة الانتظار";
+
+/* (No Comment) */
+"StandByPlayer" = "لاعب إحتياطي";
+
+/* (No Comment) */
+"STATS" = "الاحصائيات";
+"Stats" = "إحصائياتي";
+
+/* (No Comment) */
+"str.block" = "حجب";
+
+/* (No Comment) */
+"string.account" = "الحساب";
+
+/* (No Comment) */
+"string.amenities" = "الخدمات";
+
+/* (No Comment) */
+"string.created" = "تماريني";
+
+/* (No Comment) */
+"string.date" = "التاريخ";
+
+/* (No Comment) */
+"string.Done" = "تم";
+
+/* (No Comment) */
+"string.fields" = "الملاعب";
+
+/* (No Comment) */
+"string.follow" = "تابع";
+
+/* (No Comment) */
+"string.followers" = "متابعون";
+
+/* (No Comment) */
+"string.following" = "يتابع";
+
+/* (No Comment) */
+"string.followingDiscoverPlayer" = "مٌتابع";
+
+/* (No Comment) */
+"string.for" = "ل";
+
+/* (No Comment) */
+"string.games" = "تمارين";
+
+/* (No Comment) */
+"string.hr" = "ساعة";
+
+/* (No Comment) */
+"string.hrs" = "ساعة";
+
+/* (No Comment) */
+"string.invite" = "ادعو";
+
+/* (No Comment) */
+"string.invited" = "تم دعوته";
+
+/* (No Comment) */
+"string.invites" = "دعوات";
+
+/* (No Comment) */
+"string.joined" = "المنضمين";
+
+/* (No Comment) */
+"string.km" = "كم";
+
+/* (No Comment) */
+"string.less" = "...أقل";
+
+/* (No Comment) */
+"string.loading" = "جار التحميل…";
+
+/* (No Comment) */
+"string.matchType" = "نوع التمرين";
+
+/* (No Comment) */
+"string.more" = "...مزيد";
+
+/* (No Comment) */
+"string.other" = "أخرى";
+
+/* (No Comment) */
+"string.past" = "حجوزات سابقة";
+
+/* (No Comment) */
+"string.paySAR" = "أدفع ريال ";
+
+/* (No Comment) */
+"string.people" = "لاعبين";
+
+/* (No Comment) */
+"string.played" = "لعبت";
+
+/* (No Comment) */
+"string.recent" = "حديث";
+
+/* (No Comment) */
+"string.request" = "طلباتي";
+
+/* (No Comment) */
+"string.Requested" = "طالبيني";
+
+/* (No Comment) */
+"string.requests" = "الطلبات";
+
+"Captains.Requests" = "طلبات الكابتن";
+
+/* (No Comment) */
+"string.resultsFor" = "نتيجه البحث";
+
+/* (No Comment) */
+"string.SAR" = "ريال";
+
+/* (No Comment) */
+"string.type" = "النوع";
+
+/* (No Comment) */
+"string.upcoming" = "حجوزات قادمة";
+
+/* (No Comment) */
+"success_in_help" = "تم بنجاح";
+
+/* (No Comment) */
+"TakeAPhoto" = "التقط صورة";
+
+/* (No Comment) */
+"Team changes save successfully." = "تم حفظ التشكيلة بنجاح";
+
+/* (No Comment) */
+"Team not setup yet." = "لم يتم إختيار التشكيلة";
+
+"Team was not setup" = "لم يتم إختيار التشكيلة";
+/* (No Comment) */
+"TEAM OF THE\nMONTH" = "فريق الشهر";
+
+/* (No Comment) */
+"TEAM OF THE\nWEEK" = "فريق الأسبوع";
+
+/* (No Comment) */
+"Team of the month" = "فريق الشهر";
+
+/* (No Comment) */
+"Team of the week" = "فريق الأسبوع";
+
+/* (No Comment) */
+//"Team Sorting" = "التشكيلة";
+
+"Team Sorting" =  "تشكيلة الفرق";
+
+/* (No Comment) */
+"team_of_the_month" = "فريق الشهر";
+
+/* (No Comment) */
+"team_of_the_week" = "فريق الأسبوع";
+
+/* (No Comment) */
+"terms_of_service" = "شروط الخدمة";
+
+/* (No Comment) */
+"TermsAndConditions" = "الشروط و الأحكام";
+
+/* (No Comment) */
+"This group has been deleted" = "تم حذف هذه المجموعة";
+
+/* (No Comment) */
+"timeLimitAlert" = "معظم اللعيبه حولك بيلعبوا في المساء، متأكد من وقت التمرين %@؟";
+
+/* (No Comment) */
+"Today" = "اليوم";
+
+/* (No Comment) */
+"Top Ranking" = "قائمة الأفضل";
+
+/* (No Comment) */
+"ToPayTheCashAmountOtherwiseYourBookingWillBeCancelled" = "الرجاء دفع المبلغ لصاحب المعب والا سيتم إلغاء الحجز";
+
+/* (No Comment) */
+"Turf" = "عشب صناعي";
+
+/* (No Comment) */
+"Turn Off Game Join Notifications" = "إيقاف التنبيه لما يسجل في تمرين";
+
+/* (No Comment) */
+"Turn Off Game Organized Notifications" = "إيقاف التنبيه لما ينظم تمرين";
+
+/* (No Comment) */
+"Turn Off Live Game Notifications" = "إيقاف التنبيه لما يلعب قرنتا لايف";
+
+/* (No Comment) */
+"Turn Off Post Notifications" = "إيقاف التنبيه لما يتكلم كورة";
+
+/* (No Comment) */
+"Turn On Game Join Notifications" = "تفعيل التنبيه في حال الإنضمام إلى تمرين";
+
+/* (No Comment) */
+"Turn On Game Organized Notifications" = "تفعيل التنبيه في حال تنظيم تمرين";
+
+/* (No Comment) */
+"Turn On Live Game Notifications" = "تفعيل التنبيه لما يلعب قرنتا لايف";
+
+/* (No Comment) */
+"Turn On Post Notifications" = "تفعيل التنبيه في حال نشر محتوى";
+
+/* New Mesage */
+"TypeMessage" = "أكتب رسالتك هنا...‬";
+
+/* (No Comment) */
+"Typing..." = "يكتب…";
+
+/* (No Comment) */
+"Unblock" = "رفع الحظر";
+
+/* (No Comment) */
+"Upcoming" = "التمارين القادمة";
+
+/* (No Comment) */
+//"Upcoming" = "مبارايات قادمة";
+
+
+
+/* (No Comment) */
+"upcoming_game_placeholder" = "‬ جميع التمارين المنشأة منك والتمارين الأخرى المشارك فيها تجدها هنا، لا يوجد أي تمرين الأن...";
+
+/* (No Comment) */
+"Update" = "تم";
+
+/* (No Comment) */
+"VideoGallery" = "مكتبة الفيديو";
+
+/* (No Comment) */
+"weekday.fri" = "الجمعة";
+
+/* (No Comment) */
+"weekday.mon" = "الإثنين";
+
+/* (No Comment) */
+"weekday.sat" = "السبت";
+
+/* (No Comment) */
+"weekday.sun" = "الأحد";
+
+/* (No Comment) */
+"weekday.thu" = "الخميس";
+
+/* (No Comment) */
+"weekday.tue" = "الثلاثاء";
+
+/* (No Comment) */
+"weekday.wed" = "الأربعاء";
+
+/* (No Comment) */
+"Withdraw" = "انسحب";
+
+"Details" = "التفاصيل";
+
+/* (No Comment) */
+"Write a comment.." = "أكتب تعليق ...";
+
+/* (No Comment) */
+"WriteDescriptionOfGame…" = "أكتب شي عن التمرين";
+
+/* (No Comment) */
+"WriteGameDescription" = "أكتب وصف للتمرين";
+
+/* (No Comment) */
+"WriteSomething" = "حدث خطأ ما…";
+
+/* (No Comment) */
+"WriteYourReviewOfTheField" = "أدخل تقييمك للملعب";
+
+/* (No Comment) */
+"Yes" = "نعم";
+
+/* (No Comment) */
+"You" = "أنا";
+
+/* (No Comment) */
+"You are Invited to Game" = "طالبينك تلعب تمرين";
+
+/* (No Comment) */
+"You are no longer a participant" = "لست جزء من المجموعة  - ما تقدر تشارك.";
+
+/* (No Comment) */
+"You are part of" = "أنت جزء من ";
+
+/* (No Comment) */
+"You got rated" = "تم تقيمك ";
+
+/* (No Comment) */
+"YouAreInvitedToGame!" = "طالبينك تلعب تمرين";
+
+/* (No Comment) */
+"youHaveTill" = "عندك لين";
+
+/* (No Comment) */
+"YourDeviceDoesnoSupportMessageService" = "جهازك مايدعم إرسال الرسائل";
+
+/* (No Comment) */
+"YourDeviceDoesnotSupportWhatsapp" = "تطبيق الواتساب غير متاح على جهازك";
+"startWithZero" = "لا يمكن أن يبدأ رقم الجوال بـ 0";
+"Grinta" = "القرنتا";
+"Speed" = "السرعة";
+"Shooting" = "التسديد";
+"Dribbling" = "المراوغة";
+"Passing" = "التمرير";
+"Stamina" = "اللياقة";
+"Defense" = "الدفاع";
+"Goal Keeping" = "الحراسة";
+"withdrawReason" = "حابب تكتب سبب الإعتذار عن التمرين ؟";
+"Do you want to write the reason for declining request." = "حابب تكتب سبب للرفض؟";
+"writeWithdrawReason" = "أكتب سبب الإعتذار";
+"justWithdraw" = "لا، أعتذر فقط";
+"declineReason" = "أكتب سبب الرفض...";
+"No active games around" = "لا يوجد تمارين نشطة حولك";
+"Create a game" = "إبدا تمرين";
+"Explore other cities" = "إكتشف تمارين في مدن اخرى";
+"No players found nearby" = "لا يوجد لاعبين نشطين حولك";
+"Invite your friends" = "ادعوا الشباب لتحميل التطبيق";
+"Explore other players" = "إكتشف لاعبين في مدن اخرى";
+"No fields found nearby" = "لا يوجد ملاعب حولك";
+"Explore other fields" = "إكتشف تمارين في مدن اخرى";
+"noSpecificPosition" = "لم يقم منسق التمرين بإختيار مركز معين";
+"noVoters" = "لم يصوت أحد";
+"View" = "عرض";
+"howWas" = "\"\كيف كان مستوى";
+"rateBack%@" = "كيف كان مستوى %@  في التمرين ؟ حابب تقيمه؟";
+"howWas" = "كيف كان مستوى";
+"rateBackAlert" = " في التمرين ؟ حابب تقيمه؟";
+"Time of used" = "عدد الاستخدام";
+
+"Game is ongoing, you can rate players after the game is finished" = "التمرين بيتلعب تقدر تقيم بعد إنتهاء التمرين.";
+"Game is ongoing, you can upload score card after game is finished" = "التمرين بيتلعب تقدر تدخل الإحصائيات بعد إنتهاء التمرين.";
+"Game is ongoing, you can rate field after the game is finished" = "التمرين بيتلعب، تقدر تقيم الملعب بعد إنتهاء التمرين";
+"Game is ongoing, you can vote for man of the match after the game is finished" = "التمرين بيتلعب تقدر تصوت بعد إنتهاء التمرين.";
+"Are you sure you want to delete Game chat?" = "هل أنت متأكد من مسح محادثة التمرين ؟";
+"Are you sure you want to delete the group?" =  "هل أنت متأكد من مسح المجموعة ؟ ";
+"Remove from group" = "حذف من المجموعة";
+"Just now" = "الاّن";
+"Add text to this card..." = "أضف ملاحظات...";
+"year" = "عام";
+"years" = "سنة";
+"yrs" = "سنة";
+"month" = "شهر";
+"months" = "الشهور";
+"days" = "أيام";
+"hour" = "ساعة";
+"hours" = "ساعات";
+"minute" = "دقائق";
+"minutes" = "دقائق";
+"second" = "ثانية";
+"seconds" = "ثانية";
+"ago" = "منذ";
+"Live comments" = "التعليقات المباشرة";
+"Rate players" = "قيم اللاعبين";
+"Game details" = "تفاصيل التمرين";
+"showStandby" = "قبول قائمة الإنتظار";
+"thisGameIs" = "هذا التمرين على بعد";
+"fromLocation" = "من مكانك، متاكد من إرسال الطلب للإنضمام للتمرين ؟";
+"fromLocationTryout" = "من مكانك، هل أنت متأكد من إرسال طلب الإنضمام ؟";
+"selected" = "مختار";
+"sendToMyGroups" = "أرسل للمجموعة";
+"pendingGameVote" = "شكلك نسيت تصوت لأفضل لاعب في تمرين";
+"pendingGameVoteRemaingString" = "😒، مين يستحق يكون أفضل لاعب ؟ تحب تصوت؟";
+"skill remaining to rate" = "متبقي مهارة لم تقيمها";
+"skills remaining to rate" = "متبقي مهارة لم تقيمها";
+"Submit Rating" = "حفظ التقييم";
+"times" = "مره";
+"time" = "مره";
+"Select Files" = "إختر الملفات";
+"DASHBOARD" = "الأداء";
+"Dashboard" = "مؤشرات أدائي";
+"INFO." = " المعلومات";
+"KG" = "كم";
+"cm" = "سم";
+"Present" = "حاليا";
+"alert.teamName" = "إدخال اسم الفريق.";
+"alert.startDate" = "الرجاء إدخال تاريخ البدء";
+"alert.endDate" = "الرجاء إدخال تاريخ الانتهاء.";
+
+"alert.heightEmpty" = "يجب ادخال الطول";
+"alert.weightEmpty" = "يجب ادخال الوزن";
+
+"alert.dateOrder" = "تاريخ الإنتهاء غير صحيح، تاريخ الإنتهاء بعد تاريخ البدء";
+
+"add_score" = "أضف نتيجه";
+"Location" = "المكان";
+"add_media" = "إضافة ميديا";
+
+"dash_Last_week" = "اّخر اسبوع";
+"dash_Last_month" = "اّخر شهر";
+"dash_Last_year" = "اّخر سنة";
+
+"dash_Last_10" = "اّخر ١٠ مباريات";
+"dash_Last_20" = "اّخر ٢٠ مباراة";
+"dash_Last_all" = "كل المباريات";
+
+"Sunday" = "الأحد";
+"Monday" = "الإثنين";
+"Tuesday" = "الثلاثاء";
+"Wednesday" = "الأربعاء";
+"Thursday" = "الخميس";
+"Friday" = "الجمعة";
+"Saturday" = "السبت";
+
+"addnew" = "أضف";
+"footLeft" = "يسار";
+"footRight" = "يمين";
+
+"Edit" = "تعديل";
+"Remove" = "الغاء";
+
+
+// The elite
+
+//"eliteTopMan" = "قائمة أفضل لاعب في التمرين ";
+//"eliteTopWeek" = "قائمة أفضل فريق في الأسبوع";
+//"eliteTopMonth" = "قائمة أفضل فريق في الشهر";
+//"eliteTopRated" = "قائمة اللعيبه الأفضل تقييما";
+//"eliteTopPlayed" = "قائمة الأكثر مشاركة في التمارين";
+//"eliteTopOrganiser" = "قائمة المنظمين الأفضل تقييما";
+//"The Elite" = "النخبة";
+
+
+
+"eliteTopMan" = "الأكثر حصولاً على أفضل لاعب في التمرين";
+"eliteTopWeek" = "الأكثر تواجداً في فريق الأسبوع";
+"eliteTopMonth" = "الأكثر تواجداً في فريق الشهر";
+"eliteTopRated" = "الأكثر تقيماً من اللاعبين";
+"eliteTopPlayed" = "الأكثر مشاركةً في التمارين";
+"eliteTopOrganiser" = "المنظمين الحاصلين على أفضل تقيم";
+"The Elite" = "النخبة";
+
+//
+
+//team sorting
+"sort.saveTeam" = "أحفظ قائمة الفريق قبل تعديل التشكيلة";
+"formation.teamFormation" = "تشكيلة الفريق";
+
+"formation.askMoving" = "هل أنت متأكد من إضافة اللاعب لقائمة الإحتياط ?";
+
+"sorting.memberChanged" = "يوجد تغيير في عدد اللاعبين الرجاء اعادة ترتيب التشكيلة";
+
+"lblUploadCover" = "انقر لاضافه صورة ";
+
+"writeReview" = "أكتب تعليق …";
+"ratedSuccessfully" = "قيمت بنجاح.";
+
+//"stats.verifiedOrganiser" = "المنظم المعتمد";
+
+//"stats.verifiedOrganiser" = "منظم معتمد";
+
+//"stats.verifiedOrganiser" = "إحصائيات التمارين المنظمة - منظم معتمد";
+//"stats.verifiedOrganiser" = "التمارين المنظمة - معتمد";
+
+"stats.verifiedOrganiser" = "منظم معتمد";
+"lbl.enterOTPMobile" = "أدخل رمز التحقق الذي تم إرساله إلى رقم هاتفك المحمول";
+"lbl.enterOTPEmail" = "أدخل رمز التحقق الذي تم إرساله إلى بريدك الإلكتروني.";
+"Please enter the code" = "الرجاء ادخال رمز التفعيل";
+"Your email is required, please enter your email." = "رجاء ادخال البريد الإلكتروني الخاص بك";
+"Too many requests from this number, please try again later" = "تم إرسال عدد كبير من الطلبات من هذا الرقم، الرجاء المحاولة مرة أخرى لاحقًا.";
+"No tryouts right now , use this time to level up your skill and play more games" = "لا يوجد تجارب أداء حالياً، استغل الوقت وطور مهارتك والعب تمارين أكثر";
+"Upload" = "ارفع";
+//"stats.Organiser" = "المنظم";
+
+//"stats.Organiser" = "منظم";
+
+//"stats.Organiser" = "إحصائيات التمارين المنظمة";
+//"stats.Organiser" = "التمارين المنظمة";
+
+"stats.Organiser" = "التمارين المنظمة";
+
+"voteMOMHeader" = "التصويت لرجل المباراة";
+"noPlayerJoined" = "لايوجد لاعبين منضمين";
+
+"errror.zeroRating" = "لا يمكن أن يكون التقييم صفر";
+
+"allPlayers.invited" = "تم دعوة كل اللاعبين";
+"allPlayers.unInvited" = "تم إلغاء دعوة جميع اللاعبين .";
+
+"gameOngoingRateLater" = "التمرين بيتلعب تقدر تقيم المنظم بعد إنتهاء التمرين.";
+
+"error_11_players" = "يقبل 11 لاعب فقط في الملعب";
+
+"addReply" = "أضف رد";
+"timeIssue" = "الرجاء إدخال التاريخ الصحيح";
+
+"privateGame" = "هذا التمرين خاص ";
+"cannotSharePrivateGame" = "لا يمكن مشاركة تمرين خاص .";
+"profileYears" = "سنة";
+"profileYrs" = "سنة";
+"adminBlock" = "تم حظر هذا الحساب, الرجاء التواصل مع : Support@grintafy.com";
+"selectAll" = "إختر الكل";
+"clearAll" = "إلغاء تحديد الكل";
+"inviteAll" = "ادعو الكل";
+"uninviteAll" = "إلغاء الدعوه";
+"string.otpSentTo" = "تم إرسال رمز  التفعيل إلى ";
+"Already invited to this game" = "تم دعوة اللاعب لهذا التمرين";
+"Already requested for this game" = "تم دعوة اللاعب لهذا التمرين";
+
+"ResendSMS" = "إعادة الإرسال؟";
+"ResendEmail" = "إعادة إرسال الإميل";
+"NoPreviousGame" = "لا يوجد لديك تمارين سابقة";
+
+"RemovePlayers" = "إلغاء إنضمام اللاعبين المحددين";
+"RemoveAllPlayers" = "إلغاء إنضمام الكل";
+
+"decline" = "أرفض";
+"msg_all_players_uninvited" = "تم إلغاء دعوة إنضمام اللاعبين المحددين للتمرين";
+"msg_allPlayers_accepted" = "تم قبول جميع طلبات الإنضمام للتمرين";
+"msg_allPlayers_rejected" = "تم رفض جميع طلبات الإنضمام للتمرين";
+"msg_allPlayer_removed" = "إلغاء إنضمام الكل";
+"errorArabicUsername" = "الرجاء إدخال إسم المستخدم باللغة الإنجليزية";
+"Total players" = "إجمالي اللاعبين";
+"sendCopyImage" = "هل تريد إرسال نسخة صورة؟";
+"sendCopyVideo" = "هل تريد إرسال نسخة فيديو؟";
+"sendCopyAudio" = "هل تريد إرسال نسخة صوت؟";
+"sendCopyLocation" = "هل تريد إرسال نسخة المكان؟";
+"showAll" = "الكل";
+"senior25" = "24+ سينيور";
+"learnMore" = "أعرف المزيد";
+"LearnMoreAds" = "المزيد";
+"AD" = "اعلان";
+"readLess" = "اقرأ أقل";
+"readMore" = "اقرأ المزيد";
+"seeMore" = "اقرأ المزيد";
+"seeLess" = "اقرأ أقل";
+
+"if_tom_noFilter_text" = "سلام، شوف قائمة الشهر،  شكلهم لعيبه  عشان تشوف تفاصيل أكثر،  أضغط على الرابط  ";
+"if_tom_cityFilter_first_text" = "سلام، شوف قائمة الشهر لمدينة ";
+"if_tom_cityFilter_last_text" = " ، شكلهم لعيبه  عشان تشوف تفاصيل أكثر،  أضغط على الرابط  ";
+"if_tom_ageFilter_first_text" = "سلام، شوف قائمة الشهر للفئة العمرية  ";
+"if_tom_ageFilter_last_text" = "،  شكلهم لعيبه  عشان تشوف تفاصيل أكثر،  أضغط على الرابط  ";
+"if_tom_cityAgeFilter_first_text" = "سلام، شوف قائمة الشهر لمدينة ";
+"if_tom_cityAgeFilter_middle_text" = "  للفئة العمرية ";
+"if_tom_cityAgeFilter_last_text" = "، شكلهم لعيبه  عشان تشوف تفاصيل أكثر،  أضغط على الرابط  ";
+
+"if_tow_noFilter_text" = "سلام، شوف قائمة الأسبوع، شكلهم لعيبه   عشان تشوف تفاصيل أكثر،  أضغط على الرابط";
+"if_tow_cityFilter_first_text" = "سلام، شوف قائمة الأسبوع لمدينة ";
+"if_tow_cityFilter_last_text" = "، شكلهم لعيبه  عشان تشوف تفاصيل أكثر،  أضغط على الرابط  ";
+"if_tow_ageFilter_first_text" = "سلام، شوف قائمة الأسبوع للفئة العمرية";
+"if_tow_ageFilter_last_text" = "،  شكلهم لعيبه  عشان تشوف تفاصيل أكثر،  أضغط على الرابط  ";
+"if_tow_cityAgeFilter_first_text" = "سلام، شوف قائمة الأسبوع لمدينة ";
+"if_tow_cityAgeFilter_middle_text" = "للفئة العمرية  ";
+"if_tow_cityAgeFilter_last_text" = "، شكلهم لعيبه  عشان تشوف تفاصيل أكثر،  أضغط على الرابط  ";
+
+"NoTeamoftheWeekforselectedMonth" = "لا يوجد فريق أسبوع للشهر المحدد";
+
+"selectmonth" = "إختر الشهر";
+"selectweek" = "إختر الأسبوع";
+
+"month_newtext" = "شهر";
+"week_newtext" = "أسبوع";
+
+//Manpreet
+"Choose club" = "إختر النادي";
+"School name can't be empty." = "الرجاء إدخال إسم المدرسة";
+"Iqama number can't be empty." = "الرجاء إدخال رقم الإقامه";
+"Please add Iqama card" = "الرجاء إضافه صورة الإقامه";
+"Please add birth certificate" = "الرجاء إضافة شهادة الميلاد";
+"Please add passport proof" = "الرجاء إضافة صورة الجواز";
+"Address can't be empty" = "الرجاء إدخال العنوان";
+"National Id number can't be empty." = "الرجاء إدخال رقم الهوية الوطنية";
+"Please add national Id card" = "الرجاء إضافة صورة الهوية الوطنية";
+
+"Upload videos" = "أرفق فيديوهات";
+"Upload two more video posts" = "باقي 2 فيديو من 3";
+"Only one left" = "باقي 1 من 3 فيديوهات";
+"Enter text here..." = "أدخل النص هنا";
+"Please upload video" = "الرجاء ارفاق فيديو";
+"Videos added" = "تم الإضافه";
+"Complete your info" = "أضف معلوماتك";
+"Info added" = "المعلومات مكتملة";
+"Profile pic updated." = "تم إضافة الصورة بنجاح";
+"videos" = "الفيديوهات";
+"About the Club" = "عن النادي";
+"Tryouts" = "تجارب الأداء";
+"TryoutsClub" = "تجارب الأداء";
+"Tryout" = "تجربة أداء";
+"PLAYERS" = "لاعب";
+"PlayersNew" = "اللاعبين";
+"Upload video posts" = "أرفق فيديوهات.";
+"Tryout details" = "تفاصيل تجربة الأداء";
+"Create a game" = "ابدأ تمرين";
+"Create pickup Tryout" = "ابدأ تجربة أداء";
+"Game details" = "تفاصيل التمرين";
+"Copy previous game data" = "إنسخ معلومات التمرين السابق";
+"Copy previous Tryout data" = "إنسخ معلومات تجربة الأداء السابقة";
+"Enter Tryout title" = "أدخل إسم تجربة الأداء";
+"Enter game title" = "أدخل إسم التمرين";
+"Enter Tryout duration(hrs)" = "أدخل مدة تجربة الأداء";
+"Enter game duration(hrs)" = "أدخل مدة التمرين";
+"Enter the Tryout schedule and type" = "أدخل موعد و نوع تجربة الأداء";
+"Enter the game schedule and type" = "أدخل موعد و نوع التمرين";
+"Private Tryout" = "تجربة أداء خاصة";
+"Private game" = "تمرين خاص";
+"Enter the Tryout details below" = "أدخل تفاصيل تجربة الأداء";
+"Enter the game details below" = "أدخل تفاصيل التمرين";
+"Tryout ended" = "انتهت تجربة الأداء";
+"Game ended" = "انتهى التمرين";
+"Rating motivate players to improve their skills and helps organizers choose skills players for their Tryout" = "تقييمك للاعبين يساعدهم في تطوير ملفهم الرياضي و تحسين إختيار اللاعبين مستقبلا في تجارب الأداء.";
+"Rating motivate players to improve their skills and helps organizers choose skills players for their games" = "تقييمك للاعبين يساعدهم في تطوير ملفهم الرياضي و تحسين إختيار اللاعبين مستقبلا في التمارين";
+"Organiser rating will help them in enhancing their Tryout experience" = "تقييم المنظم يساعد على تطوير مهارات تنظيم تجارب الأداء";
+"Organiser rating will help them in enhancing their game experience" = "تقييم المنظم يساعد على تطوير مهارات تنظيم التمارين";
+"Tryout type" = "نوع تجربة الأداء";
+"Game type" = "نوع التمرين";
+"Choose Tryout type" = "إختيار نوع تجربة الأداء";
+"Choose game type" = "إختيار نوع التمرين";
+"Pick up game created successfully" = "جهز نفسك، تم حفظ معلومات التمرين";
+"Pick up Tryout created successfully" = "جهز نفسك, تم حفظ معلومات تجربة الأداء";
+"Tryout duration can't be empty" = "لابد من إدخال مدة تجربة الأداء";
+"Played Game" = "التمارين السابقة";
+"Played Games" = "التمارين السابقة";
+"Played Tryout" = "تجارب الأداء السابقة";
+"Tryout ongoing" = "بدأت تجربة الأداء";
+"STC Pay" = "STC Pay";
+"Cash" = "كاش";
+"No show" = "لم يحضر";
+"Flag" = "اختر";
+"Done" = "تم";
+"Pending for payment" = "بإنتظار الدفع";
+"Joined" = "المنضمين";
+"*GLive is free for limited period." = "خاصية قرنتا لايف مجانية لفترة محدودة";
+"Ok" = "حسنا";
+"All players have paid, Are you sure you want to cancel the game?" = "دفع جميع اللاعبين للتمرين. هل أنت متأكد أنك تريد إلغاء اللعبة؟";
+"Some player have paid. Are you sure you want to cancel?" = "قام بعض اللاعبين بالدفع. هل أنت متأكد أنك تريد إلغاء؟";
+"Are you sure you want to join this game?" = "هل انت متأكد من الموافقة على انضمامك للتمرين ؟";
+"Rated" = "تم التقييم";
+"G live" = "قرنتا لايف";
+"G Live" = "قرنتا لايف";
+"Game is full , please try another game" = "التمرين مكتمل,الرجاء البحث عن تمرين آخر";
+"This game is full." = "التمرين مكتمل";
+"In order to select STC pay, the game must be more than 24 hours from current time." = "لإختيار طريقة الدفع الإلكتروني يجب أن يكون وقت التمرين اكثر من 24 ساعة من وقت إنشاء التمرين";
+"You cannot edit game time if game remaining hours are less than 24 hrs." = "باقي على التمرين اقل من 24 ساعه , لا يمكن تعديل وقت التمرين";
+"SAR" = "ر.س";
+"Are you sure you want to withdraw , grintafy will deduct  online payment fees 3.5 SAR , and will be returned to your account within maximum 5 days?" = "في حال الإنسحاب سيتم خصم رسوم الدفع الإلكتروني و إرجاع المبلغ إلى حسابك خلال 5 أيام عمل كحد أقصى";
+"You don’t meet age restriction" = "نعتذر منك، عمرك لا يتوافق مع شروط العمر";
+"Payment Successfull" = "تم الدفع بنجاح";
+"Your payment was successful, you are now part of the game." = "تم الدفع بنجاح، تم انضمامك للتمرين";
+"Payment failed" = "عملية الدفع فشلت";
+"Thank you for your registration" = "شكرا لك على التسجيل";
+"Your request has been successfully sent" = "تم إرسال طلبك بنجاح";
+"Academy will contact you soon." = "سيتم التواصل معك من قبل الأكاديمية";
+"Submit" = "إرسال";
+"SubmitPredict" = "توقع";
+"Submitted" = "تم التوقع";
+"Monthly" = "شهري";
+"Yearly" = "سنوي";
+"Subscription period" = "مدة الإشتراك";
+"Choose join Date" = "إختر تاريخ الإنضمام";
+"Valid Phone Number" = "التأكد من صحة رقم الجوال";
+
+"•    Make sure to have a valid STC Pay phone number registered in your profile." = "•    الرجاء التأكد من صحة رقم جوال STC Pay المسجل.";
+"Amount Transfer" = "وقت تحويل مبلغ التمرين";
+"•    Complete amount of the game will be automatically transferred to your STC PAY account after half of the game." = "•    سيتم تحويل المبلغ الكامل تلقائيًا إلى حساب STC PAY الخاص بك بعد النصف الأول من وقت التمرين.";
+"Payment Method  Restrictions" = "قواعد تغيير طرق الدفع";
+"•    Payment method cannot be changed to cash if at least one player joined and paid." = "•    لا يمكن تغيير طريقة الدفع إلى كاش إذا إنضم لاعب واحد على الأقل وقام بالدفع الإكتروني.";
+"Player Complaints" = "شكاوي اللاعبين";
+"•    In case of a complaint from a player to our support team, the payment transfer to organizer is subject to temporary block until further evaluation and review is completed by our team within 5-working days." = "•    في حالة وجود شكوى من أحد اللاعبين إلى فريق الدعم لدينا ، فإن تحويل مبلغ التمرين إلى المنظم يخضع لحظر مؤقت حتى يتم إستكمال التقييم والمراجعة من قبل فريقنا في غضون 5 أيام عمل.";
+
+"Payment successful, your booking has been confirmed." = "تم الدفع بنجاح, و تم تأكيد حجزك";
+
+"Payment refund was not successful" = "فشلت عملية إسترجاع المبلغ";
+
+"Copy" = "نسخ";
+"Delete" = "حذف";
+"Are you sure you want to delete this message?" = "هل أنت متأكد من مسح المحادثة ؟";
+"Payment was not successful" = "لم يكن الدفع ناجحًا";
+
+"No Academies are Available to Locate" = "لايوجد أكاديميات متاحة";
+
+"Not Found" = " لم يتم العثور عليه";
+"STC Game price cannot be 0 , please enter price again" = "لا يمكن أن يكون مبلغ التمرين 0  ريال";
+
+"Proceed to payment" = "أكمل إجرائات الدفع";
+"Continue" = "التالي";
+"Trim Video" = "قص المقطع";
+"ContinueSave" = "حفظ";
+"Expiration Date" = "تاريخ الإنتهاء";
+"Expire Coins" = "تاريخ إنتهاء الكوينز";
+"This service is currently not available in your country" = "هذه الخدمة ليست متاحه في دولتك حاليا";
+"Your video has been submitted" = "تم نشر المحتوى بنجاح";
+"ThankyouVideo" = "شكرا";
+"GOT GRINTA?" = "عندك قرنتا؟";
+"SHOW THE GRINTA" = "اثبت لنا القرنتا";
+"PLAY WITH GRINTA" = "العب بقرنتا";
+"ALWAYS GRINTA" = "دائما قرنتا";
+"Write the reason to cancel game..." = "أكتب سبب إلغاء المباراة ..";
+"Write the reason to cancel game" = "أكتب سبب إلغاء المباراة";
+"Other" = "اخرى";
+"Please select a reason" = "الرجاء إختيار سبب";
+
+"Please enter Re-Enter Password" = "الرجاء تأكيد كلمة المرور";
+"Re-Enter password does not match with the password" = "كلمة المرور وتأكيد كلمة المرور غير متطابقة";
+"Please select gender" = "الرجاء تحديد الجنس";
+"Please Try to access with your registered Email address." = "الرجاء الدخول بإستخدام البريد الإلكتروني المسجل";
+"Error sign in with apple, please try to refresh by iPhone Settings > Apple Id > Password & Security > Apple ID logins > Grintafy > Stop using Apple ID" = "يرجى محاولة التحديث بواسطة الإعدادات  iPhone> معرف Apple> كلمة المرور والأمان> إسم المستخدم في Apple> قرنتافاي > توقف عن استخدام معرف Apple";
+"Please select profile picture to upload" = "الرجاء إرفاق صورة الملف الشخصي";
+
+"Create your football CV" = "أبني سيرتك الكروية ";
+"Information and stats that represents you." = "معلومات وإحصائياتك تقول مين أنت";
+"Discover your football community" = "تواصل مع مجتمعك الكروي";
+"Find players, games, and tryouts around you." = "أبحث عن لاعبين من حولك و شارك تمارين و سجل في تجارب أداء مدينتك";
+"Rate and get rated" = "قيّم اللاعبين وتقيّم ";
+"Increase your credibility from other players ratings." = "وثق إحصائياتك بأراء لاعبين لعبت معهم";
+
+"The Best" = "الأفضل";
+"Stand out by making it to the elite group." = "تمرن كل يوم  وخليك من الأفضل في التطبيق";
+"Share your talent" = "شارك موهبتك ";
+"Show and prove your skills to your football community." = "إستعرض موهبتك و أثبتها للمجتمع الكروي من حولك";
+
+"Online Payment" = "الدفع الإكتروني";
+
+"Tshirt number can't be empty." = "الرجاء إدخال رقم التيشرت";
+"Height can't be empty." = "الرجاء إدخال الطول";
+"Weight can't be empty." = "الرجاء إدخال الوزن";
+
+"Are you sure you want to cancel your request?" = "هل أنت متأكد من إلغاء الطلب ؟";
+"Confirmation" = "للتأكيد";
+
+"EGP" = "جنيه";
+
+"walkthrough_connect_upload_2_en" = "walkthrough_connect_upload_2_ar";
+"walkthrough_connect_upload_en" = "walkthrough_connect_upload_ar";
+"walkthrough_create_profile_en" = "walkthrough_create_profile_ar";
+"walkthrough_discover_games_en" = "walkthrough_discover_games_ar";
+"walkthrough_ratings_en" = "walkthrough_ratings_ar";
+
+"In order to select Online Payment, the game time must be more than 24 hours from current time" = "لإختيار طريقة الدفع الإلكتروني يجب أن يكون وقت التمرين أكثر من 24 ساعة من وقت إنشاء التمرين";
+
+"Enable participant to chat" = "تفعيل محادثة اللاعبين";
+"Disable participant to chat" = "إيقاف محادثة اللاعبين";
+"An OTP will be sent to the entered mobile number for verification" = "سجل لإنشاء ملف رياضي كروي خاص بك و أحصل على أول بطاقة لاعب";
+"An OTP will be sent to the entered email address for verification" = "سجل لإنشاء ملف رياضي كروي خاص بك و أحصل على أول بطاقة لاعب";
+
+
+
+"In order to select Online Payment, the game must be more than 24 hours from current time and currency must be SAR" = "لإختيار طريقة الدفع الإلكتروني يجب أن تكون العملة بالريال السعودي ";
+
+"Select Year" = "إختر السنة";
+"Select duration" = "حدد المدة";
+"Create Tryout" = "إنشئ تجربة أداء";
+"Add Location" = "أضف موقع";
+"Enter the game schedule and type" = "أدخل موعد و نوع التمرين";
+"Copy previous game data" = "إنسخ معلومات التمرين السابق";
+"Both" = "الكل";
+"mixed" = "الكل";
+"No Man Of The Match" = "لم يتم إختيار أفضل لاعب في التمرين";
+"Please select year" = "الرجاء إختيار السنة";
+
+"Please enter the Verification code sent to the STC mobile number" = "الرجاء إدخال رمز التحقق المرسل إلى رقم الجوال ";
+"Tryout price" = "مبلغ تجربة الأداء";
+"Game price" = "مبلغ التمرين";
+"Invalid transaction" = "المعاملة غير صحيحة";
+"Create Game" = "ابدا التمرين";
+"Please select maximum 5 videos" = "الرجاء تحديد 5 مقاطع فيديو كحد أقصى";
+"Please select maximum 5 images" = "الرجاء تحديد 5 صور كحد أقصى";
+"Please select country first" = "الرجاء إختيار الدولة أولاً";
+"Remove picture" = "إزالة الصورة";
+"Vote" = "صوت";
+"Votes" = "أصوات";
+"Do you really want to go back?, all the data related to this page will be lost" = "هل تريد الرجوع للخلف؟ ستفقد جميع البيانات الغير محفوظة";
+"Cash Game" = "الدفع كاش";
+"Cash Tryout" = "الدفع كاش";
+"Online Game" = "الدفع الإلكتروني";
+"Online Tryout" = "الدفع الإلكتروني";
+"Free" = "مجاني";
+
+"No active tryouts around" = "لا يوجد تجارب أداء نشطه حولك";
+"Create a Tryout" = "انشئ تجربة أداء";
+"Pending payment" = "بإنتظار الدفع";
+"Pending payments" = "بإنتظار الدفع";
+"Happy Birthday !" = "عيد ميلاد سعيد!";
+
+"Both" = "الكل";
+"Male" = "ذكر";
+"Female" = "انثى";
+
+"Write Description..." = "إكتب عن كورتك ....";
+
+"Your profile is 100% complete" = "ملفك الشخصي مكتمل بنسبة %100";
+"Complete your profile" = "أكمل ملفك الشخصي";
+"Tryout request" = "اطلب اللعب";
+"Your request has been sent to tryout organizer, you will receive  a reply soon" = "تم إرسال طلب الإنضمام إلى تجربة الأداء  للنادي، سيتم الرد على طلبك قريبا";
+
+"Enter Tryout description..." = "أكتب عن تجربة الأداء";
+"Post" = "أرسل";
+"SubmitTryout" = "انشإ التجربه";
+"Year already selected" = "لقد قمت بإختيار السنه مسبقا";
+"You can select maximum 10 years only" = "يمكنك إختيار 10 سنوات كحد أقصى فقط";
+"Your game edited successfully" = "تم تعديل التمرين بنجاح";
+"You can manage this game in my games" = "يمكنك إدارة التمرين في قسم اللعب";
+"Your Tryout edited successfully" = "تم تعديل تجربة الأداء بنجاح";
+"You can manage this Tryout in my games" = "يمكنك إدارة تجربة الأداء في قسم اللعب";
+"Choose Man of the match" = "إختر أفضل لاعب في التمرين";
+"This Tryout is" = "تجربة الأداء هدة على بعد";
+"Are you sure you want to cancel this Tryout?" = "هل أنت متأكد من إلغاء تجربة الأداء؟";
+"Are you sure you want to remove this player?" = "هل أنت متأكد من إزالة اللاعب ؟";
+"K" = "ألف";
+"Explore other cities tryout" = "إكتشف تجارب أداء في مدن أخرى";
+"descriptionGameAlert" = "الرجاء إدخال الوصف";
+"vat" = "ضريبة القيمة المضافة %@";
+"310557202200003 no" = "310557202200003";
+"Copied" = "نسخ";
+"Please agree on all the details" = "الرجاء الموافقة على كل التفاصيل";
+"Please select chronic disease" = "الرجاء إختيار المرض المزمن";
+"Please enter relative relation" = "الرجاء إدخال صلة القرابة";
+"Please enter education level" = "الرجاء إدخال المستوى التعليمي";
+"Please enter player name" = "الرجاء إدخال إسم اللاعب";
+"Payment Success" = "تم الدفع بنجاح ";
+"Your registration for this academy is successful" = "تم التسجيل في الأكاديمية بنجاح ";
+"Please write more details" = "الرجاء إكتب تفاصيل أكثر";
+"Share group link" = "شارك رابط المجموعة";
+"Your profile information is not completed, are you sure you want to skip information and skills steps? if you skip skills step, you cannot edit it." = "معلومات ملفك الشخصي لم تكتمل، هل أنت متأكد من أنك تريد تخطي المعلومات والمهارات؟ إذا تخطيت خطوة المهارات، لا يمكنك القيام بالتعديل  .";
+"You are not the member of this group" = "لست عضو في هذه المجموعة";
+"Please enter ID number" = "الرجاء إدخال رقم الهوية / الإقامة";
+"Please enter address" = "الرجاء إدخال العنوان";
+"Please enter school name" = "الرجاء إدخال إسم المدرسة";
+"Please enter parent’s mobile number" = "الرجاء إدخال رقم ولي الامر";
+"Write here" = "أكتب هنا";
+"Your current subscription period will expire  in %@ days, it is valid till %@" = "فترة الإشتراك الحاليه صالحه حتى %@ باقي على الإشتراك %@ أيام ";
+"Your current subscription period is valid until %@" = "فترة الإشتراك الحاليه صالحه حتى %@ ";
+"Your subscription is expired" = "فترة الإشتراك الحاليه منتهية ";
+"Extend" = "تمديد الإشتراك";
+"Please select category" = "الرجاء إختيار نوع الفيديو";
+"Challenge %@" = "التحديات %@";
+"Challenge Time Out" = "إنتهى وقت التحدي";
+"%@ Left" = "%@ ساعه متبقية لإنتهاء التحدي";
+"Category" = "الفئه";
+"Best %@" = "أفضل %@";
+"%@ Challenge" = "%@ التحدي رقم";
+"%@ Left For Voting" = "%@ باقي على إنتهاء التصويت";
+"Voting is Ended" = "تم إنتهاء مدة التصويت ";
+"Left for Voting" = "باقي على التصويت ";
+"Please select video for vote" = "الرجاء إختيار فيديو للتصويت ";
+"Thank you for your votes! The lucky winner will be announced soon" = "شكراً، تم التصويت بنجاح، سيتم الإعلان عن الفائز قريباً";
+"%@ Videos" = "%@ فيديو";
+"Voted Successfully" = "تم التصويت بنجاح ";
+"No videos added to vote" = "لا يوجد فيديوهات متاحه للتصويت ";
+"Challenge Category" = "مهارة  التحدي";
+"You cannot apply for this challenge.This competition is for players from 12 to 15 years old.." = "المشاركة  في هذه المسابقة خاص باللاعبين من الأعمار 12 إلى 15 سنة.";
+"You cannot apply for this challenge. This competition is open for players with Saudi Nationality" = "المشاركة في هذه المسابقة خاص باللاعبين من المملكة العربية السعودية فقط.";
+"Hide Sample" = "إخفاء النموذج التوضيحي";
+"Show Sample" = "إظهار النموذج التوضيحي";
+"Coming Soon" = "سيتم الإعلان قريباً";
+"Date of Birth" = "تاريخ الميلاد";
+"Please select End Date" = "الرجاء إختار تاريخ الانتهاء";
+"The winners will be announced after voting" = "يتم الإعلان عن الفائزين بعد نهاية كل مرحلة تصويت";
+"Qualified players will be announced after the end of the competition" = "سيتم الإعلان عن المؤهلين بعد نهاية المسابقة";
+"Player's success stories  will be announced after the end of the tryouts" = "سيتم الإعلان عن نخبة اللاعبين بعد نهاية تجارب الأداء";
+"Join Game" = "إنضم للتمرين";
+"Join Tryout" = "إنضم لتجربة الأداء";
+"Select Nationality" = "الجنسية";
+"Select NationalityFilter" = "إختر الجنسية";
+"Enter message here" = "أكتب الرسالة النصية";
+"You don’t meet gender restriction" = "الفئة العمرية المطلوبة غير مناسبة مع عمرك ";
+"You don’t meet nationality restriction" = "الجنسية المطلوبة غير مناسبة مع جنسيتك ";
+"Please add who i played for" = "الرجاء إدخال مسيرتك الكروية ";
+"Please add player image" = "الرجاء إرفاق صوره شخصية";
+"Video duration can't be more than 60.0 sec" = "لا يمكن أن تزيد مدة الفيديو عن 60 ثانية.";
+"Video duration can't be more than 120.0 sec" = "لا يمكن أن تزيد مدة الفيديو عن 120 ثانية.";
+"Tryout is closed,You cannot join tryout." = "فترة التسجيل مغلقة حاليا, لا يمكن الإنضمام الأن إلى تجربة الأداء ";
+"Edit Tryout" = "عدل تجربة الاداء";
+"Players already joined, you cannot edit game gender" = "هناك لاعبين منضمين ، لا يمكنك تعديل التمرين.";
+"Create your video by clicking on the add button below." = "Create your video by clicking on the add button below.";
+"Your request to extend your subscription with %@ has been successfully extended" = "تم تمديد عقدك مع %@ بنجاح .";
+"Your request to renew your subscription with %@ has been successfully renewed." = "تم تجديد عقدك مع %@ بنجاح .";
+"Do you want to provide a reason while you are leaving the Tryout?" = "الرجاء إكتب سبب الإعتذار عن تجربة الأداء؟";
+
+"ACHIEVEMENTS" = "الإنجازات";
+"XP Earned" = "النقاط المكتسبة";
+"Task Completed" = "النقاط المكتملة";
+"Achievments Summary" = "إنجازات تم تحقيقها";
+"Achievments Journey" = "رحلة الإنجازات";
+"All" = "الكل";
+"Earned" = "مستحقة";
+"Used" = "مستخدم";
+"pts." = "نقاط.";
+"points" = "نقاط";
+"k" = "ألف";
+
+"Congratulations!" = "مبروك";
+"You have unlock a new badge." = "لقد فتحت تحدي جديد ";
+"Your profile has been upgrated to" = "تم ترقية حسابك إلى ";
+" in " = " في ";
+"Grintafy" = "قرنتافاي";
+"Achievements Summary" = "إنجازات تم تحقيقها ";
+"How to gain points" = "كيف تكسب نقاط";
+"Achievements Journey Info." = "مراحل الإنجازات";
+"Please select any value to apply filter" = "لابد من إختيار أي فلتر";
+"Please enter valid STC Pay Number" = "الرجاء إدخال رقم STC Pay الصحيح";
+"National Id number length should be 10-15 characters long" = "يجب أن يكون طول رقم الهوية الوطنية أو الإقامة من 10 إلى 15 رقم";
+"Cancel Tryout" = "ألغي تجربة الأداء";
+"timerAlertTryout" = "معظم اللعيبه حولك بيلعبوا في المساء، متأكد من وقت تجربة الأداء  %@؟";
+"Chosse date and time" = "إختر التاريخ و الوقت";
+"Achievements" = "الإنجازات";
+"day(s)" = "أيام";
+"hr(s)" = "ساعة";
+"min(s)" = "دقائق";
+"sec(s)" = "ثواني";
+"hr" = "ساعة";
+"hrs" = "ساعات";
+"secs" = "ثواني";
+"sec" = "ثواني";
+"Left For Voting" = "الوقت المتبقي للتصويت   ";
+"Left for Submission" = "  الوقت المتبقي للمشاركة";
+
+"ic_activities" = "ic_activities_arabic";
+"ic_activities_dark" = "ic_activities_dark_arabic";
+"ic_activities_light" = "ic_activities_light_arabic";
+
+"ic_achievement" = "ic_achievement_arabic";
+"ic_achievement_dark" = "ic_achievement_dark_arabic";
+"ic_achievement_light" = "ic_achievement_light_arabic";
+
+"ic_discover" = "ic_discover_arabic";
+"ic_discover_dark" = "ic_discover_dark_arabic";
+"ic_discover_light" = "ic_discover_light_arabic";
+
+"ic_feeds" = "ic_feeds_arabic";
+"ic_feeds_dark" = "ic_feeds_dark_arabic";
+"ic_feeds_light" = "ic_feeds_light_arabic";
+
+"ic_messages" = "ic_messages_arabic";
+"ic_messages_dark" = "ic_messages_dark_arabic";
+"ic_messages_light" = "ic_messages_light_arabic";
+
+"ic_profile" = "ic_profile_arabic";
+"ic_profile_dark" = "ic_profile_dark_arabic";
+"ic_profile_light" = "ic_profile_light_arabic";
+
+"Account deleted successfully" = "تم حذف حسابك بنجاح";
+"Your account will be logged out automatically." = "سيتم تسجيل الخروج من حسابك تلقائيًا.";
+"Payment History" = "سجل العمليات";
+"My Wallet" = "محفظة النقود";
+"Active" = "صالحة";
+"Expired" = "منتهية";
+"Delete Account" = "حذف الحساب";
+"Enter valid card number" = "رقم البطاقة الائتمانية غير صحيح";
+"Enter valid date" = "تاريخ إنتهاء البطاقة الائتمانية غير صحيح";
+"Enter valid CVV" = "أدخل الرقم السري الصحيح";
+"Enter valid name" = "الإسم غير صحيح";
+"Are you sure you want to delete card?" = "هل أنت متأكد من حذف البطاقة الائتمانية";
+"Card Expired" = "البطاقة منتهية ";
+"DEFENSE" = "الدفاع";
+"GOAL KEEPING" = "الحراسة";
+"DRIBBLING" = "المحاورة";
+"SHOOTING" = "الشوت";
+"Players already joined" = "اللاعبين منضمين ";
+"ic_my_profile" = "ic_my_profile_arabic";
+"ic_my_profile_active_dark" = "ic_my_profile";
+"ic_my_profile_light" = "ic_my_profile_light_arabic";
+"You have no pending payments" = "لا يوجد لديك طبلات بانتظار الدفع";
+"There are joined players, cannot edit the nationality" = "هناك لاعبين منضمين ، لا يمكنك تعديل الجنسية";
+"Send a private message for good wishes." = "راسلهم وتمنى لهم عيد ميلاد سعيد";
+" Send a good wishes" = " تمنى لهم عيد ميلاد سعيد";
+" Read more" = "المزيد";
+"Click for more details and request to join" = "أدخل وشوف التفاصيل وأطلب المشاركة";
+"Grintafy Streak" = "قرنتافاي ستريك";
+"Appears next to the number of days that you have opened the Application. if you don't open the App for 3 days you will lose your Grintafy Streak." = "قرنتافاي ستريك تظهر بجانب عدد الأيام التي قمت بإستخدام التطبيق خلالها, في حال عدم إستخدام التطبيق لمدة 3 أيام سوف تفقد";
+"Discount" = "مخفض";
+"Enter Promo Code" = "أدخل رمز العرض";
+"Apply" = "تطبيق";
+"Applied" = "مطبق";
+"Answer here" = "أدخل الاجابة";
+"This survey will not show again" = "الإستبيان لن يظهر مرة اخرى";
+"Don't Show Again" = "عدم الإظهار مرة اخرى";
+"Upcoming Tryouts" = "تجارب الأداء القادمة";
+"Created Tryouts" = "تجارب الأداء المنشأة";
+"Success Stories" = "قصص نجاح";
+"Featured Skills" = "مهارات مميزة";
+"Featured Goals" = "أهداف مميزة";
+"Advertisements" = "الإعلانات";
+"Active tryouts" = "تجارب الأداء الحالية";
+"Active games near you" = "تمارين نشطه حولك";
+"Players to watch" = "لاعبين للمشاهدة";
+"Clubs" = "الأندية";
+"Announcement title" = "عنوان الرسالة";
+"Player is unavailable" = "اللاعب غير متوفر";
+"Voting stage will open soon" = "ستبدأ مرحلة التصويت قريبا";
+"The winners will be announced after the end of the vote." = "سيتم الإعلان عن الفائزين بعد إنهاء التصويت";
+
+//New 19 sep 2021
+"No Summer Camps Available" = "لا توجد معسكرات حالية";
+//New 19 sep 2021
+"Camp Price" = "السعر";
+"On Going" = "المعسكرات الجارية";
+"Completed" = "المعسكرات المكتملة";
+"Joining Ended" = "انتهى وقت التسجيل";
+"Register" = "تسجيل";
+"Are you sure you want to withdraw?" = "هل أنت متأكد من الإنسحاب؟";
+"Write the reason..." = "أكتب السبب...";
+"You don't meet the Age restriction" = "عمرك لا يتوافق مع العمر المحدد";
+"Only female allow to join" = "هذا المعسكر خاص بالبنات";
+"Only male allow to join" = "هذا المعسكر خاص بالرجال";
+"No seats left" = "لا يوجد مقاعد متاحة";
+
+"If the club canceled his camp, your money will get back to you" = "في  حال قام النادي بإلغاء المعسكر سوف تسترد المبلغ المدفوع";
+"If you withdraw from the camp before it starts, your money will get back to you." = "في حال قمت بالإنسحاب قبل بدء المعسكر سوف تسترد المبلغ المدفوع";
+"If you faced any problem during the camp , money can be refunded ONLY if you reported  it during the first half of the camp" = "في حال قمت بإبلاغ فريق قرنتافاي عن أي مشكلة في النصف الأول من المعسكر سوف تسترد المبلغ المدفوع";
+
+"About" = "معلومات المعسكر";
+"Description" = "الوصف";
+"Gallery" = "معرض الصور";
+"Coaches" = "المدربين";
+"I agree with the" = "أوافق على ";
+"Terms & Conditions" = "الشروط و الأحكام ";
+"and" = "و";
+"Privacy Policy" = "سياسة الخصوصية ";
+"Privacy_Policy" = "سياسة الخصوصية";
+"Program for" = "مدة المعسكر";
+"Last updated on" = "أخر تحديث في";
+"lefttimer" = "متبقية";
+"Camps" = "المعسكرات";
+"Hide my Reports" = "السماح بمشاهدة تقريري";
+"Other Activities" = "نشاطات أخرى";
+"OtherProfileActivities" = "نشاطات أخرى";
+"You cannot unfollow this account" = "لا يمكن عدم متابعة هذا الحساب";
+"Are you sure you want to withdraw?\nNote: if you withdraw within 7 or less days before the camp starts you will get 0 amount refunded." = " هل أنت متأكد أنك تريد الإنسحاب؟ ملاحظة: في حال قمت بالإنسحاب خلال 7 أيام أو أقل من تاريخ بداية المعسكر لا يمكنك إسترداد المبلغ المدفوع";
+"Games_Match_Type" = " نوع التمرين";
+"Tryout_Match_Type" = "نوع تجربة الأداء";
+"Choose Tryout Type" = "إختر نوع تجربة الأداء";
+"alert.tryout.noDataAvailable" = "لا يوجد بيانات";
+"Your_money_is_safe_tryout" = "مبلغ تجربة الأداء في أمان";
+"Your_money_is_safe_camp" = "مبلغ المعسكر في أمان";
+"off" = "خصم";
+"Expires on:" = "فعال حتى:";
+"to" = "إلى";
+"If the club canceled his tryout, your money will be get back to you." = "في حال قام النادي بإلغاء تجربة الأداء سوف تسترد المبلغ المدفوع";
+"If you withdraw from the tryout before it stars, your money will be get back to you." = "في حال قمت بالإنسحاب قبل بدء تجربة الأداء سيتم إسترداد المبلغ المدفوع";
+"If you faced any problem during the tryout, money can be refunded ONLY if you reported it during the first half of the tryout" = "في حال قمت بإبلاغ فريق قرنتافاي عن أي مشكلة في النصف الأول من تجربة الأداء ستسترد المبلغ المدفوع ";
+"Tryouts calendar" = "جدول تجارب الأداء";
+"My games calender" = "جدول تماريني";
+"For Limited Time" = "لفترة محدودة";
+"Ineligible to rate or vote" = "لا يمكنك التصويت أو التقييم ";
+"This game must have at least 5 joined players to be able to rate and vote." = "خاصية التقييم والتصويت متاحة للتمارين التي تحتوي على 5 لاعبين على الأقل ";
+" more replies" = "إقرا المزيد ";
+"more reply" = "إقرا المزيد ";
+"This game has beed cancelled" = "تم إلغاء التمرين";
+"Online Payment Fees" = "رسوم الخدمة";
+"Views" = "مشاهدات";
+
+"Special Cards" = "الحصول على بطاقات مميزة";
+"Because you're special, we've designed a new Grinta card that suits your uniqueness" = "لأنك مميز، صممنا لك بطاقات جديدة تليق بك وبمهاراتك";
+"Profile Visits" = "معرفة من شاهد ملفك الشخصي";
+"Full access to the list of users who viewed your profile" = "الوصول إلى قائمة الأشخاص الذين شاهدوا ملفك الشخصي";
+"Chat with clubs" = "التواصل مع الاندية";
+"The ability to connect with your favorite clubs" = "تواصل مع أنديتك المفضلة من خلال خاصية الرسائل الخاصة";
+"Priority access to tryouts" = "أولوية الإنضمام في تجارب الاداء";
+"Receive the latest updates of our upcoming tryouts and be the first to join" = "كن أول من تصل لك اخر أخبار الأندية ولك أولوية في الإنضمام لها";
+"Unlock dashboard" = "الدخول إلى صفحة الأداء ";
+"View all your stats through the Dashboard page" = "قم بالإتطلاع على جميع إحصائياتك من خلال صفحة الأداء";
+"Upload longer videos" = "رفع فيديوهات طويلة المدة";
+"Upload up to 2 minutes videos to show off your skills" = " بإستطاعتك الأن رفع فيديوهات طويلة المدة تصل إلى دقيقتين لإظهار مهاراتك أكثر";
+"Monthly game fee" = "رسوم شهريه";
+"No cash, no hassle after the game! Receive your game fees from players monthly" = "رسوم تمارين شهريه من اللاعبين للإنضمام إلى تمارينك";
+"Pinned games" = "تثبيت تمارينك";
+"Pin your games at the top of the game page" = "اعطائك الأفضلية في ظهور تمارينك في أعلى صفحة التمارين";
+"Performance Breakdown" = "إحصائيات أداء";
+"Receive Performance Breakdown on your performance" = "إحصائيات مفصلة عن أداءك من قبل اللاعبين";
+"Verification Badge" = "علامة توثيق لحسابك";
+"Earn their trust! Get verified and have them join you" = "وثق حسابك لجذب اللاعبين لتمارينك";
+"Subscribe" = "إشتراك";
+"View the plan" = "الباقات";
+"Congratulations!" = "مبروك!";
+"Dreamer" = "باقة الحالمين";
+"Organizer" = "منظم التمرين";
+"Take control of your data with our powerful dashboard." = "حسن ادائك الكروي مع الصفحة التحليلية لأدائك";
+"Subscribe now" = "قم بترقية حسابك";
+"to unlock its full potential." = "to unlock its full potential.";
+"Are you curious who is viewing your profile? Subscribe now and unlock the users" = "لمعرفة من قام بمشاهدة ملفك الرياضي قم بترقية حسابك إلى قرنتافاي بلس";
+"and unlock the users." = " إلى قرنتافاي بلس";
+"Chat feature is only available for" = "Chat feature is only available for";
+"Uploading videos longer than 60 seconds is only available for our" = "خاصية رفع الفيديوهات الطويلة متاحه فقط لمستخدمي";
+"Grintafy Plus" = "قرنتافاي بلس";
+"users" = "مستخدمين";
+"Users" = "اللاعبين";
+"Hey Captain, this feature is available only for our" = "حياك يا كابتن، هذه الخاصية متاحه فقط لمستخدمين قرنتافاي بلس";
+"To unlock this feature, you have to upgrade your account to" = "لإستخدام هذه الخاصية عليك ترقية حسابك لقرنتافاي بلس ";
+"Thank you captain you have successfully upgraded your profile to The Dreamer You are now a true Grintafier" = "مبروك كابتن! لقد تمت ترقية حسابك بنجاح إلى باقة الحالمين. أنت الآن ضمن اللاعبين الأكثر تميّزًا داخل التطبيق!";
+"Thank you captain you have successfully upgraded your profile to the organizer! You are now a true Grintafier" = "مبروك كابتن! لقد تمت ترقية حسابك بنجاح إلى باقة المنظمين. أنت الآن ضمن المنظمين الأكثر تميّزًا داخل التطبيق!";
+"Grintafy+" = "قرنتافاي بلس";
+
+"Hey Captain, Chat with club feature is only available" = "حياك يا كابتن، خاصية التواصل مع الأندية متاحة فقط ";
+"Subscribe now and chatting with your favourite club." = "قم بترقية حسابك للتواصل مع ناديك المفضل";
+
+"Hey Captain, uploading videos longer than 60 seconds is only available for" =  "حياك يا كابتن، لرفع فيديو أكثر من 60 ثانية متاح فقط ";
+"Subscribe now to Upload up to 2 minutes videos and show off your skills." = "قم بترقية حسابك وإرفع فيديوهات طويلة المدة تصل إلى دقيقتين";
+"Hey Captain, This Promocode is available only for our" = "حياك يا كابتن، كود الخصم مخصص فقط ";
+"To use this Promocode, upgrade your profile to Grintafy plus" = "لإستخدام كود الخصم قم بترقية حسابك إلى قرنتافاي بلس";
+"Hey Captain, dashboard page is available only for our" = "حياك يا كابتن، صفحة الأداء متاحة فقط ";
+"Hey Captain, change the card is available only for our" =  "حياك يا كابتن، خاصية تغير البطاقات متاحة فقط";
+"Subscribe now to view change the card" = "قم بترقية حسابك لتغير البطاقة";
+"Member since" = "مشترك منذ ";
+"Choose" = "اختر";
+"themes" = "بطاقة";
+"Game Quality" = "جودة التمرين";
+"Commitment" = "الإلتزام";
+"Attitude" = "السلوك";
+"Cooperativeness" = "التعاون";
+"Punctuality" = "دقه المواعيد";
+"This tryout is available only for grintafy plus users" = "تجربة الأداء متاحة فقط لمستخدمين قرنتافاس بلس";
+"Dreamer %@" = "باقة الحالمين %@";
+"Organizer %@" = "باقة المنظمين %@";
+"Zamalek SC" = "الزمالك";
+"Al Ahly SC" = "الأهلي المصري";
+"Al-Ahli Saudi FC" = "الأهلي السعودي";
+"Al-Ittihad Club" = "الإتحاد";
+"Al Hilal SFC" = "الهلال";
+"Al-Nassr FC" = "النصر";
+"Al-Shabab FC" = "الشباب";
+"Real Madrid" = "ريال مدريد";
+"FC Barcelona" = "برشلونة";
+"Paris Saint-Germain" = "باريس سان جيرمان";
+"Juventus F.C." = "يوفنتوس";
+"Manchester United F.C." = "مانشستر يونايتد";
+"A.C. Milan" = "ميلان";
+"Liverpool" = "ليفربول";
+"FC Bayern Munich" = "بايرن ميونخ";
+"Dreamer Package" = "باقة الحالمين";
+"Unlock pro football features with Dreamer package." = "أحصل على مزايا كروية احترافية";
+"Special Cards" = "الحصول على بطاقات مميزة";
+"Show the loyalty for your favorite team with our new football themed Grinta card! Dreamer" = "أظهر حبك لفريقك المفضل مع بطاقة قرنتافاي الجديدة المستوحاة من فريقك!";
+"Priority access to tryouts" = "أولوية الإنضمام في تجارب الاداء";
+"Get early access to upcoming tryouts before official registration and join exclusive tryouts." = "أحصل على فرصة التسجيل المبكر لتجارب الأداء القادمة قبل موعد التسجيل الرسمي و دخول في تجارب أداء حصرية";
+"Exclusive promo codes" = "خصومات خاصة";
+"Get exclusive discounts with promo codes on football games!" = "أحصل على خصومات خاصة على قطة التمرين";
+"Chat with clubs" = "التواصل مع الأندية";
+"The ability to connect with your favorite clubs." = "تواصل مع أنديتك المفضلة من خلال خاصية الرسائل الخاصة";
+"Profile Visits" = "معرفة من شاهد ملفك الشخصي";
+"Full access to the list of users who viewed your profile." = "الوصول إلى قائمة الأشخاص الذين شاهدوا ملفك الشخصي";
+"Upload longer videos" = "رفع فيديوهات طويلة المدة";
+"Show off all of your football skills with ability of uploading up to 2 minutes videos!" = "بإستطاعتك الاّن رفع فيديوهات طويلة المدة تصل إلى دقيقتين لإظهار مهاراتك أكثر";
+"Premium Badge Dreamer" = "وسام مميز";
+"Stand out from the crowd with a golden premium badge on your profile." = "تميّز عن الآخرين بوسام مميز ذهبي على ملفك الشخصي";
+"Unlock Football Dashboard" = "الدخول لصفحة الأداء الكروي";
+"Maximize your football performance with our football analytics section." = "حسّن أدائك الكروي مع الصفحة التحليلية لأدائك";
+"Organizer Package" = "باقة المنظم";
+"Elevate football games management." = "تحسين تجربة تنظيم المباريات";
+"Special Cards" = "الحصول على بطاقات مميزة";
+"Show the loyalty for your favorite team with our new football themed Grinta card!" = "أظهر إنتمائك لفريقك المفضل مع بطاقة قرنتافاي الجديدة المستوحاة من فريقك!";
+"Pin Games" = "تثبيت تمارين";
+"Pin your games at the top of the game page." = "إعطاءك الأفضلية في ظهور تمارينك في أعلى صفحة التمارين";
+"Invite More Players" = "ادعوا لاعبين أكثر";
+"Invite players within 10km to join your football games and expand your team for an exciting match." = "ادعوا لاعبين يبعدون عنك 10كم لمبارياتك وإنضمام لاعبين أكثر لمبارة أكثر حماسية";
+"Verified Badge" = "علامة توثيق لحسابك";
+"Earn their trust! Get verified and have them join you" = "وثق حسابك لزيادة فرص إنضمام اللاعبين لتمارينك";
+"Profile Visits" = "معرفة من شاهد ملفك الشخصي";
+"Full access to the list of users who viewed your profile." = "الوصول إلى قائمة الأشخاص الذين شاهدوا ملفك الشخصي";
+"Premium Badge" = "وسام مميز";
+"Stand out from the crowd with a golden premium badge on your profile." = "تميّز عن الآخرين بوسام مميز ذهبي على ملفك الشخصي";
+"Organizer Spiderweb" = "إحصائيات المنظم";
+"Improve football organizing skills with spiderweb tool insights." = "إرفع من مستوى تقييم تنظيمك للمباريات من صفحة الإحصائيات";
+"Renew" = "جدد الإشتراك";
+
+"Hey Captain, dashboard page is available only for our Grintafy Plus users" = "حياك يا كابتن، صفحة الأداء متاحة فقط لمستخدمين قرنتافاي بلس";
+"Upgrade to Grintafy Plus for exclusive access to the Dashboard page and elevate your game." = "أشترك في قرنتافاي بلس للحصول على دخول حصري على الصفحة التحليلية لأدائك";
+"Hey Captain, uploading videos longer than 60 seconds is  available only for our Grintafy Plus users" = "حياك يا كابتن، لرفع فيديو أكثر من 60 ثانية متاح فقط لمستخدمين قرنتافاي بلس";
+"Upgrade to Grintafy Plus: Dreamer Package, to showcase your football talent with 2-minute clips and get discovered by coaches and scouts." = "قم بالترقية إلى باقة الحالمين في قرنتافاي بلس لعرض مواهبك بمقاطع فيديو لمدة دقيقتين لفرصة إكتشاف مهاراتك من قِبَل المدربين والمراقبين";
+"Hey Captain, Chat with club feature is only available for our Grintafy Plus users" = "حياك يا كابتن، خاصية التواصل مع الأندية فقط لمستخدمين قرنتافاي بلس";
+"Upgrade to Grintafy Plus: Dreamer package, connect with your favorite football clubs and unlock endless opportunities for success." = "قم بالترقية إلى باقة الحالمين في قرنتافاي بلس و تواصل مع أندية كرة القدم المفضلة لديك وأتيح لنفسك العديد من الفرص لتحقيق النجاح.";
+"Hey Captain, This Promocode is available only for our Grintafy Plus users." = "حياك يا كابتن، كود الخصم مخصص فقط لمستخدمين قرنتافاي بلس ";
+"Upgrade to Grintafy Plus: Dreamer Package, get exclusive promo codes and save money on your football games." = "أحصل على أكواد حصرية للتمارين  ووفِّر مع باقة الحالمين في قرنتافاي بلس";
+"Hey Captain, Pin Games is only available for Grintafy Plus (Organizers Package) users" = "حياك يا كابتن، تثبيت التمارين مخصص فقط لمستخدمين قرنتافاي بلس";
+"Upgrade to Grintafy Plus: Organizer Package, pin your game to the top, and attract more players to join your game!" = "قم بالترقية إلى باقة المنظمين في قرنتافاي بلس و ثبت تمارينك في أعلى صفحة التمارين لإنضمام لاعبين أكثر لتمارينك";
+"Hey Captain, Performance Breakdown is only available for Grintafy Plus (Organizers Package) users" = "حياك يا كابتن، صفحة الإحصائيات متوفرة فقط لدى مشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus: Organizer Package, Improve your football organizing skills with spiderweb tool insights." = "قم بالترقية إلى باقة المنظمين في قرنتافاي بلس و أرفع من مستوى تقييم تنظيمك للمباريات من صفحة الإحصائيات ";
+"Hey Captain, Invting Players beyond 5KM is only available for Grintafy Plus (Organizers Package) users" = "حياك يا كابتن، دعوة لاعبين أكثر من 5 كم متوفرة فقط لدى مشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus: Organizer Package, Invite players within 10kmexpand to join your football games and your team for an exciting match" = "قم بالأشتراك في قرنتافاي بلس و ادعو لاعبين يبعدون عنك 10 كم لمبارياتك و ضم لاعبين أكثر لمباراة أكثر حماسية";
+"Hey Captain, this feature is available only for our Grintafy Plus users" = "حياك يا كابتن، هذه الخاصية متاحه فقط لمستخدمين قرنتافاي بلس";
+"To unlock this feature, you have to upgrade your account to Grintafy Plus" = "لإستخدام هذه الخاصية عليك ترقية حسابك لقرنتافاي بلس";
+"G+ Tryouts" = "G+ تجارب اداء";
+"G+ Games" = "G+ تمارين";
+"There are 0 players near you" = "لا يوجد لاعبين حولك";
+"Hey Captain, this Tryout is available only for our Grintafy Plus users" = "حياك يا كابتن، تجربة الأداء  متاحه فقط لمستخدمين قرنتافاي بلس";
+"To join , you have to upgrade your account to Grintafy Plus" = "للإنضمام  عليك ترقية حسابك لقرنتافاي بلس";
+"Sorry the subscription is already active on another account" = "تم الإشتراك في هذه الباقه مسبقا من حساب اّخر";
+"Profile Card has been \n successfully updated" = "لقد قمت بتحديث الكرت بنجاح";
+"As a Grintafy Plus game, the organizer of this game is a verified Plus member. After the game, you'll have the opportunity to rate your experience and provide valuable feedback to help the organizer continue to improve and provide even better events in the future. Join now and experience the difference of playing with a Grintafy Plus member!" = "هذه مباراة منظمة بدعم قرنتافاي بلس، فإن منظم هذه المباراة عضو لقرنتافاي بلس موثَّق. بعد الإنتهاء من المباراة، ستتاح لك الفرصة لتقييم تجربتك وتقديم ملاحظات قيمة للمنظم للمساعدة في التحسين وتقديم مباريات أفضل في المستقبل. إنضم الآن وجرب الفرق عند اللعب مع عضو قرنتافاي بلس!";
+"As a Grintafy Plus: Dreamer Package member, you will have access to our exclusive premium tryouts, which are specifically designed for our premium users. These tryouts are not available to non-premium users, and are created to provide our premium members with a unique and competitive advantage. By participating in our premium tryouts, you will have the opportunity to showcase your skills and abilities in a highly selective and supportive environment, increasing your chances of success and taking your career to the next level." = "بصفتك مشترك في قرنتافاي بلس: باقة الحالمين، ستحصل على دخول حصري إلى تجاربنا المميزة المصممة خصيصًا لمستخدمي قرنتافاي بلس: باقة الحالمين. هذه التجارب غير متاحة للمستخدمين الغير مشتركين في قرنتافاي بلس: باقة الحاليمن، وتم إنشاؤها لتوفير ميزة تنافسية فريدة لأعضائنا المميزين. من خلال المشاركة في تجاربنا المميزة، ستتاح لك الفرصة لعرض مهاراتك وقدراتك في بيئة إختيارية وداعمة بشكل كبير، مما يزيد من فرص نجاحك ويساعدك على النجاح بمسيرتك الكروية.";
+"Hey Captain, uploading videos longer than 60 seconds is available only for our Grintafy Plus users" = "حياك يا كابتن، لرفع فيديو أكثر من 60 ثانية متاح فقط لمستخدمين قرنتافاي بلس";
+"Upgrade to Grintafy Plus: Dreamer Package, to showcase your football talent with 2-minute clips and get discovered by coaches and scouts." = "قم بالترقية إلى باقة الحالمين في قرنتافاي بلس لعرض مواهبك بمقاطع فيديو لمدة دقيقتين لفرصة إكتشاف مهاراتك من قِبَل المدربين والمراقبين";
+"Video duration can't be more than 2 mins" = "يجب ألا تزيد مدة الفيديو عن دقيقتين";
+"dreamer_2" = "Grintafy-Plus---Dreamer-2";
+"dreamer_3" = "Grintafy-Plus---Dreamer-3";
+"dreamer_4" = "Grintafy-Plus---Dreamer-4";
+"dreamer_5" = "Grintafy-Plus---Dreamer-5";
+"dreamer_6" = "Grintafy-Plus---Dreamer-6";
+"dreamer_8" = "Grintafy-Plus---Dreamer-8";
+"dreamer_9" = "Grintafy-Plus--DreamerAR9";
+"organizer_2" = "organizer_2_arabic";
+"organizer_3" = "Grintafy-Plus---Organizers-3AR";
+"organizer_4" = "Grintafy-Plus---Organizers-4";
+"organizer_5" = "organizer_5";
+"organizer_6" = "Grintafy-Plus---Dreamer-7";
+"organizer_7" = "Grintafy-Plus---Organizers-7";
+"organizer_8" = "organizer_near_by_arabic";
+"organizer_9" = "Grintafy-Plus---Organizers-6";
+"package_goat_en" = "Grintafy-Plus---Dreamer-1";
+"To join , you have to upgrade your account to Grintafy Plus" = "للإنضمام  عليك ترقية حسابك لقرنتافاي بلس";
+"Hey Captain, this Tryout is available only for our Grintafy Plus users" = "حياك يا كابتن، تجربة الأداء  متاحه فقط لمستخدمين قرنتافاي بلس";
+"Manage Subscription" = "تفاصيل الإشتراك";
+"Change Card" = "تغيير البطاقة";
+"The GOAT" = "الـ GOAT";
+"Organizers" = "باقة المنظمين";
+"Dreamers" = "باقة الحالمين";
+"Thank you, Captain! You have successfully upgraded your profile to The G.O.A.T. Package. You are now amongst the elite!" = "مبروك كابتن! لقد تمت ترقية حسابك بنجاح إلى باقة الG.O.A.T. أنت الآن ضمن اللاعبين الأكثر تميّزًا داخل التطبيق";
+"The GOAT package" = "باقة الـ GOAT";
+"Introducing our new G.O.A.T. package - now get the best of both worlds in one subscription" = "نقدّم لكم باقتنا الG.O.A.T الجديدة - الآن احصلوا على ميزات كل من الباقتين في إشتراك واحد!";
+"Tryout is full , please try another tryouts" = "تجربة الأداء مكتملة يمكنك الإنضمام إلى تجارب أداء اخرى";
+"Grintafy Technologies" = "قرنتافاي";
+"OTP sent to" = "تم إرسال رمز التفعيل إلى";
+"Mobile number not valid" = "رقم الجوال غير صحيح ";
+"Field cannot be empty" = "الرجاء إدخال البيانات المطلوبة";
+"Please enter the full name" = "الرجاء إدخال الإسم الكامل ";
+"Please enter the username" = "الرجاء إدخال إسم المستخدم ";
+"Please enter the password" = "الرجاء إدخال كلمة المرور ";
+"Please enter the date of birth" = "الرجاء إدخال تاريخ الميلاد";
+"Please select a country" = "الرجاء إختيار الدولة ";
+"Please select a city" = "الرجاء إختيار المدينة ";
+"Please select a nationality" = "الرجاء إختيار الجنسية ";
+"Please choose country first" = "الرجاء إختيار الدولة أولا";
+"Select Primary Position" = "إختر مركزك الأساسي";
+"Select Secondary Position" = "إختر مركزك الثانوي";
+"Overall Rating" = "التقييم";
+"Not Set" = "أضف التقييم";
+"NOT SET" = "أضف التقييم";
+"Are you sure you want to delete your account?" = "هل أنت متأكد من حذف الحساب؟ ";
+"When you delete your account, photos comment and likes and all other data will be removed permanently." = "عند حذف الحساب، سيتم إزالة الصور و التعليقات و الإعجاب و جميع البيانات الأخرى بشكل دائم ";
+"Phone number cannot be edited because it is already linked with the current existing account." = "لا يمكن تعديل رقم الهاتف لإرتباطه مع الحساب الجاري حالياً";
+"Email cannot be edited because it is already linked with the current existing account." = "لا يمكن تعديل البريد الإلكتروني لإرتباطه مع الحساب الجاري حالياً";
+"Restore Purchases" = "إستعادة المشتريات";
+"Tryout is ongoing, you can rate players after the game is finished" = "تجربة الاداء بيتلعب تقدر تقيم بعد إنتهاء تجربة الاداء.";
+"Tryout is ongoing, you can upload score card after game is finished" = "تجربة الاداء بيتلعب تقدر تدخل الإحصائيات بعد إنتهاء تجربة الاداء.";
+"Tryout is ongoing, you can rate field after the game is finished" = "تجربة الاداء بيتلعب، تقدر تقيم الملعب بعد إنتهاء تجربة الاداء.";
+"Tryout is ongoing, you can vote for man of the match after the game is finished" = "تجربة الاداء بيتلعب تقدر تصوت بعد إنتهاء تجربة الاداء.";
+"Active Challenges" = "تحديات جديدة";
+"Expired" = "تجارب الأداء السابقة";
+"Restore purchases completed successfully" = "تمت إستعادة المشتريات بنجاح";
+"Grintafy support changed their account from \" Grintafy Support\" to a new account \" Grintafy\". For help, use the updated account name." = "قام فريق دعم قرنتافاي بتغيير حسابه من \"Grintafy Support\" إلى الحساب جديد \"Grintafy\". للحصول على المساعدة، الرجاء التحدث إلى حساب قرنتافاي.";
+"Please enable in-app purchases in your device settings to proceed. Instructions: Go to Settings > Screen Time > Content & Privacy Restrictions > iTunes & App Store Purchases > In-App Purchases > Allow" = "لرجاء تفعيل خاصية الشراء داخل التطبيق من خلال إعدادات الجهاز الإعدادات > مدة إستخدام الجهاز >قيود المحتوى و الخصوصية  >مشترياتiTunes &App store  <  السماح";
+"In-App Purchases Disabled" = "خاصية الشراء داخل التطبيق غير مفعلة";
+"Please enter the national ID" = "الرجاء إدخال رقم الهوية الوطنية";
+"National ID should be between 10 -15 digits" = "رقم الهوية يجب ان يكون من 10-15 رقم ";
+
+"Verify phone number" = "التحقق من رقم الجوال";
+"Verify your phone number" = "التحقق من رقم الجوال";
+"SMS will be sent to" = "سيتم إرسال رمز التحقق إلى رقم الجوال ";
+"Resend SMS" = "إعادة إرسال";
+"Verify Email Address" = "تحقق من البريد الإلكتروني";
+"Verify your email" = "تحقق من البريد الإلكتروني";
+"Email will be sent to" = "سيتم ارسال الرمز إلى";
+"Resend email" = "إعادة إرسال";
+"Let's Go" = "أنطلق ";
+"Enable Biometrics" = "تفعيل معرف الوجه أو البصمة";
+//-----------------------
+
+
+"JOIN NOW" = "شارك الاّن";
+"JOIN" = "شارك";
+"mins" = "دقائق";
+"min" = "دقائق";
+"GALLERY" = "معرض الصور";
+"Fields in your country are currently unavailable" = "خاصية حجز الملاعب في دولتك غير متوفرة حالياً.";
+"No Longer Data Available" = "هذا اللاعب غير نشط حاليا";
+"Write the reason" = "أكتب السبب";
+"Please write your reason for deleting account" = "أكتب سبب حذف الحساب";
+"Select reason for deleting account" = "إختر سبب حذف الحساب";
+"Players near me" = "لاعبين نشيطين حولك";
+"What are you looking for?" = "حابب تكتشف أكثر؟";
+"Re-enter password" = "إعادة إدخال كلمة المرور";
+"Are you sure you want to close this survey?" = "هل أنت متأكد من إغلاق الاستبيان؟";
+"Please enter promo code" = "الرجاء إدخال كود الخصم";
+"Captain you need to put your stats after each game to get the points" = "يا كابتن يا لعيب تحتاج إنك تسجل إنجازاتك بعد كل تمرين للحصول على النقاط التالية";
+"There’s no players to rate, please Join a game to rate other players" = "لا يوجد لاعبين ، للتقييم يرجى الإنضمام إلى التمارين القادمة";
+"There’s no players to vote for, please Join a game to vote for other players" = "لا يوجد لاعبين ، للتصويت يرجى الإنضمام إلى التمارين القادمة";
+"Qualified Players" = "المؤهلين لتجارب الأداء ";
+"Tryout is full , please try another tryout" = "تجربة الأداء مكتملة, الرجاء الإنضمام إلى تجرة اخرى";
+
+"Payment Pending" = "بانتظار الدفع";
+"Team A Players" = "(A) لاعبين فريق ";
+"Team B Players" = "(B) لاعبين فريق ";
+"Challenge" = "منافسه";
+"ChallengeGame" = "خليك كابتن";
+"Next Step" = "التالي";
+"Fields" = "الملاعب";
+"Fixture" = "جدولي ";
+"Please confirm your STC pay number" = "يرجى تأكيد رقم STC Pay الخاص بك";
+
+// Started on 14 March 2024
+"feed.createnewpost" = "نشر محتوى جديد";
+"feed.createnewchallenge" = "إنشاء منافسة جديدة";
+"Positions" = "مركز اللعب ";
+"Select Country" = "إختر البلد";
+"Select City" = "إختر المدينة";
+"gallery.continue" = "متابعة";
+"gallery.newpost" = "محتوى جديد";
+"gallery.newchallenge" = "منافسة جديدة";
+"createPost.adddescription" = "إضافة وصف";
+"createPost.descriptionplaceholder" = "أضف وصف للمحتوى و أستخدم @ لعمل منشن لصديقك و # لإضافة هاشتاق";
+"createPost.addpostdescription" = "إضافة وصف للمحتوى";
+"createPost.addcategory" = "إختر الفئة";
+"createPost.postmedia" = "نشر المحتوى";
+"createChallenge.selectchallengetype" = "إختر نوع المنافسة";
+"createChallenge.challenegetype" = "نوع المنافسة";
+"createChallenge.challengeuser" = "منافسة مخصصة ";
+"createChallenge.challengeall" = "منافسة عامه";
+"createChallenge.usernamechallengeduser" = "اختر المنافسين";
+"createChallenge.postchallenge" = "إنشر المنافسة";
+"createChallenge.userselect" = "استخدم علامة @ لاختيار اللاعبين ترغب بمنافستهم ";
+"feed.votenow" = "صوت الاّن";
+"challenge.challengedetail" = "تفاصيل المنافسة";
+"challenge.taptovote" = "إنقر للتصويت";
+"challenge.selecttaguser" = "الرجاء إختيار اللاعبين";
+" joined this game" = " لاعب واحد من أصدقائك مُنضم للتمرين";
+"Captains" = "الكباتن";
+"Number of Players Needed" = "عدد اللاعبين المطلوبين";
+"Upload The Score" = "نتيجة التمرين ";
+"Number of Players per Team" = "عدد اللاعبين في كل فريق";
+"Please enter Credit Card number" = "الرجاء إدخال رقم البطاقة";
+" and " = " و ";
+"other friends joined this game" = "أصدفائك منضمين للتمرين";
+"other friend joined this game" = "صديقك منضم للتمرين";
+"Age cannot be less than 8" = "يجب الا يقل العمر عن 8 سنوات";
+"Age cannot be more than 60" = "جب الا يزيد العمر عن 60 سنه";
+"areyousurefilter" = "هل انت متأكد من مسح الفلتر";
+"Play" = "إلعب";
+"Discover" = "أكتشف";
+"DiscoverDash" = "أكتشف";
+"Tryout Price + Platform Fees" = "مبلغ تجربة الأداء + رسوم المنصة";
+"Game Price + Platform Fees" = "مبلغ التمرين + رسوم المنصة";
+"Messages" = "رسائل";
+"Chat" = "مجتمعي";
+"Plus" = "بلس";
+"See More Details" = "المزيد من التفاصيل ";
+"Get to Know Me" = "معلوماتي الشخصية";
+"Weight" = "الوزن";
+"Height" = "الطول";
+"Foot" = "قدمي المفضلة";
+"Favourite Club" = "فريقي المفضل";
+"Jersey Number" = "رقم التيشيرت المفضل";
+"Favourite Brand" = "براندي المفضل";
+"Who I Played For" = "مسيرتي الكروية";
+"See Less Details" = "أقل";
+"Edit Profile Details" = "تعديل الملف الرياضي";
+"Player Stats" = "إحصائيات اللعب";
+"The best list" = "قائمة الأفضل";
+"Position" = "المركز";
+"Primary Position" = "مركز اللعب الأساسي";
+"Secondary Position" = "مركز اللعب الثانوي ";
+"Organiser Stats" = "إحصائيات التنظيم";
+"Organised" = "التمارين المنظمة";
+"Skills" = "المهارات";
+"Ranking" = "تصنيفك";
+"Worldwide" = "أنحاء العالم";
+"Nation" = "الجنسية";
+"Country" = "البلد";
+"Year of Birth" = "تاريخ الميلاد";
+"Game Detail" = "تفاصيل التمرين";
+"Join Now" = "خليك الكابتن ";
+"Group Chat" = "قروب التمرين";
+"Announcement" = "الرسائل الجماعية";
+"Join Team A" = "إنضم لفريق A";
+"Join Team B" = "إنضم لفريق B";
+"Select your reason" = "الرجاء اختيار السبب";
+"Invite players to your group" = "ادعوا لاعبين أكثر";
+"Search Players" = "بحث عن لاعب ";
+"Left" = "لإنتهاء قروب التمرين";
+"Avr. Games\nMonthly" = "معدل التمارين\nبالشهر ";
+"Avr. Rating\nPer Game" = "معدل التقييم\nبالتمرين";
+"Favourite\nDay" = "اليوم\nالمفضل";
+"Favourite\nTime" = "الوقت\nالمفضل";
+"Edit Card" = "تغيير البطاقة";
+"Edit Image" = "تغيير الصورة";
+"Edit Header" = "تغيير الخلفية";
+"Full Name" = "الإسم الكامل";
+"Username" = "إسم المستخدم";
+"Email Address" = "البريد الإلكتروني";
+"Phone Number" = "رقم الجوال";
+"STC Pay Number" = "أدخل رقم STCPAY";
+"City" = "المدينة";
+"Bio" = "معلومات عنك";
+"Game Gender" = "الجنس";
+"Invite People" = "ادعو اللاعبين";
+"Total Payment" = "إجمالي المبلغ";
+"Total PaymentAttendence" = "اجمالي المبلغ";
+"Withdrawal Reasons:" = "سبب الانسحاب:";
+"Remaining" = "المبلغ المتبقي";
+"Received" = "المبلغ المستلم";
+"Pay" = "ادفع";
+"Payment" = "بإنتظار الدفع";
+"Grintafy Notifications" = "اشعارات قرنتافاي";
+"Check Games" = "ابحث عن تمرين";
+"Payments" = "بإنتظار الدفع";
+"Games found for you" = "تمارين مناسبة لك";
+"Tryouts found for you" = "تجارب اداء مناسبة  لك";
+"Fields found for you" = "ملاعب مناسبة لك";
+"Users found for you" = "تم ايجاد لاعب";
+"Hey Captain , Upload cover image is only available for Grintafy Plus users." = "حياك يا كابتن ، إضافة خلفية التمرين متاحة فقط لمستخدمي قرنتافاي بلس";
+"To add a new background to your game, you must subscribe to Grintafy Plus." = "لإضافة خلفية جديدة للتمرين يجب الإشتراك في قرنتافاي بلس";
+"Hey Captain, Organize cash games is available only for our Grintafy Plus  (Organizers Package) users" = "حياك يا كابتن، تنظيم التمارين متاح فقط لمشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus (Organizers Package) to be able to Organize cash games and elevate your game" = "اشترك الان في قرنتافاي بلس لإمكانية تنظيم التمارين";
+"Subscribe to Grintafy Plus" = "اشترك في قرنتافاي بلس";
+"Select category" = "اختار القسم";
+"SelectcategoryPost" = "اختر نوع الفيديو";
+"Select activity" = "حدد اختيارك";
+"Bookings" = "الحجوزات";
+"Invite" = "الدعوات";
+"Invitess" = "الدعوات";
+"Request" = "طلبات الانضمام";
+"Requests" = "الطلبات";
+"Earn" = "احصل على";
+"Coin" = "كوينز";
+"Game" = "تمرين";
+"Camp" = "معسكر";
+"Field" = "الملاعب";
+"Team A" = "A فريق";
+"Team B" = "B فريق";
+"Captain A" = " A كابتن";
+"Captain B" = "B كابتن";
+"You have already voted but voting period has not ended yet." = "لقد قمت بالتصويت ولكن مدة التصويت لم تنتهي بعد";
+"Invite captain" = "اتحدى كابتن";
+"No Results Found" = "لا يوجد بيانات";
+"Amateur" = "هاوي";
+"amateur" = "هاوي";
+"Intermediate" = "محترف";
+"intermediate" = "محترف";
+"Pro" = "أسطوري";
+"pro" = "أسطوري";
+"Select Captains" = "حدد الكباتن";
+"Cancel request" = "الغي الطلب";
+"Accepted" = "قبول الطلب";
+"Support" = "الدعم";
+"Invite Players" = "ادعو اللاعبين";
+"Subscribe to Grintafy+" = "اشترك في قرنتافاي بلس";
+"By joining subscribing, you agree to our" = "من خلال إشتراكك فإنك توافق";
+"Purchase Terms and Conditions" = "على جميع شروط وأحكام الشراء داخل التطبيق";
+"Please agree terms and conditions to continue" = "الرجاء الموافقة على الشروط والاحكام للأستمرار";
+"Select man of the match" = "صوت لأفضل لاعب في التمرين";
+"Right" = "Right";
+"Create new group" = "إنشاء مجموعة جديدة";
+"New Chat" = "محادثة جديدة";
+"Unread" = "غير مقروءة";
+"Search in messages" = "البحث في الرسائل";
+"Joined Players" = "اللاعبين المنضمين";
+"Rate Organizer" = "قيم المنظم";
+"You already rated the players" = "تم تقييم جميع اللاعبين";
+"your vote makes future games more competitive and helps players enhance their football CV" = "تصويتك يساعد من رفع الحماس في التمارين و يساعد اللاعبين في تطوير ملفهم الرياضي";
+"joined players View the list of joined players" = "الاطلاع على قائمة اللاعبين المنضمين";
+"Tryout Detail" = "تفاصيل تجارب الأداء";
+"Upcoming Camps" = "المعسكرات القادمه";
+"Expired Camps" = "المعسكرات السابقة";
+"Right" = "يمين";
+"Leftt" = "يسار";
+"Select Favourite Brand" = "اختر البراند المفضل";
+"Select Favourite Club" = "اختر النادي المفضل";
+"Select the no show players" = "اختر اللاعبين الذين لم يحضروا";
+"Share the games score card, your goals, assists and nutmegs… show them that you have Grinta!" = "شارك متابعينك بنتيجة لعبك في التمرين من أهداف, أسست , كباري ... وريهم ان عندك قرنتا!";
+"OrganizerTryout" = "النادي";
+"proceed payment" = "اكمل اجراءات الدفع";
+"cancelpay" = "الغاء";
+"Upcoming Camps" = "المعسكرات القادمه";
+"Expired Camps" = "المعسكرات السابقة";
+"Buy" = "اشتري";
+"GameSectionn" = "التمارين";
+"ReviewsPlayed" = "التعليقات";
+"No Data Found" = "لا يوجد بيانات";
+"Pending Payment" = "بإنتظار الدفع";
+"Invited" = "تم دعوته";
+"Subscribe to Grintafy+ to pin your games" = "لتثبيت تمارينك  اشترك في قرنتافاي بلس";
+"cash" = "كاش";
+"Write your review" = "اكتب تعليق";
+"VoteRate" = "قييم";
+"Round" = "الجولة";
+"did’t enter prediction" = "لم تدخل التوقعات";
+"You Get" = "لقد حصلت على";
+"Please select score for both teams." = "الرجاء اختيار النتيجة لكلا الفريقين";
+"Search People by Username" = "أبحث عن لاعبين بإسم المستخدم";
+"Your phone number is required, please enter your phone number." = "الرجاء ادخال رقم الجوال الخاص بك";
+"Click Here" = "أضغط هنا";
+"To create new STC Pay account" = "لإنشاء حساب STC Pay جديد.";
+"Payment Summary" = "تفاصيل الدفع";
+"TryoutsFilter" = "تجارب الأداء";
+"OnlineNotification" = "الدفع الالكتروني";
+"Vote Now" = "صوت الان";
+"left for voting Man" = "متبقي للتصويت";
+"Flag Players" = "اللاعبين لم يحضرو";
+"Do you want to exclude these players from the vote?" = "هل تريد استبعاد هؤلاء اللاعبين من التصويت؟";
+"Download Invoice" = "تحميل الفاتورة";
+"ENTER PHONE NUMBER" = "الرجاء ادخال رقم الجوال";
+"You already rated the organizer" = "تم تقييم المنظم";
+"Please enter age group from" = "Please enter age group from";
+"Tryout group" = "قروب تجربة الاداء";
+"AcceptCap" = "قبول";
+"Use your device biometrics next time you log in" = "استخدام المعرف الخاص بالجوال";
+"Once biometrics is set up, you will always be able to use it for log-in" = "عند اكمال تعريف الوجه والبصمة، يمكنك دائما تسجيل الدخول بواسطتهما";
+"Face ID" = "تعريف الوجه";
+"Touch ID" = "Touch ID";
+"Rate PlayersNew" = "تقييم اللاعبين";
+"Rate with details" = "تقييم مفصل";
+"Finish Rating" = "حفظ";
+"No man of the match selected" = "لم يتم التصويت لرجل المباراة";
+"Be the first game organizer in your area" = "كن اول من ينظم التمرين";
+"Organise a game and invite your friends!" = "نظم تمرين وادعو اصدقاءك";
+"Create Game" = "نظم التمرين";
+"Insufficient balance to pay with G-Coins" = "لا يوجد رصيد كافي للدفع بالجي كوينز تقدر تشحن رصيدك من صفحة الجي كوينز";
+"Be Ready tryout is coming" = "خليك جاهز التجارب قادمة";
+"Field Detail" = "تفاصيل الملعب";
+"All Reviews" = "التعليقات";
+"Sorry but you cannot vote in your battle." = "لا يمكنك التصويت في المنافسه الخاصه بك";
+"Sorry but you cannot send gift in your battle." = "لا يمكنك التصويت في المنافسه الخاصه بك";
+"Add which position you play and your skills to enjoy Grintafy even more" = "اضف مركزك داخل الملعب و مهاراتك للإستمتاع بتطبيق قرنتافاي أكثر";
+"Add Position and Attributes" = "أضف مهاراتك";
+"Be ready tryout is coming" = "خليك جاهز التجارب قادمة";
+"Organizer_Stats" = "منظم تمارين";
+"PostsMeProfile" = "المنشورات";
+"followingMe" = "المتابعٌون";
+"followersMe" = "المتابعِين";
+"ViewsMe" = "المشاهدات";
+"followersOther" = "المتابعِين";
+"followingOther" = "المتابعٌون";
+"Get to Know Me Other" = "المعلومات الشخصية";
+"Who I Played For Other" = "المسيرة الكروية";
+"StatsOther" = "الإحصائيات";
+"PostsProfileOther" = "المنشورات";
+"DashboardOther" = "مؤشرات الأداء";
+"PostsProfileMe" = "منشوراتي";
+"AgeGroupGameFilter" = "الفئة العمرية";
+"or" = "أو";
+"PayCoin" = "ادفع";
+"Coins" = "كوينز";
+"JoinedTitleForList" = "اللاعبين المنضمين";
+"Whatsapp link is not allowed to be added in the description." = "لا يمكن اضافة رابط الواتساب في الوصف";
+"Gender" = "الجنس";
+"Mix" = "مشترك";
+"cancel" = "إلغاء";
+"Add new activity" = "إضافه محتوى";
+"Start conversation" = "تواصل مع اللاعبين";
+"ProfileMenu" = "ملفي الرياضي";
+"ActivitesMenu" = "نشاطاتي";
+"Success Stories" = "قصص النجاح";
+"Location: Nearest First" = "المكان: الأقرب اولاَ";
+"Rating: Higher First" = "التقييم: الأعلى اولاَ";
+"Best Video" = "أفضل الفيديوهات";
+"InvitePlayers" = "دعوة للتمرين";
+"Activity" = "نشاطاتي";
+"MessagesMenu" = "محادثاتي";
+"SettingsMenu" = "الإعدادات";
+"Notification" = "الإشعارات";
+"Highlight" = "الفيديوهات";
+"Me" = "أنا";
+"Click on the icon and discover everything about you as a player" = "اضغط على الأيقونة و اكتشف كل شيء يخصك كلاعب";
+"With a single tap" = "بضغطة زر";
+"You'll access your profile, activities, messages, and settings" = "راح توصل للملف الشخصي ، نشاطاتك ، الرسائل و الإعدادات";
+"Don't miss the new updates" = "لا يفوتك الجديد";
+"The red Grintafy icon means a call from Grintafy for you, and you must respond" = "علامة القرنتا الحمراء يعني نداء القرنتا لك و واجب أنك تلبي";
+"G Coins" = "جي كوينز";
+"Market Place" = "المتجر";
+"Rush" = "تمارين رش";
+"Hey Captain! No Rush games yet" = "هلا كابتن! لا توجد مباريات حاليا";
+"Stay tuned for exciting matchups" = "ترقب مباريات رش وكن اول من ينضم لها";
+"Code" = "سجل القسائم";
+"Redeem" = "بطاقات الهدايا";
+"redeem" = "استبدل";
+"Only available for our\n Grintafy Plus" = "Only available for our\n Grintafy Plus";
+"Choose Card value" = "اختر قيمة البطاقة";
+"Click here to view" = "اضغط هنا للاطلاع على";
+"Terms of use" = "شروط الاستخدام";
+//"How to use" = "كيفية الاستخدام";
+"How to use" = "طريقة الاستخدام";
+"Your Redeem code" = "رمز قسيمتك";
+"Your Pin code" = "رمز التفعيل";
+"Pin Code" = "رمز التفعيل";
+"Redeem Code" = "الكوبون الخاص بك";
+"Pin code copied" = "تم نسخ رمز التفعيل";
+"Copy Code" = "نسخ القسيمة";
+"Redeem code copied" = "تم نسخ رمز القسيمة";
+"Your code will expire on" = "ستنتهي القسيمة بتاريخ";
+"&And" = "و";
+"TOTW" = "فريق الاسبوع";
+"Hey Captain, this challenge is available only for our Grintafy Plus users" = "حياك يا كابتن، هذا التحدي متاح فقط لمشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus to be able to join this challenge." = "اشترك الان في قرنتافاي بلس لإمكانية للانضمام بالتحدي";
+"You can not include links in messages" = "لا يمكنك ارسال روابط في الرسائل";
+"You can not enter more than 5 numbers in game description" = "لا يمكنك إدخال أكثر من 5 أرقام في وصف اللعبة";
+"Game Description" = "وصف التمرين";
+"Vouchers applicable" = "القسائم المتاحة";
+"Tryout Description" = "وصف تجربة الأداء";
+"You can not enter more than 3 numbers in game title" = "لا يمكنك إدخال أكثر من 3 أرقام في عنوان اللعبة";
+"You can not enter more than 3 numbers in username" = "لا يمكنك إدخال أكثر من ٣ أرقام في اسم المستخدم";
+"You can not enter more than 3 numbers in fullname" = "لا يمكنك إدخال أكثر من ٣ أرقام في اسم المستخدم";
+"By joining Game, you agree to our Pay Later Terms and Conditions and Privacy Policy" = "بإنضمامك إلى التمرين، فإنك توافق على شروط وأحكام الدفع لاحقًا وسياسة الخصوصية";
+"Pay Later Terms and Conditions" = "شروط وأحكام الدفع لاحقًا";
+"Not Paid" = "غير مدفوع";
+"Paid Online" = "مدفوع اونلاين";
+"Paid Cash" = "مدفوع كاش";
+"TOTM" = "فريق الشهر";
+"Age group is not valid" = "يجب الا يزيد العمر عن 60";
+"Are you sure you want to select these players as captains?" = "هل متأكد من اختيارك للاعب كابتن للفريق ؟";
+"Performance" = "ادائي";
+"Join the battle and earn 500 Gcoins" = "شارك في المنافسات واحصل على 500جي كوينز";
+"Vote now for the best video" = "صوت الان للمشاركة الأفضل";
+"Check the results" = "شاهد النتايج";
+"Specific stores to redeem coins" = "متاجر مميزة لإستبدال الجي كوينز";
+"Exclusive and customized stores just for you" = "توفر متاجر مميزة و مخصصة لك فقط";
+"Team sorting" = "امكانية فرز الفريق قبل التمرين";
+"The organizer can sort the participating players before the game begins" = "يستطيع المنظم فرز اللاعبين المنضمين قبل بدء التمرين";
+"Modify and change player rate" = "تعديل وتغيير طاقات اللاعب";
+"Ability to modify the player's stats and edit their personal card" = "امكانية تعديل طاقات اللاعب وتعديل بطاقته الشخصية";
+"Organize cash games" = "الإنضمام او تنظيم التمارين";
+"Enabling the organizer to create cash games" = "اتاحة خاصية الإنضمام او تنظيم التمارين";
+"Join cash games" = "الإنضمام او تنظيم التمارين";
+"Enabling the players to join cash games" = "اتاحة خاصية الإنضمام او تنظيم التمارين";
+"Please select player for add or remove" = "الرجاء اختيار الاعب للأضافة أو الحذف";
+"Hey Captain, Join cash games is available only for our Grintafy Plus (Dreamer Package) users" = "حياك يا كابتن، الانضمام الى تمارين الكاش متاحة فقط لمشتركي قرنتافاي بلس (باقة الحالمين)";
+"Upgrade to Grintafy Plus (Dreamer Package) to be able to Join cash games and elevate your game" = "اشترك الان في قرنتافاي بلس (باقة الحالمين) لإمكانية الإنضمام الى تمارين الكاش";
+"Hey Captain, Specific stores to redeem coins is available only for our Grintafy Plus users" = "حياك يا كابتن، المتاجر المحددة لاستبدال الجي كوينز متاحة فقط لمشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus for exclusive access to the store page and elevate your game" = "اشترك الان في قرنتافاي بلس للحصول على وصول حصري إلى صفحة المتاجر المميزة";
+"Hey Captain, Team sorting is available only for our Grintafy Plus users" = "حياك يا كابتن، خاصية فرز الفريق قبل التمرين متاحة فقط لمشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus to be able to sort your team before the game" = "اشترك الان في قرنتافاي بلس لإمكانية فرز الفريق قبل التمرين";
+"Hey Captain, Modify and change player rate is available only for our Grintafy Plus users" = "حياك يا كابتن، تعديل وتغيير طاقات اللاعب متاحة فقط لمشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus to be able to Modify and change player rate" = "اشترك الان في قرنتافاي بلس لإمكانية  تعديل وتغيير طاقات اللاعب";
+"Hey Captain, Organize cash games is available only for our Grintafy Plus users" = "حياك يا كابتن، تنظيم تمارين كاش متاحة فقط لمشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus  to be able to Organize cash games and elevate your game" = "اشترك الان في قرنتافاي بلس لإمكانية تنظيم تمارين الكاش";
+"elite" = "النخبة";
+"Attendance" = "الحضور";
+"Select the players who did not attend" = "اختر اللاعبين الذين لم يحضروا";
+"Attend" = "حاضر";
+"Select No Show" = "اختر عدم الحضور";
+"Select Paid Cash" = "اختر الدفع كاش";
+"Mark As NoShow" = "عدم حضور اللاعب";
+"Mark As Pay Cash" = "تحديد كمدفوع كاش";
+"Total" = "اجمالي";
+"VAT Inclusive" = "شامل ضريبة القيمة المضافة";
+"Hey Captain, you can’t change your favorite club yet. This feature is available only for Grintafy Plus users" = "حياك يا كابتن، تغيير ناديك المفضل متاح فقط لمشتركي قرنتافاي بلس";
+"Upgrade to Grintafy Plus to unlock club changes" = "اشترك الآن في قرنتافاي بلس لإمكانية تغير ناديك المفضل";
+"Prediction successfully submitted." = "تم إرسال التوقع بنجاح";
+"LV" = "المستوى";
+
+// 16 Apr 2024
+"challengeDetail.voteEnded" = "أنتهى";
+"feed.checkresults" = "تحقق من النتائج";
+"challenge.winner" = "الفائز";
+"challenge.youcanaddtwocategory" = "يمكنك إضافة فئتين كحد أقصى";
+"gallery.allowaccessgallery" = "اسمح لـقرنتافاي بالوصول إلى معرض صورك";
+"gallery.yousharegallery" = "هذا يسمح لك بمشاركة صورك والإنضمام إلى التحديات";
+"gallery.openSetting" = "فتح الإعدادات";
+"club_searchclubs" = "البحث عن الأندية";
+"club.clubs" = "الأندية";
+"club.club" = "النادي";
+"club.seeall" = "عرض الكل";
+"club.tryouts" = "تجارب الأداء";
+"club.challenges" = "التحديات";
+"club.allclubs" = "كل الأندية";
+"club.clubdetailpage" = "صفحة تفاصيل النادي";
+"club.camps" = "المعسكرات";
+"club.allchallenges" = "جميع التحديات";
+"club.searchchallenges" = "البحث عن التحديات";
+"club.alltryouts" = " جميع تجارب الأداء";
+"club.searchtryouts" = "البحث عن تجارب الأداء";
+"comments.hidereplies" = "إخفاء الردود";
+"comments.showreplies" = "إظهار الردود";
+"play.filters" = "تصفية";
+"Sort" = "ترتيب";
+"play.apply" = "تطبيق";
+"filter.gamelevel" = "مستوى التمرين";
+"filter.paymenttype" = "طريقة الدفع";
+"comment.typecomment" = "أكتب تعليقًا .....";
+"feed.teamofthemonth" = "فريق قرنتافاي للشهر";
+"feed.teamoftheweek" = "فريق قرنتافاي للأسبوع";
+"feed.writeyouranswersubmit" = "أكتب إجابتك هنا وأرسلها";
+"survey.thankyou" = "شكراُ لك";
+"survey.thankyouappreciation" = "نقدر بشدة الوقت والأفكار التي شاركتها معنا";
+"survey.share" = "مشاركة الإستبيان";
+
+
+// 1 May 2024
+"createPost.selectCategory" = "اختر نوع الفيديو";
+"feed.joinBattle" = "إنضم إلى المنافسات ";
+"feed.timeleftvote" = "الوقت المتبقي للتصويت";
+"feed.timeleftchallenge" = "الوقت المتبقي للمشاركة";
+"club.videos" = "مقاطع مشاركه";
+"club.campDetail" = "تفاصيل المعسكر";
+"campDetail.about" = "معلومات المعسكر";
+"campDetail.coaches" = "المدربين";
+"campDetail.descripition" = "الوصف";
+"campAbout.participants" = "المشاركين";
+"campAbout.seatsLeft" = "المقاعد المتبقية";
+"tryout.sendrequest" = "إرسال طلب";
+"tryout.playerHidden" = "قائمة اللاعبين مخفية من قبل المنظم";
+"clubChallengeDetail.submitVideo" = "المشاركات";
+"clubChallengeDetail.submission" = "المشاركات";
+"clubChallengeDetail.vote" = "تصويت";
+"clubChallengeDetail.voting" = "التصويت";
+"campCoaches.experience" = "الخبرة";
+"camp.allcamps" = "جميع المعسكرات";
+"club.active" = "نشط";
+"clubPost.postDetail" = "تفاصيل المنشور";
+"clubChallenge.bestVideo" = "أفضل مقطع";
+"clubChallenge.watchBestVideo" = "شاهد أفضل مقطع";
+
+"coinDetail.gCoins" = "جي كوينز";
+"coinDetail.watchAndEarn" = "شاهد و أربح";
+
+"coinDetail.buyCoins" = "اشتري كوينز";
+"coinDetail.spendCoins" = "سجل الكوينز";
+"coinDetail.redeem" = "Redeem";
+"tryout.noOfPlayerNeeded" = "عدد اللاعبين المطلوبين";
+"coin.grintafySubscription" = "قرنتافاي + إشتراك";
+"coin.dreamerPackage" = "باقة الحالمين";
+"coin.coins" = "كوينز";
+"coin.headerDesc" = "اكسب أو اشتري كوينز و أنفقها على التحديات، التمارين أو انضم إلى تجارب الأداء";
+"coin.yourWallet" = "محفظتك";
+"challenge.sendGift" = "أرسل هدية";
+"challenge.send" = "أرسل";
+"tryout.mix" = "الكل";
+"tryout.male" = "ذكور";
+"tryout.female" = "إناث";
+"tryout.dateofbirth" = "تاريخ الميلاد";
+"tryout.tryoutSetting" = "إعدادات تجارب الأداء";
+"game.createANewGame" = "إنشاء تمرين جديد";
+"tryout.createATryout" = "إنشاء تجربة أداء ";
+"game.invitePeopleJoin" = "ادعوا لاعبين إلى قرنتافاي لينضموا إلى التمرين";
+"tryout.invitePeopleJoin" = "ادعوا لاعبين أكثر";
+"tryout.lasttryout" = "اخر تجربه";
+"game.lastgame" = "اّخر تمرين";
+"tryout.gameSuccessful" = "تم إنشاء التمرين بنجاح" ;
+"tryout.tryoutSuccessful" = "تم إنشاء تجربة الأداء بنجاح";
+"tryout.editTryout" = "عدل التجربة";
+"challenge.acceptChallenge" = "قبول المنافسة";
+"to" = "الى";
+
+// 20 May 2024
+"coins.Pts" = "نقاط";
+"global_noResultFound" = "لا توجد نتيجة ";
+"camp.cancelCamp" = "إلغاء المعسكر";
+"payment.payGrintafyCoin" = "الدفع بإستخدام الجي كوينز";
+"payment.wallet" = "المحفظة";
+"streak.dailyStreak" = "السلسلة اليومية";
+"streak.dailyStreakDesc" = "ستريك : بدخولك اليومي حتجمع جي كوينز.😎نسيت تدخل ؟ راح عليك الستريك بس الكوينز موجودة اكيد  💪";
+"streak.currentStreak" = "السلسلة الحالية";
+"coinInfo.headerTitle" = "كيف تحصل على الجي كوينز";
+"coinGame.paymentDone" = "لقد تم اكمال عملية الدفع بنجاح";
+"coinGame.gameName" = "اسم التمرين";
+"coinGame.tryoutName" = "اسم تجربة الأداء";
+"coinGame.TotalCoins" = "قيمة الجي كوينز";
+"clubChallenge_submissionStage" = "باقي للمشاركة";
+"clubChallenge_votingStage" = "باقي للتصويت";
+"battle.get_ready_captain_v2" = "خليك جاهز يا كابتن!";
+"battle.battleCreated" = "تم إنشاء المنافسة ";
+"battle.videoSubmitted" = "تم ارفاق الفيديو انت جاهز للمنافسة";
+
+// 3 June 2024
+"position.addPlayerAtributes" = "اضف مهاراتك";
+"position.ratingUsedtitle" = "معدل التقييم لقياس مستوى اداءك";
+"position.yourOverAllRating" = "اجمالي التقييم";
+"wallet.empty" = "لا يوجد رصيد كافي من الجي كوينز تقدر تشحن رصيدك من صفحة الجي كوينز";
+"feed.timeleftJoin" = "الوقت المتبقي للمشاركة";
+"feed.joinedBattle" = "تم الانضمام";
+"challengeDetail.insufficientBalance" = "لا يوجد رصيد كافي من الجي كوينز تقدر تشحن رصيدك من صفحة الجي كوينز";
+"clubChallenge.challengeDetail" = "تفاصيل التحدي";
+"club.upcomingChallenge" = "التحديات القادمة";
+"club.expiredChallenge" = "التحديات السابقة";
+"Time Left" = "متبقي من الوقت";
+"Submissions" = "المشاركات";
+"Voting Winners" = "الفائزين بالتصويت";
+"Winners in Challenges" = "الفائزين في التحديات";
+"club.upcomingTryout" = "تجارب الأداء القادمة";
+"club.expiredTryout" = "تجارب الأداء السابقة";
+"club.challengeOneFriendJoined" = "واحد من أصحابك أنضم للتحدي";
+"club.challengeMultipleFriendJoined" = "أصدقائك منضمين للتحدي";
+"club.challengeWonChallenge" = "فاز بالتحدي";
+"No Academies" = "لا يوجد اكاديميات";  //******** issue should be at end

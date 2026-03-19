@@ -1,0 +1,123 @@
+
+/* Class = "UILabel"; text = "Contract Details"; ObjectID = "0lT-yh-rTI"; */
+"0lT-yh-rTI.text" = "Contract Details";
+
+/* Class = "UIButton"; normalTitle = "Verify"; ObjectID = "4xF-7q-AbK"; */
+"4xF-7q-AbK.normalTitle" = "Verify";
+
+/* Class = "UITextField"; placeholder = "Select Nationality"; ObjectID = "5YX-Gj-H89"; */
+"5YX-Gj-H89.placeholder" = "Select Nationality";
+
+/* Class = "UILabel"; text = "Do you have Chronic Diseases?"; ObjectID = "5bO-7A-5L6"; */
+"5bO-7A-5L6.text" = "Do you have Chronic Diseases?";
+
+/* Class = "UITextField"; placeholder = "Enter mobile number "; ObjectID = "6cB-qP-MkQ"; */
+"6cB-qP-MkQ.placeholder" = "Enter mobile number ";
+
+/* Class = "UILabel"; text = "To join a tryout please fill the following information"; ObjectID = "6dy-qk-Xkc"; */
+"6dy-qk-Xkc.text" = "To join a tryout please fill the following information";
+
+/* Class = "UILabel"; text = "Address"; ObjectID = "8lx-on-tNd"; */
+"8lx-on-tNd.text" = "Address";
+
+/* Class = "UITextField"; placeholder = "Enter address"; ObjectID = "93P-zm-5aH"; */
+"93P-zm-5aH.placeholder" = "Enter address";
+
+/* Class = "UITextField"; text = "Yearly"; ObjectID = "C4p-27-49W"; */
+"C4p-27-49W.text" = "Yearly";
+
+/* Class = "UIButton"; normalTitle = "+966"; ObjectID = "E28-Pj-9TD"; */
+"E28-Pj-9TD.normalTitle" = "+966";
+
+/* Class = "UITextField"; placeholder = "Example: High school"; ObjectID = "EeL-yU-rjt"; */
+"EeL-yU-rjt.placeholder" = "Example: High school";
+
+/* Class = "UILabel"; text = "Parent's mobile number"; ObjectID = "Hgz-3x-vbC"; */
+"Hgz-3x-vbC.text" = "Parent's mobile number";
+
+/* Class = "UILabel"; text = "School name"; ObjectID = "J1y-6S-A8l"; */
+"J1y-6S-A8l.text" = "School name";
+
+/* Class = "UILabel"; text = "Relative Relation"; ObjectID = "NeH-ul-REs"; */
+"NeH-ul-REs.text" = "Relative Relation";
+
+/* Class = "UITextField"; text = "23, Sep, 2016"; ObjectID = "OJH-ly-V3N"; */
+"OJH-ly-V3N.text" = "23, Sep, 2016";
+
+/* Class = "UILabel"; text = "Players "; ObjectID = "Qse-h1-rXf"; */
+"Qse-h1-rXf.text" = "Players ";
+
+/* Class = "UILabel"; text = "No"; ObjectID = "S0y-Zt-Qqt"; */
+"S0y-Zt-Qqt.text" = "No";
+
+/* Class = "UILabel"; text = "Nationality"; ObjectID = "UhX-Ef-SZi"; */
+"UhX-Ef-SZi.text" = "Nationality";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "UnT-gX-bOa"; */
+"UnT-gX-bOa.normalTitle" = "Submit";
+
+/* Class = "UITextField"; placeholder = "Enter player name"; ObjectID = "VPU-pO-oP5"; */
+"VPU-pO-oP5.placeholder" = "Enter player name";
+
+/* Class = "UILabel"; text = "Subscription period"; ObjectID = "cKm-ov-Jle"; */
+"cKm-ov-Jle.text" = "Subscription period";
+
+/* Class = "UILabel"; text = "Year of birth"; ObjectID = "cTw-tW-2af"; */
+"cTw-tW-2af.text" = "Year of birth";
+
+/* Class = "UIButton"; normalTitle = "Verify"; ObjectID = "ced-Tq-mCl"; */
+"ced-Tq-mCl.normalTitle" = "Verify";
+
+/* Class = "UILabel"; text = "Register"; ObjectID = "f9h-Qj-a0r"; */
+"f9h-Qj-a0r.text" = "Register";
+
+/* Class = "UITextField"; placeholder = "Select year of birth"; ObjectID = "gcm-IV-G1e"; */
+"gcm-IV-G1e.placeholder" = "Select year of birth";
+
+/* Class = "UITextField"; placeholder = "Enter relative relation"; ObjectID = "i9H-vf-Zff"; */
+"i9H-vf-Zff.placeholder" = "Enter relative relation";
+
+/* Class = "UILabel"; text = "Education Level"; ObjectID = "ke9-px-mjl"; */
+"ke9-px-mjl.text" = "Education Level";
+
+/* Class = "UITextField"; placeholder = "Enter ID number"; ObjectID = "kgE-2g-hNi"; */
+"kgE-2g-hNi.placeholder" = "Enter ID number";
+
+/* Class = "UILabel"; text = "National / Iquama ID number"; ObjectID = "mrJ-ns-Nti"; */
+"mrJ-ns-Nti.text" = "National / Iquama ID number";
+
+/* Class = "UILabel"; text = "I agree on all the details"; ObjectID = "oaM-0I-rVS"; */
+"oaM-0I-rVS.text" = "I agree on all the details";
+
+/* Class = "UITextField"; placeholder = "Enter parent’s mobile number"; ObjectID = "ocx-H7-BBD"; */
+"ocx-H7-BBD.placeholder" = "Enter parent’s mobile number";
+
+/* Class = "UILabel"; text = "Player name"; ObjectID = "ptC-vg-7ha"; */
+"ptC-vg-7ha.text" = "Player name";
+
+/* Class = "UILabel"; text = "Games"; ObjectID = "qB9-yW-ove"; */
+"qB9-yW-ove.text" = "Games";
+
+/* Class = "UILabel"; text = "Fields"; ObjectID = "qg2-g7-dv0"; */
+"qg2-g7-dv0.text" = "Fields";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "r6Q-kk-KJE"; */
+"r6Q-kk-KJE.text" = "Discover";
+
+/* Class = "UILabel"; text = "Tryout required information"; ObjectID = "rw6-hY-9kf"; */
+"rw6-hY-9kf.text" = "Tryout required information";
+
+/* Class = "UITextField"; placeholder = "Example: Bachelor's degree"; ObjectID = "t1z-r4-kbU"; */
+"t1z-r4-kbU.placeholder" = "Example: Bachelor's degree";
+
+/* Class = "UILabel"; text = "Yes"; ObjectID = "wbr-Po-HIY"; */
+"wbr-Po-HIY.text" = "Yes";
+
+/* Class = "UILabel"; text = "Mobile number"; ObjectID = "wqh-5d-FXD"; */
+"wqh-5d-FXD.text" = "Mobile number";
+
+/* Class = "UIButton"; normalTitle = "+966"; ObjectID = "y6g-IJ-vII"; */
+"y6g-IJ-vII.normalTitle" = "+966";
+
+/* Class = "UILabel"; text = "Choose joining date"; ObjectID = "yzG-Wc-daX"; */
+"yzG-Wc-daX.text" = "Choose joining date";

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="LeagueListCVCell" id="gTV-IL-0wX" customClass="LeagueListCVCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="30" height="30"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="30" height="30"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="eclipseLeagueCircle" translatesAutoresizingMaskIntoConstraints="NO" id="vAY-Fr-HzB">
+                        <rect key="frame" x="0.0" y="0.0" width="30" height="30"/>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="ArQ-jf-K6q">
+                        <rect key="frame" x="4.6666666666666679" y="4.6666666666666679" width="21" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="21" id="cXt-Zx-67o"/>
+                            <constraint firstAttribute="height" constant="21" id="qH3-FI-oy8"/>
+                        </constraints>
+                    </imageView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="ArQ-jf-K6q" firstAttribute="centerY" secondItem="vAY-Fr-HzB" secondAttribute="centerY" id="1DS-2g-AL6"/>
+                <constraint firstItem="vAY-Fr-HzB" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="69K-KP-W3R"/>
+                <constraint firstItem="vAY-Fr-HzB" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="FSM-VR-L0j"/>
+                <constraint firstAttribute="bottom" secondItem="vAY-Fr-HzB" secondAttribute="bottom" id="Vyz-Mu-y7I"/>
+                <constraint firstItem="ArQ-jf-K6q" firstAttribute="centerX" secondItem="vAY-Fr-HzB" secondAttribute="centerX" id="ahd-Om-T6f"/>
+                <constraint firstAttribute="trailing" secondItem="vAY-Fr-HzB" secondAttribute="trailing" id="lEq-vC-Wac"/>
+            </constraints>
+            <connections>
+                <outlet property="leagueCircleImView" destination="vAY-Fr-HzB" id="WkQ-Hs-hjV"/>
+                <outlet property="leagueListImgView" destination="ArQ-jf-K6q" id="Qa5-zz-059"/>
+            </connections>
+            <point key="canvasLocation" x="5" y="-32"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="eclipseLeagueCircle" width="52" height="52"/>
+    </resources>
+</document>

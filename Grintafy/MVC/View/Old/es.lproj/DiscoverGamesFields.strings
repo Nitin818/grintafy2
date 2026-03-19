@@ -1,0 +1,275 @@
+
+/* Class = "UILabel"; text = "Price range"; ObjectID = "0hb-AQ-KbQ"; */
+"0hb-AQ-KbQ.text" = "presupuesto aproximado";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "0kp-Bj-rmJ"; */
+"0kp-Bj-rmJ.text" = "descubrir";
+
+/* Class = "UILabel"; text = "0 km - 200 km"; ObjectID = "19E-LA-E13"; */
+"19E-LA-E13.text" = "0 km - 200 km";
+
+/* Class = "UIButton"; normalTitle = "Sort  "; ObjectID = "1Qs-ci-AmE"; */
+"1Qs-ci-AmE.normalTitle" = "la clase  ";
+
+/* Class = "UIButton"; normalTitle = "Filters  "; ObjectID = "2VA-1g-0cL"; */
+"2VA-1g-0cL.normalTitle" = "Filters  ";
+
+/* Class = "UILabel"; text = "Sort"; ObjectID = "2zZ-l7-3Wb"; */
+"2zZ-l7-3Wb.text" = "la clase";
+
+/* Class = "UILabel"; text = "Select location"; ObjectID = "4FT-9d-DDV"; */
+"4FT-9d-DDV.text" = "Seleccionar ubicación";
+
+/* Class = "UILabel"; text = "Price : lowest to highest"; ObjectID = "6hu-7g-uuk"; */
+"6hu-7g-uuk.text" = "Precio : de menor a mayor";
+
+/* Class = "UIButton"; normalTitle = "Create a tryout"; ObjectID = "74X-Je-uJJ"; */
+"74X-Je-uJJ.normalTitle" = "Precio : de menor a mayor";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "7J1-0O-xOJ"; */
+"7J1-0O-xOJ.normalTitle" = "Crear un juego";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "7UZ-Wg-Wfk"; */
+"7UZ-Wg-Wfk.text" = "Revancha";
+
+/* Class = "UITextField"; placeholder = "Choose date"; ObjectID = "7dy-XQ-rzU"; */
+"7dy-XQ-rzU.placeholder" = "Elegir fecha";
+
+/* Class = "UILabel"; text = "Price: SAR 0"; ObjectID = "9Uy-3J-yp2"; */
+"9Uy-3J-yp2.text" = "el precio: SAR 0";
+
+/* Class = "UILabel"; text = "Distance"; ObjectID = "ABF-pW-1bb"; */
+"ABF-pW-1bb.text" = "la distancia";
+
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "AZr-9x-muS"; */
+"AZr-9x-muS.normalTitle" = "aplicar";
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "BDe-F9-IyJ"; */
+"BDe-F9-IyJ.text" = "el descuento";
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "BHf-Y5-bLz"; */
+"BHf-Y5-bLz.text" = "el descuento";
+
+/* Class = "UILabel"; text = "Price: SAR 0"; ObjectID = "C4G-dK-PWw"; */
+"C4G-dK-PWw.text" = "el precio: SAR 0";
+
+/* Class = "UITextField"; placeholder = "Choose game type"; ObjectID = "C98-1w-0gy"; */
+"C98-1w-0gy.placeholder" = "Elige el tipo de juego";
+
+/* Class = "UILabel"; text = "Payment type"; ObjectID = "Ci0-tc-hmF"; */
+"Ci0-tc-hmF.text" = "Tipo de pago";
+
+/* Class = "UILabel"; text = "Expired"; ObjectID = "Cs0-AO-5xE"; */
+"Cs0-AO-5xE.text" = "caducado";
+
+/* Class = "UILabel"; text = "History"; ObjectID = "EEz-ZU-jEQ"; */
+"EEz-ZU-jEQ.text" = "la historia";
+
+/* Class = "UIButton"; normalTitle = "Academies"; ObjectID = "ENp-qi-GHU"; */
+"ENp-qi-GHU.normalTitle" = "Academias";
+
+/* Class = "UIButton"; normalTitle = "Players"; ObjectID = "FHA-OP-O93"; */
+"FHA-OP-O93.normalTitle" = "Jugadores";
+
+/* Class = "UIButton"; normalTitle = "Map  "; ObjectID = "Fh0-Z0-1AN"; */
+"Fh0-Z0-1AN.normalTitle" = " Mapa ";
+
+/* Class = "UIButton"; normalTitle = "NearBy"; ObjectID = "J8B-ul-nne"; */
+"J8B-ul-nne.normalTitle" = "cerca";
+
+/* Class = "UILabel"; text = "Age group"; ObjectID = "JHE-bx-vJz"; */
+"JHE-bx-vJz.text" = "el grupo de edad";
+
+/* Class = "UIButton"; normalTitle = "Games"; ObjectID = "Jbe-rc-6Vr"; */
+"Jbe-rc-6Vr.normalTitle" = "Juegos";
+
+/* Class = "UIButton"; normalTitle = "Get Ready"; ObjectID = "Jqm-jr-kZO"; */
+"Jqm-jr-kZO.normalTitle" = "prepárate";
+
+/* Class = "UILabel"; text = "0.2 km away"; ObjectID = "KBB-hF-VKw"; */
+"KBB-hF-VKw.text" = "0.2 km de distancia";
+
+/* Class = "UILabel"; text = "asdsadasdasd"; ObjectID = "KNO-aN-5ni"; */
+"KNO-aN-5ni.text" = "asdsadasdasd";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "L4A-Zv-Q1k"; */
+"L4A-Zv-Q1k.text" = "descubrir";
+
+/* Class = "UILabel"; text = "Match type"; ObjectID = "Ld2-6e-23i"; */
+"Ld2-6e-23i.text" = "Tipo de coincidencia";
+
+/* Class = "UIButton"; normalTitle = "Others"; ObjectID = "Nqh-tm-cKT"; */
+"Nqh-tm-cKT.normalTitle" = "otro";
+
+/* Class = "UIButton"; normalTitle = "Sort  "; ObjectID = "OY0-no-6Fs"; */
+"OY0-no-6Fs.normalTitle" = " la clase ";
+
+/* Class = "UILabel"; text = "No active games around"; ObjectID = "OeY-oY-N1g"; */
+"OeY-oY-N1g.text" = "No hay juegos activos alrededor";
+
+/* Class = "UIButton"; normalTitle = "Get Ready"; ObjectID = "Okz-ao-Xr2"; */
+"Okz-ao-Xr2.normalTitle" = "prepárate";
+
+/* Class = "UIButton"; normalTitle = "List  "; ObjectID = "PII-xM-dI9"; */
+"PII-xM-dI9.normalTitle" = " la lista ";
+
+/* Class = "UIButton"; normalTitle = "All"; ObjectID = "R5q-VA-ges"; */
+"R5q-VA-ges.normalTitle" = "todo";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "Rob-tP-aWF"; */
+"Rob-tP-aWF.text" = "descubrir";
+
+/* Class = "UILabel"; text = "8 - 60"; ObjectID = "Sd8-wX-7og"; */
+"Sd8-wX-7og.text" = "8 - 60";
+
+/* Class = "UILabel"; text = "Date : 27 July"; ObjectID = "SdD-c8-30R"; */
+"SdD-c8-30R.text" = " fecha : 27 el julio";
+
+/* Class = "UILabel"; text = "Date : 27 July"; ObjectID = "Svb-wI-JPP"; */
+"Svb-wI-JPP.text" = " fecha : 27 el julio";
+
+/* Class = "UIButton"; normalTitle = "All"; ObjectID = "UZW-Qt-PHD"; */
+"UZW-Qt-PHD.normalTitle" = "todo";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "WWF-Pv-tbI"; */
+"WWF-Pv-tbI.normalTitle" = "Crear un juego";
+
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "Z9T-uB-OOy"; */
+"Z9T-uB-OOy.normalTitle" = "reajustar";
+
+/* Class = "UIButton"; normalTitle = "Sort  "; ObjectID = "ZR3-ji-1i0"; */
+"ZR3-ji-1i0.normalTitle" = " la clase ";
+
+/* Class = "UILabel"; text = "No active games around"; ObjectID = "aQM-4f-OKp"; */
+"aQM-4f-OKp.text" = "No hay juegos activos alrededor";
+
+/* Class = "UIButton"; normalTitle = "Discover tryouts"; ObjectID = "afK-Do-YM1"; */
+"afK-Do-YM1.normalTitle" = "Descubre las pruebas";
+
+/* Class = "UILabel"; text = "Select location"; ObjectID = "akx-Dp-cIQ"; */
+"akx-Dp-cIQ.text" = "Seleccionar ubicación";
+
+/* Class = "UILabel"; text = "Game type"; ObjectID = "c6Q-bi-XJr"; */
+"c6Q-bi-XJr.text" = "Tipo de juego";
+
+/* Class = "UIButton"; normalTitle = "Academies"; ObjectID = "cYG-0q-DEk"; */
+"cYG-0q-DEk.normalTitle" = "Academias";
+
+/* Class = "UILabel"; text = "SAR 0 - SAR 1000+"; ObjectID = "d3x-6L-bvP"; */
+"d3x-6L-bvP.text" = "SAR 0 - SAR 1000+";
+
+/* Class = "UILabel"; text = "Upcoming"; ObjectID = "eAM-4r-Teh"; */
+"eAM-4r-Teh.text" = "próximo";
+
+/* Class = "UIButton"; normalTitle = "Filters  "; ObjectID = "eFh-Yb-RX9"; */
+"eFh-Yb-RX9.normalTitle" = "filtra ";
+
+/* Class = "UILabel"; text = "24"; ObjectID = "eI6-Hz-Muv"; */
+"eI6-Hz-Muv.text" = "24";
+
+/* Class = "UIButton"; normalTitle = "Fields"; ObjectID = "gpf-qh-cvl"; */
+"gpf-qh-cvl.normalTitle" = "Campos";
+
+/* Class = "UIButton"; normalTitle = "Glive"; ObjectID = "iAI-XR-e9J"; */
+"iAI-XR-e9J.normalTitle" = "Glive";
+
+/* Class = "UIButton"; selectedTitle = "Glive"; ObjectID = "iAI-XR-e9J"; */
+"iAI-XR-e9J.selectedTitle" = "Glive";
+
+/* Class = "UILabel"; text = "Online Game"; ObjectID = "iLR-ML-0ET"; */
+"iLR-ML-0ET.text" = "Juego en línea";
+
+/* Class = "UIButton"; normalTitle = "Fields"; ObjectID = "iak-kl-bUd"; */
+"iak-kl-bUd.normalTitle" = "Campos";
+
+/* Class = "UITextField"; placeholder = "Choose match type"; ObjectID = "ips-dn-uE6"; */
+"ips-dn-uE6.placeholder" = "Elija el tipo de coincidencia";
+
+/* Class = "UIButton"; normalTitle = "Players"; ObjectID = "itf-Jt-1tD"; */
+"itf-Jt-1tD.normalTitle" = "Jugadores";
+
+/* Class = "UILabel"; text = "0.2 km away"; ObjectID = "jIe-XI-AL8"; */
+"jIe-XI-AL8.text" = "0.2 km de distancia";
+
+/* Class = "UILabel"; text = "Filter"; ObjectID = "jbr-Eg-kY5"; */
+"jbr-Eg-kY5.text" = "filtro";
+
+/* Class = "UIButton"; normalTitle = "Tryouts"; ObjectID = "kSN-OS-82Z"; */
+"kSN-OS-82Z.normalTitle" = "Pruebas";
+
+/* Class = "UILabel"; text = "Select location"; ObjectID = "lcd-Ou-tkO"; */
+"lcd-Ou-tkO.text" = "Seleccionar ubicación";
+
+/* Class = "UITextField"; placeholder = "Choose payment type"; ObjectID = "lsb-q6-52L"; */
+"lsb-q6-52L.placeholder" = "Elija el tipo de pago";
+
+/* Class = "UIButton"; normalTitle = "Map  "; ObjectID = "mjH-e4-7U9"; */
+"mjH-e4-7U9.normalTitle" = "Mapa  ";
+
+/* Class = "UILabel"; text = "Online Game"; ObjectID = "nUJ-Ty-05H"; */
+"nUJ-Ty-05H.text" = "Juego en línea";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "nhv-He-o16"; */
+"nhv-He-o16.text" = "0";
+
+/* Class = "UIButton"; normalTitle = "Apply Filter"; ObjectID = "nvP-Uw-CFu"; */
+"nvP-Uw-CFu.normalTitle" = "Aplicar filtro";
+
+/* Class = "UIButton"; normalTitle = "Join"; ObjectID = "ogP-CI-eeZ"; */
+"ogP-CI-eeZ.normalTitle" = "unirse";
+
+/* Class = "UIButton"; normalTitle = "Tryouts"; ObjectID = "pOA-0g-AGB"; */
+"pOA-0g-AGB.normalTitle" = "Pruebas";
+
+/* Class = "UILabel"; text = "Date"; ObjectID = "pPd-mg-TaU"; */
+"pPd-mg-TaU.text" = "fecha";
+
+/* Class = "UILabel"; text = "Sort"; ObjectID = "qgc-vg-weK"; */
+"qgc-vg-weK.text" = "la clase";
+
+/* Class = "UILabel"; text = "Wednesday · 9:00 am"; ObjectID = "qxc-6i-CDW"; */
+"qxc-6i-CDW.text" = "el miércoles· 9:00 am";
+
+/* Class = "UIButton"; normalTitle = "Games"; ObjectID = "rYE-CC-LhT"; */
+"rYE-CC-LhT.normalTitle" = "juegos";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "reP-rP-ohm"; */
+"reP-rP-ohm.text" = "descubrir";
+
+/* Class = "UIButton"; normalTitle = "Glive"; ObjectID = "s6c-kc-aFW"; */
+"s6c-kc-aFW.normalTitle" = "Glive";
+
+/* Class = "UIButton"; selectedTitle = "Glive"; ObjectID = "s6c-kc-aFW"; */
+"s6c-kc-aFW.selectedTitle" = "Glive";
+
+/* Class = "UIButton"; normalTitle = "Join"; ObjectID = "tOV-hd-uJM"; */
+"tOV-hd-uJM.normalTitle" = "unirse";
+
+/* Class = "UILabel"; text = "Wednesday · 9:00 am"; ObjectID = "thG-Dk-IV8"; */
+"thG-Dk-IV8.text" = "el miércoles · 9:00 am";
+
+/* Class = "UILabel"; text = "+12"; ObjectID = "wYe-CM-2IC"; */
+"wYe-CM-2IC.text" = "+12";
+
+/* Class = "UIButton"; normalTitle = "Filters  "; ObjectID = "woJ-us-Lmu"; */
+"woJ-us-Lmu.normalTitle" = "filtra";
+
+/* Class = "UILabel"; text = "+12"; ObjectID = "x1f-cQ-5dO"; */
+"x1f-cQ-5dO.text" = "+12";
+
+/* Class = "UIButton"; normalTitle = "NearBy"; ObjectID = "xEa-sn-hDy"; */
+"xEa-sn-hDy.normalTitle" = "cerca";
+
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "yTL-k4-lC1"; */
+"yTL-k4-lC1.normalTitle" = "reajustar";
+
+/* Class = "UILabel"; text = "No upcoming tryouts. You have not joined any tryouts yet"; ObjectID = "ybL-9f-zjh"; */
+"ybL-9f-zjh.text" = "No hay próximas pruebas. Aún no te has unido a ninguna prueba";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "zV7-Hx-kTr"; */
+"zV7-Hx-kTr.text" = "descubrir";
+
+/* Class = "UIButton"; normalTitle = "Others"; ObjectID = "zzR-Sb-IxR"; */
+"zzR-Sb-IxR.normalTitle" = "otro";
+
+"U01-GU-qEB.text" = "G+ Juegos";//Pinned Games

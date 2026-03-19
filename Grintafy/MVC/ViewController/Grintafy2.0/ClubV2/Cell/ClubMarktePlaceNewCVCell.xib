@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ClubMarktePlaceNewCVCell" id="gTV-IL-0wX" customClass="ClubMarktePlaceNewCVCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="159" height="127"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="159" height="127"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2v3-7a-HFM">
+                        <rect key="frame" x="0.0" y="0.0" width="159" height="127"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="i7H-V1-prT">
+                                <rect key="frame" x="0.0" y="0.0" width="159" height="127"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="5" minimumInteritemSpacing="10" id="RmE-xc-qMq">
+                                    <size key="itemSize" width="128" height="128"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                            </collectionView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="i7H-V1-prT" firstAttribute="top" secondItem="2v3-7a-HFM" secondAttribute="top" id="0VK-lO-vbh"/>
+                            <constraint firstItem="i7H-V1-prT" firstAttribute="leading" secondItem="2v3-7a-HFM" secondAttribute="leading" id="7Hc-LH-JZ6"/>
+                            <constraint firstAttribute="bottom" secondItem="i7H-V1-prT" secondAttribute="bottom" id="S4W-8E-yv3"/>
+                            <constraint firstAttribute="trailing" secondItem="i7H-V1-prT" secondAttribute="trailing" id="hO8-57-tGs"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="2v3-7a-HFM" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="DEO-vE-E7W"/>
+                <constraint firstAttribute="trailing" secondItem="2v3-7a-HFM" secondAttribute="trailing" id="Gjg-Kg-7hs"/>
+                <constraint firstItem="2v3-7a-HFM" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="R8X-fL-S78"/>
+                <constraint firstAttribute="bottom" secondItem="2v3-7a-HFM" secondAttribute="bottom" id="fmh-ie-07W"/>
+            </constraints>
+            <size key="customSize" width="159" height="127"/>
+            <connections>
+                <outlet property="clubMarketNewCV" destination="i7H-V1-prT" id="0dI-5D-FzC"/>
+            </connections>
+            <point key="canvasLocation" x="55.725190839694655" y="-5.2816901408450709"/>
+        </collectionViewCell>
+    </objects>
+</document>

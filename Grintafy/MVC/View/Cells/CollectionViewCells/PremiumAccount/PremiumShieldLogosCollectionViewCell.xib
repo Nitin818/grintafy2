@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="PremiumShieldLogosCollectionViewCell" id="gTV-IL-0wX" customClass="PremiumShieldLogosCollectionViewCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="66" height="92"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="66" height="92"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4pJ-2W-T1D">
+                        <rect key="frame" x="8" y="8" width="50" height="50"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="logo_archer" translatesAutoresizingMaskIntoConstraints="NO" id="M2O-gc-Vcq">
+                                <rect key="frame" x="-3.3333333333333321" y="0.0" width="57" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="57" id="D7K-OJ-9hX"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="M2O-gc-Vcq" secondAttribute="bottom" id="62k-8y-Zbv"/>
+                            <constraint firstItem="M2O-gc-Vcq" firstAttribute="top" secondItem="4pJ-2W-T1D" secondAttribute="top" id="9OV-Qh-hwW"/>
+                            <constraint firstItem="M2O-gc-Vcq" firstAttribute="centerX" secondItem="4pJ-2W-T1D" secondAttribute="centerX" id="WeR-h3-PBd"/>
+                            <constraint firstItem="M2O-gc-Vcq" firstAttribute="centerY" secondItem="4pJ-2W-T1D" secondAttribute="centerY" id="qni-KS-CXA"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" red="0.99215686270000003" green="0.90196078430000004" blue="0.37647058820000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ysI-wN-lDO">
+                        <rect key="frame" x="15.333333333333332" y="72" width="35.666666666666671" height="18"/>
+                        <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="14"/>
+                        <color key="textColor" red="0.99607843139999996" green="0.90196078430000004" blue="0.41960784309999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="ysI-wN-lDO" firstAttribute="top" secondItem="4pJ-2W-T1D" secondAttribute="bottom" constant="14" id="2B9-7d-YAP"/>
+                <constraint firstItem="ysI-wN-lDO" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="6MH-Fv-LkM"/>
+                <constraint firstItem="4pJ-2W-T1D" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="8" id="Gux-ha-a46"/>
+                <constraint firstAttribute="trailing" secondItem="4pJ-2W-T1D" secondAttribute="trailing" constant="8" id="J3v-1f-0wC"/>
+                <constraint firstAttribute="bottom" secondItem="4pJ-2W-T1D" secondAttribute="bottom" constant="34" id="RBd-oR-oMb"/>
+                <constraint firstItem="4pJ-2W-T1D" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="WGh-HD-Lq1"/>
+            </constraints>
+            <size key="customSize" width="254" height="251"/>
+            <connections>
+                <outlet property="imageViewLogo" destination="M2O-gc-Vcq" id="BUV-ga-gSd"/>
+                <outlet property="lblClubName" destination="ysI-wN-lDO" id="z0Z-zr-sfs"/>
+                <outlet property="viewContainer" destination="4pJ-2W-T1D" id="5U7-GP-AwS"/>
+            </connections>
+            <point key="canvasLocation" x="286.15384615384613" y="21.327014218009477"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="logo_archer" width="267" height="269"/>
+    </resources>
+</document>

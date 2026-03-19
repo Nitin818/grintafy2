@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21225" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21207"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="pkB-BE-FKm" customClass="Shield_Devil_Small" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="373" height="493"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HfR-LK-cfN" userLabel="Shield_One_Small">
+                    <rect key="frame" x="0.0" y="-1" width="373" height="495"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="devil_background-min" translatesAutoresizingMaskIntoConstraints="NO" id="rCz-nj-NIv">
+                            <rect key="frame" x="0.0" y="0.0" width="373" height="495"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="rCz-nj-NIv" secondAttribute="height" multiplier="101:134" id="dRS-S9-jQD"/>
+                            </constraints>
+                        </imageView>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gFc-Oj-9im" userLabel="Right_Alignment">
+                            <rect key="frame" x="41" y="0.0" width="332" height="492"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fDG-1c-JFY" userLabel="Left_Alignment">
+                                    <rect key="frame" x="0.0" y="0.0" width="292" height="492"/>
+                                    <subviews>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="N75-Fc-Glt" userLabel="Top_Alignment">
+                                            <rect key="frame" x="0.0" y="51.333333333333343" width="292" height="440.66666666666663"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="devil_mask_small-min" translatesAutoresizingMaskIntoConstraints="NO" id="MaP-nL-ZSW" customClass="UIImageViewWithMask" customModule="Grintafy" customModuleProvider="target">
+                                                    <rect key="frame" x="0.0" y="0.0" width="292" height="440.66666666666669"/>
+                                                    <userDefinedRuntimeAttributes>
+                                                        <userDefinedRuntimeAttribute type="image" keyPath="maskImage" value="devil_mask_small-min"/>
+                                                    </userDefinedRuntimeAttributes>
+                                                </imageView>
+                                            </subviews>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <constraints>
+                                                <constraint firstItem="MaP-nL-ZSW" firstAttribute="top" secondItem="N75-Fc-Glt" secondAttribute="top" id="8St-bQ-tCy"/>
+                                                <constraint firstItem="MaP-nL-ZSW" firstAttribute="leading" secondItem="N75-Fc-Glt" secondAttribute="leading" id="I1V-Yo-Z6D"/>
+                                                <constraint firstAttribute="trailing" secondItem="MaP-nL-ZSW" secondAttribute="trailing" id="XcL-ym-Wir"/>
+                                                <constraint firstAttribute="bottom" secondItem="MaP-nL-ZSW" secondAttribute="bottom" id="zVG-9N-n5h"/>
+                                            </constraints>
+                                        </view>
+                                    </subviews>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstItem="N75-Fc-Glt" firstAttribute="height" secondItem="fDG-1c-JFY" secondAttribute="height" multiplier="0.896" id="2rg-gk-kSM"/>
+                                        <constraint firstAttribute="bottom" secondItem="N75-Fc-Glt" secondAttribute="bottom" id="Hp6-QP-TDM"/>
+                                        <constraint firstAttribute="trailing" secondItem="N75-Fc-Glt" secondAttribute="trailing" id="XdX-aG-aIf"/>
+                                        <constraint firstItem="N75-Fc-Glt" firstAttribute="leading" secondItem="fDG-1c-JFY" secondAttribute="leading" id="ngZ-nd-Llu"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="fDG-1c-JFY" secondAttribute="bottom" id="6vN-Yg-EHq"/>
+                                <constraint firstItem="fDG-1c-JFY" firstAttribute="leading" secondItem="gFc-Oj-9im" secondAttribute="leading" id="T5T-1s-xnZ"/>
+                                <constraint firstItem="fDG-1c-JFY" firstAttribute="width" secondItem="gFc-Oj-9im" secondAttribute="width" multiplier="0.88" id="cnR-sY-BrG"/>
+                                <constraint firstItem="fDG-1c-JFY" firstAttribute="top" secondItem="gFc-Oj-9im" secondAttribute="top" id="lve-sr-cet"/>
+                            </constraints>
+                        </view>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="GrintafyPlusIconSmall" translatesAutoresizingMaskIntoConstraints="NO" id="nUV-HS-Bzi">
+                            <rect key="frame" x="174" y="235" width="24" height="24"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        </imageView>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="swords_club_logo" translatesAutoresizingMaskIntoConstraints="NO" id="0Kb-7L-Ndm">
+                            <rect key="frame" x="174" y="235" width="24" height="24"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        </imageView>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="grintafy_logo_top" translatesAutoresizingMaskIntoConstraints="NO" id="Z0h-Hr-eXY">
+                            <rect key="frame" x="166" y="235" width="40" height="24"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="rCz-nj-NIv" secondAttribute="bottom" id="1ip-T2-M0G"/>
+                        <constraint firstItem="rCz-nj-NIv" firstAttribute="leading" secondItem="HfR-LK-cfN" secondAttribute="leading" id="2gO-4z-ttv"/>
+                        <constraint firstItem="gFc-Oj-9im" firstAttribute="height" secondItem="rCz-nj-NIv" secondAttribute="height" multiplier="0.994" id="6da-3c-gha"/>
+                        <constraint firstAttribute="trailing" secondItem="rCz-nj-NIv" secondAttribute="trailing" id="6hv-PC-i0j"/>
+                        <constraint firstItem="rCz-nj-NIv" firstAttribute="top" secondItem="HfR-LK-cfN" secondAttribute="top" id="OBU-dI-Z5s"/>
+                        <constraint firstItem="gFc-Oj-9im" firstAttribute="top" secondItem="HfR-LK-cfN" secondAttribute="top" id="QPM-Z8-S6o"/>
+                        <constraint firstAttribute="trailing" secondItem="gFc-Oj-9im" secondAttribute="trailing" id="bK8-DD-Ulb"/>
+                        <constraint firstItem="gFc-Oj-9im" firstAttribute="width" secondItem="rCz-nj-NIv" secondAttribute="width" multiplier="0.89" id="loo-Ur-nj9"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="3QU-gI-9qL"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="HfR-LK-cfN" firstAttribute="centerX" secondItem="pkB-BE-FKm" secondAttribute="centerX" id="5SM-xo-4fJ"/>
+                <constraint firstItem="HfR-LK-cfN" firstAttribute="centerY" secondItem="pkB-BE-FKm" secondAttribute="centerY" id="hlG-Ee-OUT"/>
+                <constraint firstItem="HfR-LK-cfN" firstAttribute="leading" secondItem="pkB-BE-FKm" secondAttribute="leading" id="lbS-0P-HM0"/>
+                <constraint firstAttribute="trailing" secondItem="HfR-LK-cfN" secondAttribute="trailing" id="sok-Xm-k8K"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="imageViewPlayer" destination="MaP-nL-ZSW" id="EUF-87-Q8d"/>
+            </connections>
+            <point key="canvasLocation" x="102.30769230769231" y="-107.70142180094786"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="MaP-nL-ZSW">
+            <size key="intrinsicContentSize" width="635" height="956"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="GrintafyPlusIconSmall" width="16" height="15.333333015441895"/>
+        <image name="devil_background-min" width="808" height="1072"/>
+        <image name="devil_mask_small-min" width="635" height="956"/>
+        <image name="grintafy_logo_top" width="91" height="23"/>
+        <image name="swords_club_logo" width="73" height="70"/>
+    </resources>
+</document>

@@ -1,0 +1,317 @@
+//
+//  GameEndPoint.swift
+//  Grintafy
+//
+//  Created by Sierra 4 on 31/08/17.
+//  Copyright © 2017 com.example. All rights reserved.
+//
+
+import Foundation
+import Alamofire
+
+enum GameEndPoint {
+    
+    
+    case getMatchType()
+    
+    case createPickupGames(title : String? , date : String? , time : String? , lat : Double? , lng : Double? , address : String? , fieldId : String? , isPrivate : String? , description : String? , price : String? , minAge : Double? , maxAge : Double? , fieldType : String? , matchType : String? , playersNeeded : String? , position : String? ,coverPic : String? , duration : String? , _id : String? , offset : String?)
+    
+    case getMyBookings(pageNo : Double? ,offset : String?)
+    
+    case listToInviteUsers(gameId : String?)
+    
+    case searchToInvite(search : String? , gameId : String? )
+    
+    case invitePlayer( gameId : String? , playerId : String?)
+    
+    case myGames(offset : String?)
+    
+    case getPeopleInGame(gameId : String?)
+    
+    case getGameDetails (gameId : String? , gameType : String? , isCreator : String? , timeZone : String? )
+    
+    case myGameCalender (isUpcoming : String? , month : String? , year: Double? , offset : String?)
+    
+    case getGamesOnDate (date : String? , time : String? , type: String? ,offset : String?)
+    
+    case requestToJoinGame (gameId : String?)
+    
+    case getPeopleToRate (gameId : String?)
+
+    case ratePlayers (playerId : String? , speed : String? , shooting : String? , dribbling : String? , passing : String? , stamina : String?, attitude : String? , gameId : String?)
+    
+    case rateFields (groundId : String? , rating : String? , review : String? , gameId : String?)
+    
+    case cancelEvent (gameId : String?)
+    
+    case acceptRejectInvitation (gameId : String? , playerId: String? , isAccepted : String?)
+    
+    case discoverGame(minPrice : Double? , maxPrice : Double? , minAge : Double? , maxAge : Double? , minDistance : Double? , maxDistance : Double? , gameDate : String? , matchType : Any? , type : String? ,pageNo : Double? , gameType : String? , offset : String? , lat : Double? , lng : Double? )
+    
+    case ratingByIndividual(ratingId : String?)
+    
+    case blockPlayer(playerId : String? , isBlock : String?)
+    
+    case getBlockedPlayers()
+    
+    case joinAsStandBy(gameId : String? , isJoin : String?)
+    
+    case withdrawGame(gameId : String? , playerId: String?)
+    
+    case joinGameFromStandBy(gameId : String? , isJoin : String?)
+    
+    case standByExit (gameId : String?, playerId: String?)
+    
+    case userInGameStatus(gameId : String? , offset : String?)
+    
+    case getBroadcastList(gameId : String? , pageNo : Double?)
+    
+    case broadcastGame(gameId : String? , title : String? , desc : String?)
+    
+    case deleteBroadcast(gameId : String? , broadCastId : String?)
+    
+    case manOfTheMatchListing (gameId : String? , createdBy : String?)
+    
+    case manOfTheMatchVoting (gameId : String? , playerId : String? , createdBy : String? , gameOwner : String?)
+    
+    case getMyGamesDataV2(offset : String?)
+    
+    case getGameListingV2(offset : String, type: String)
+    
+    case gameVotes(gameId : String?)
+    
+<<<<<<< HEAD
+     case removePlayer(gameId : String, playerId: String)
+
+=======
+    case randomPlayers(gameId : String, savedDetails: String)
+>>>>>>> 74b00dd5632216c790cbdc8b1e4af65994ae9741
+}
+
+extension GameEndPoint : Router {
+    
+    var route : String  {
+        
+        switch self {
+            
+        case .getMatchType(_)  : return APIConstants.getMatchType
+        case .getMyBookings(_) : return APIConstants.getMyBookings
+
+        case .createPickupGames(_) : return APIConstants.createPickupGames
+        case .listToInviteUsers(_) : return APIConstants.listToInviteUsers
+            
+        case .searchToInvite(_) : return APIConstants.searchToInvite
+        case .invitePlayer(_)   : return APIConstants.invitePlayer
+        case .getPeopleInGame(_): return APIConstants.getPeopleInGame
+        case .getGameDetails (_): return APIConstants.getGameDetails
+        case .myGameCalender (_): return APIConstants.myGameCalender
+        case .getGamesOnDate (_): return APIConstants.getGamesOnDate
+        case .removePlayer (_): return APIConstants.removePlayer
+
+        case .myGames(_) : return APIConstants.myGames
+
+            
+        case .getPeopleToRate (_) : return APIConstants.getPeopleToRate
+        case .requestToJoinGame(_): return APIConstants.requestToJoinGame
+
+            
+        case .ratePlayers (_): return APIConstants.ratePlayers
+        case .rateFields  (_): return APIConstants.rateFields
+        case .cancelEvent (_): return APIConstants.cancelEvent
+            
+        case .acceptRejectInvitation (_): return APIConstants.acceptRejectInvitation
+            
+        case .discoverGame (_): return APIConstants.discoverGame
+        case .ratingByIndividual(_): return APIConstants.ratingByIndividual
+            
+        case .blockPlayer(_): return APIConstants.blockPlayer
+        case .getBlockedPlayers(): return APIConstants.getBlockedPlayers
+            
+        case .joinAsStandBy(_) : return APIConstants.joinAsStandBy
+        case .withdrawGame(_): return APIConstants.withdrawGame
+        case .joinGameFromStandBy(_): return APIConstants.joinGameFromStandBy
+        
+        case .standByExit(_): return APIConstants.standByExit
+        case .userInGameStatus(_) : return APIConstants.userInGameStatus
+            
+            
+        case .getBroadcastList(_): return APIConstants.getBroadcastList
+            
+        case .broadcastGame(_): return APIConstants.broadcastGame
+        case .deleteBroadcast(_): return APIConstants.deleteBroadcast
+            
+        case .manOfTheMatchListing(_): return APIConstants.manOfTheMatchListing
+        case .manOfTheMatchVoting(_): return APIConstants.manOfTheMatchVoting
+        case .getMyGamesDataV2(_): return APIConstants.myGamesV2
+        case .gameVotes(_): return APIConstants.gameVotes
+        case .getGameListingV2(_): return APIConstants.myGameListingsV2
+<<<<<<< HEAD
+            
+            
+            
+=======
+        case .randomPlayers(_): return APIConstants.randomPlayers
+>>>>>>> 74b00dd5632216c790cbdc8b1e4af65994ae9741
+        }
+    }
+    
+    var parameters: OptionalDictionary {
+        return format()
+    }
+    
+    func format() -> OptionalDictionary {
+        
+        switch self {
+            
+        case .getMatchType() :
+            return Parameters.getMatchType.map(values: [])
+            
+        case .createPickupGames(let title ,  let date , let time , let lat , let lng , let address , let fieldId , let isPrivate, let description , let price , let minAge, let maxAge , let fieldType, let matchType , let playersNeeded , let position , let coverPic , let  duration ,let _id , let offset) :
+            
+            return Parameters.createPickupGames.map(values: [ title ,date , time , lat , lng , address , fieldId ,isPrivate, description , price , minAge, maxAge , fieldType, matchType , playersNeeded , position , coverPic ,  duration , _id , offset])
+            
+        case .getMyBookings(let pageNo , let offset) :
+            return Parameters.getMyBookings.map(values: [pageNo , offset])
+            
+        case .listToInviteUsers(let gameId) :
+            return Parameters.listToInviteUsers.map(values: [gameId])
+            
+        case .searchToInvite(let search , let gameId) :
+            return Parameters.searchToInvite.map(values: [search , gameId])
+            
+        case .invitePlayer(let gameId , let playerId) :
+            return Parameters.invitePlayer.map(values: [gameId , playerId])
+            
+        case .myGames(let offset) :
+            return Parameters.myGames.map(values: [offset])
+            
+        case .getPeopleInGame(let gameId) :
+            return Parameters.getPeopleInGame.map(values: [gameId])
+
+        case .getGameDetails(let gameId,let  gameType, let isCreator , let timeZone):
+            return Parameters.getGameDetail.map(values: [gameId , gameType , isCreator , timeZone])
+            
+        case .myGameCalender(let isUpcoming ,let  month ,let year , let offset):
+            return Parameters.myGameCalender.map(values: [isUpcoming , month , year , offset])
+            
+        case .getGamesOnDate(let date , let time ,let type , let offset):
+            return Parameters.getGamesOnDate.map(values: [date , time, type , offset])
+            
+        case .getPeopleToRate (let gameId) :
+            return Parameters.getPeopleToRate.map(values: [gameId])
+
+            
+        case .ratePlayers (let playerId  ,let speed ,let shooting  ,let dribbling ,let passing ,let stamina , let attitude , let gameId ):
+            return Parameters.ratePlayers.map(values: [ playerId  , speed , shooting , dribbling , passing , stamina , attitude , gameId])
+
+        case .rateFields (let groundId ,let rating ,let review ,let gameId) :
+            return Parameters.rateFields.map(values: [ groundId  , rating , review , gameId])
+            
+        case .cancelEvent (let gameId) :
+            return Parameters.cancelEvent.map(values: [gameId])
+            
+        case .requestToJoinGame(let gameId):
+            return Parameters.requestToJoinGame.map(values: [gameId])
+            
+            
+        case .acceptRejectInvitation (let gameId, let  playerId ,let isAccepted):
+            return Parameters.acceptRejectInvitation.map(values: [gameId , playerId , isAccepted])
+            
+        case .discoverGame(let minPrice ,  let maxPrice , let minAge , let maxAge , let minDistance , let maxDistance , let gameDate , let matchType , let type, let pageNo , let gameType , let offset , let lat  ,let  lng    ) :
+            return Parameters.discoverGame.map(values: [minPrice , maxPrice , minAge , maxAge , minDistance , maxDistance , gameDate , matchType , type , pageNo , gameType , offset , lat  , lng])
+            
+            
+        case .ratingByIndividual(let ratingId) :
+            return Parameters.ratingByIndividual.map(values: [ratingId])
+            
+        case .blockPlayer(let playerId , let isBlock):
+            return Parameters.blockPlayer.map(values: [playerId , isBlock])
+            
+        case .getBlockedPlayers():
+            return nil
+            
+        case .joinAsStandBy(let gameId , let isJoin) :
+            return Parameters.joinAsStandBy.map(values: [gameId , isJoin])
+            
+        case .joinGameFromStandBy(let gameId , let isJoin) :
+            return Parameters.joinGameFromStandBy.map(values: [gameId , isJoin])
+            
+        case .withdrawGame(let gameId , let playerId) :
+            return Parameters.withdrawGame.map(values: [gameId , playerId])
+            
+        case .standByExit(let gameId, let playerId):
+            return Parameters.standByExit.map(values: [gameId, playerId])
+            
+        case .userInGameStatus(let gameId , let offset) :
+            return Parameters.userInGameStatus.map(values: [gameId , offset])
+            
+            
+        case .getBroadcastList(let gameId , let pageNo) :
+            return Parameters.getBroadcastList.map(values: [gameId ,pageNo])
+            
+        case .broadcastGame(let gameId  ,let  title  ,let  desc) :
+            return Parameters.broadcastGame.map(values: [gameId  , title  , desc])
+            
+        case .deleteBroadcast(let gameId , let broadCastId) :
+            return Parameters.deleteBroadcast.map(values: [gameId , broadCastId])
+            
+        case .manOfTheMatchListing(let gameId , let createdBy):
+            return Parameters.manOfTheMatchListing.map(values:[gameId  , createdBy])
+            
+        case .manOfTheMatchVoting(let gameId , let playerId , let createdBy , let gameOwner) :
+            return Parameters.manOfTheMatchVoting.map(values: [gameId ,  playerId ,  createdBy ,  gameOwner])
+            
+        case .getMyGamesDataV2(let offset):
+            return Parameters.myGamesV2.map(values: [offset])
+            
+        case .gameVotes(let gameId):
+            return Parameters.gameVotes.map(values: [gameId])
+            
+        case .getGameListingV2(let offset, let type):
+            return Parameters.myGameListingsV2.map(values: [offset, type])
+            
+<<<<<<< HEAD
+        case .removePlayer(let gameId, let playerId):
+            return Parameters.removePlayer.map(values: [gameId, playerId])
+            
+
+=======
+        case .randomPlayers(let gameId, let savedDetails):
+            return Parameters.randomPlayers.map(values: [gameId, savedDetails])
+>>>>>>> 74b00dd5632216c790cbdc8b1e4af65994ae9741
+        }
+    }
+    
+    var method : Alamofire.HTTPMethod {
+        
+        switch self {
+     case .getMatchType(_), .getMyBookings(_) , .listToInviteUsers(_) , .searchToInvite(_), .myGames(_) , .getPeopleInGame(_),.getGameDetails(_), .myGameCalender(_) , .getGamesOnDate(_) , .getPeopleToRate(_) , .discoverGame(_) , .ratingByIndividual(_) , .getBlockedPlayers() , .userInGameStatus(_) , .getBroadcastList(_) , .manOfTheMatchListing(_), .getMyGamesDataV2(_), .gameVotes(_), .getGameListingV2(_), .randomPlayers(_):
+            return .get
+            
+        case .cancelEvent(_) :
+            return .put
+            
+        case .deleteBroadcast(_):
+            return .delete
+            
+        default:
+            return .post
+        }
+    }
+    
+    var baseURL: String {
+        
+        switch self {
+            
+        default:
+            return APIConstants.basePath
+        }
+    }
+    
+
+    var header : [String: String] {
+        let accessToken = /UserSingleton.shared.loggedInUser?.data?.accessToken
+        return ["Authorization" : "bearer \(accessToken)"]
+    }
+    
+}

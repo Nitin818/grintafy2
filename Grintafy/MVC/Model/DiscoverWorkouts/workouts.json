@@ -1,0 +1,270 @@
+{
+    "categories":[
+        {
+            "id" : "1",
+            "name" : "Warm Up",
+            "nameAr" : "تمارين إحماء",
+            "coverImage" : "https://cdn-assets.grintafy.com/Workout+Pictures/Category+Photos/Soccer-Stretching-Warm-Up+(1).jpg",
+            "workouts" : [
+                {
+                "title" : "Football Warm Up",
+                "titleAr" : "تمارين الاحماء للكرة",
+                "videoLink" : "ij57OFjvwpk",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Football+Warm+Up+.png",
+                "duration" : "5:42",
+                "description" : "Neck Rotations: 5 reps \nShoulder Forward Roll: 5 reps \nShoulder Backward Roll: 5 reps \nForward Arm Circles: 5 reps \nBackward Arm Circles: 5 reps \nThe Crab: 10 reps \nTorso Rotations: 5 each way \nKnees Rotations: 5 each way \nKnees Outward Apart Expansion: 5 reps \nAnkle Rotations: 5 each way for each foot \nAnkle Up & Down Flex: 5 each way for each foot \nButt kicks: 10 sec. \nHigh Knees: 10 sec. \nKnee Open Grind: 10 sec. \nKnee Close Grind: 10 sec. \nLeg Kicks: 10 sec. \nLeg Up Body Bend: 4 reps each leg \nQuads Stretches Heel to Butt: 6 reps each leg \nHip Sit Down: 6 reps each leg \nStraight leg Ground Swipe: 6 reps each leg \nGroin Stretches: 10 sec. \nHamstring Stretches: 6 reps each leg \nLeg Strains: 6 reps each leg",
+                "descriptionAr" : "دوران الرقبة :5 تكرارات \nتحريك الكتف للأمام :5 تكرارات \nتحريك الكتف للخلف: 5 تكرارات\nتحريك اليدين بشكل دائري للإمام : 5 تكرارات\nتحريك اليدين بشكل دائري للخلف : 5 تكرارات\nالمشي على اليدين عكس الجاذبية : 10 تكرارات\nتحريك الوسط بشكل دائري : 5 تكرارات لكل جهة\nتحريك الركب بشكل دائري : 5 تكرارات لكل جهة \nتحريك الركب بشكل دائري واسع : 5 تكرارات لكل جهة\nتحريك مفصل القدم للاعلى وللاسفل : 5 تكرارات لكل جهة ولكل قدم\nرفع الاقدام للخلف : لمدة 10 ثواني\nرفع الركب للاعلى : لمدة 10 ثواني\nرفع الركبة وتحريكها بشكل دائري :لمدة 10 ثواني لكل جهة \nرفع الأقدام للاعلى :لمدة 10 ثواني لكل جهة\nانحناء الجسم ورفع القدم للخلف : 4 تكرارات لكل قدم\nشد عضلات الأقدام الخلفية 6 تكرارات لكل قدم\nرفع قدم فوق الأخرى والنزول :6 تكرارات لكل قدم\nضع القدم بشكل مستقيم وانحني للأخرى : 6 تكرارات لكل قدم\nشد عضلات الأفخاذ الداخلية : لمدة 10 ثواني\nشد أوتار الركبة مع الفخذ : 6 تكرارات لكل قدم\nمرجحة الأقدام للأمام و الخلف : 6 تكرارات لكل قدم"
+                }
+            ]
+        },
+        {
+            "id" : "2",
+            "name" : "Football Workouts",
+            "nameAr" : "تمارين كروية",
+            "coverImage" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/footballworkouts.jpg",
+            "workouts" : [
+                {
+                "title" : "Agility",
+                "titleAr" : "تمارين الرشاقة",
+                "videoLink" : "VchxPuX24HY",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Agility+.png",
+                "duration" : "3:00",
+                "description" : "Warm Up: 2 min.\nSkaters:  2 sets 30 sec.\nQuick Feet: 2 sets 30 sec.\nSide to Side: 2 sets 30 sec.\nIn & Out: 2 sets 30 sec.\nUp & Down: 2 sets 30 sec.\nAround the Ball: 2 sets 30 sec.",
+                "descriptionAr" : "تمارين الإحماء والتسخين لمدة دقيقتين\nعدد التكرارات 2 لجميع التمارين\nالقفز على قدم واحدة للجانبين لمدة 30 ثانية\nالركض السريع لمدة 20 ثانية\nالتحرك السريع للجهتين اليمين واليسار لمدة 30 ثانية\nتحريك الأقدام للخارج والداخل بسرعة لمدة 30 ثانية\nتحريك الأقدام للأمام والخلف بسرعة لمدة 30 ثانية"
+                },
+                {
+                "title" : "Technique",
+                "titleAr" : "أساسيات ",
+                "videoLink" : "-pPWe8Rjl9U",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/technique+new+english.jpg",
+                "duration" : "3:01",
+                "description": "In this workout you’ll need to mimic what is done in the video and try to catch up!",
+                "descriptionAr" : "هذا الاسلوب من اهم الاساسيات في كرة القدم عليك التركيز جيدا في الفيديو وعمل التمارين بدقة "
+                },
+                {
+                "title" : "Power Drills",
+                "titleAr" : "تمارين القوة",
+                "videoLink" : "FYJJbwG_i8U",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Power+Drills.png",
+                "duration" : "7:11",
+                "description" : "Jump Squats: 10 Reps\nJump Lunges: 10 Reps\nLateral Bounds: 10 Reps\nA Skips: 10 Reps\nReverse Lunge Knee Drive: 10Reps\nTuck Jumps: 10 Reps\nHigh Knees: 10 Reps\nHeel Flicks: 10 Reps\nKneeling Jumps: 10 Reps\nCalf Jumps: 10 Reps\n3 rounds",
+                "descriptionAr" : "جميع التمارين بدون معدات\nالقفز مع الجلوس 10 تكرارات\nالقفز مع الجلوس قدم للأمام و قدم للخلف 10 تكرارات\nالقفز على قدم واحدة للجانبين 10 تكرارات\nالركض في مكانك مع رفع الركب عالياً 10 تكرارات\nالجلوس قدم للخلف ورفع قدم للأعلى 10 تكرارات\nالقفز مع رفع الركب عالياً 10 تكرارات\nالركض في مكانك مع رفع الركب عالياً 10 تكرارات\nالركض في مكانك مع رفع الكعب عالياً 10 تكرارات\nالجلوس على الركب والقفز 10 تكرارات\nالقفز مع التركيز على عضلات الساق الخلفية 10 تكرارات\n3 مجموعات لكل التمارين"
+                },
+                {
+                "title" : "Speed",
+                "titleAr" : "تمارين السرعة",
+                "videoLink" : "dH1XKQ4ERlM",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Speed.png",
+                "duration" : "5:33",
+                "description" : "Jumping Lunge: 12 Reps\nBroad Jump: 12 Reps\nSkater Jump: 12 Reps\nTuck Jump: 12 Reps\nBroad+Skater: 4 Reps\n2 Sets\n\nSprinter Lunge Jump: 12 Reps each leg\nSingle Leg Broad Jump: 12 Reps each leg\nLateral Lunge Jump: 12 Reps each leg\nSingle Leg Tuck Jump: 12 Reps each leg\nKnee+Vertical Jump: 12 Reps each leg\n2 Sets",
+                "descriptionAr" : "القفز مع الجلوس قدم للأمام و قدم للخلف 12 تكرار\nالقفز لمسافة طويلة 12 تكرار\nالقفز على قدم واحدة للجانبين 12 تكرار\nالقفز مع رفع الركب عالياً 12 تكرار\nالقفز على قدم واحدة للجانبين+القفز مع رفع الركب عاليا 4 تكرارات\nمجموعتين لكل تمرين\nراحة 3 دقائق بين كل مجموعة \n\nالقفز مع الجلوس قدم للأمام و قدم للخلف بسرعة 12 تكرارا لكل قدم\nالقفز لمسافة طويلة على قدم واحدة 12 تكرارا لكل قدم\nالقفز على قدم واحدة للجانبين بسرعة  12 تكرار لكل قدم\nالقفز مع رفع الركبة عاليا على قدم واحدة  12 تكرار لكل قدم\nالقفز مع رفع الركب عالياً وبعدها القفز 12 تكرار\nمجموعتين لكل تمرين\nراحة 3 دقائق بين كل مجموعة"
+                },
+                {
+                "title" : "Stamina",
+                "titleAr" : "تمارين اللياقة ",
+                "videoLink" : "JdvEk8DZpMg",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/stamina+english.jpg",
+                "duration" : "1:58",
+                "description" : "Each exercise 30 sec\n3 Rounds\n1 Min. rest between each round",
+                "descriptionAr" : "مدة كل تمرين 30 ثانية\nكل تمرين 3 مجموعات\nراحة دقيقة بين كل مجموعة"
+                }
+            ]
+        },
+        {
+            "id" : "3",
+            "name" : "Warm Down",
+            "nameAr" : "تمارين تهدئة",
+            "coverImage" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/warm+down.jpg",
+            "workouts" : [
+                {
+                "title" : "After football game warm down",
+                "titleAr" : "تهدئة بعد التمرين ",
+                "videoLink" : "Ee1reoBypmY",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/After+football+game+warm+down.png",
+                "duration" : "2:27",
+                "description" : "10 sec. For each exercise",
+                "descriptionAr" : "10 ثواني مدة كل تمرين\nعدد المجموعات : 2\nراحة 60 ثانية بين كل مجموعة"
+                }
+            ]
+        },
+        {
+            "id" : "4",
+            "name" : "Post Training Recovery",
+            "nameAr" : "إنعاش بعد التمرين",
+            "coverImage" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Recovery.jpg",
+            "workouts" : [
+                {
+                "title" : "Foam Roller: Glutes",
+                "titleAr" : "اداة التدليك جلوتس",
+                "videoLink" : "hte5i_qa6UYe",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Foam+Roller+Glutes.png",
+                "duration" : "0:50",
+                "description" : "You need a foam roller for this exercise\n1 min each side",
+                "descriptionAr" : "تحتاج اداة تدليك لهذا التمرين\nمدة كل تمرين 60 ثانية لكل جهة"
+                },
+                {
+                "title" : "Foam Roller: Calves",
+                "titleAr" : "اداة التدليك لعضلة الساق الخلفية ",
+                "videoLink" : "rpVMZziJeY8",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Foam+Roller+Calves.png",
+                "duration" : "1:01",
+                "description" : "You need a foam roller for this exercise\n1 min each side",
+                "descriptionAr" : "تحتاج اداة تدليك لهذا التمرين\nمدة كل تمرين 60 ثانية لكل جهة"
+                },
+                {
+                "title" : "Foam Roller: Hamstrings ",
+                "titleAr" : "اداة التدليك لأوتار الركبة",
+                "videoLink" : "lLswx0vSvtk",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Foam+Roller+Hamstrings.png",
+                "duration" : "0:53",
+                "description" : "You need a foam roller for this exercise\n1 min each side",
+                "descriptionAr" : "تحتاج اداة تدليك لهذا التمرين\nمدة كل تمرين 60 ثانية لكل جهة"
+                },
+                {
+                "title" : "Foam Roller: Back",
+                "titleAr" : "اداة التدليك للظهر",
+                "videoLink" : "SD71TBqbGEU",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Foam+Roller+Back.png",
+                "duration" : "0:47",
+                "description" : "You need a foam roller for this exercise\n2 min",
+                "descriptionAr" : "تحتاج اداة تدليك لهذا التمرين\nمدة التمرين : دقيقتين"
+                },
+                {
+                "title" : "Foam Roller: Quads",
+                "titleAr" : "اداة التدليك  لعضلات الفخذ",
+                "videoLink" : "UsyAhd07HoA",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Foam+Roller+Quads.png",
+                "duration" : "3:24",
+                "description" : "You need a foam roller for this exercise\n1 min each exercise",
+                "descriptionAr" : "تحتاج اداة تدليك لهذا التمرين\nمدة كل تمرين 60 ثانية لكل تمرين"
+                },
+                {
+                "title" : "Calves Rehab",
+                "titleAr" : "تمارين عضلات الساق الخلفية",
+                "videoLink" : "SQ4eBrUUYQk",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/calves+rehab+english.jpg",
+                "duration" : "2:20",
+                "description" : "Pull in Toes: 10 sec each leg\nCross Legs Touch Toes: 10 sec each leg\nThe “V” Calf Stretch: 10 sec each leg\nSet Foot to Object & Lean Forward: 10 sec each leg",
+                "descriptionAr" : "لمس مقدمة القدم لمدة 10 ثواني لكل قدم\nوضع الاقدام في الاتجاه المعاكس ولمس مقدمة القدم 10 ثواني لكل قدم\nالإطالة على شكل حرف V لمدة 10 ثواني لكل قدم\nضع قدم على على الكرة و انحني للأمام لمدة 10 ثواني لكل قدم"
+                }
+            ]
+        },
+        {
+            "id" : "5",
+            "name" : "Football Conditioning",
+            "nameAr" : "تمارين مرتبطة بكرة القدم ",
+            "coverImage" : "https://cdn-assets.grintafy.com/Workout+Pictures/Category+Photos/Football+Conditioning.jpg",
+            "workouts" : [
+                {
+                "title" : "Jumping Ts",
+                "titleAr" : "القفز مع رفع اليدين",
+                "videoLink" : "bdTT0sz5s_c",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/jumping+ts+bilingual.jpg",
+                "duration" : "0:07",
+                "description" : "Jumping Ts: 20 reps each leg",
+                "descriptionAr" : "القفز مع رفع اليدين :20 تكرار لكل رجل 3 مجموعات راحة 30 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "Shrimp Squats",
+                "titleAr" : "رفع القدم للخلف والنزول  ",
+                "videoLink" : "XUDOpNWhVr0",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/shrimp+squats+bilingual.jpg",
+                "duration" : "0:10",
+                "description" : "Shrimp Squats: 10 reps each leg",
+                "descriptionAr" : "سكوات رجل واحدة : 10 تكرارات لكل رجل 3 مجموعات "
+                },
+                {
+                "title" : "Body Saw",
+                "titleAr" : "الثبات على الأكواع و مقدمة القدم ",
+                "videoLink" : "FgZVKSEtPkw",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Body+Saw.png",
+                "duration" : "0:06",
+                "description" : "Body Saw: 10 reps",
+                "descriptionAr" : "الثبات على الأكواع و مقدمة القدم : 20 تكرار لكل جهة 3 مجموعات راحة 30 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "Side Planks",
+                "titleAr" : "ثبات جانبي ",
+                "videoLink" : "BhWGMc_JfXM",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/side+planks+bilingual.jpg",
+                "duration" : "0:25",
+                "description" : "Side Planks: 20 times each side",
+                "descriptionAr" : "ثبات جانبي : 10 ثواني 3 تكرارات "
+                },
+                {
+                "title" : "Superman",
+                "titleAr" : "سوبرمان ",
+                "videoLink" : "Z7BQY661ImQ",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/superman+bilingual.jpg",
+                "duration" : "0:16",
+                "description" : "Star Plank: 10 sec",
+                "descriptionAr" : "سوبرمان : 10 تكرارات 3 مجموعات راحة 30 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "Star Plank",
+                "titleAr" : "ثبات على شكل نجمة ",
+                "videoLink" : "8A1zpodkdOg",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/star+plank+bilingual.jpg",
+                "duration" : "0:10",
+                "description" : "Star Plank: 10 sec",
+                "descriptionAr" : "الثبات على شكل نجمة : 10 ثواني 3 تكرارات"
+                },
+                {
+                "title" : "Elbow Plank",
+                "titleAr" : "ثبات على الأكواع ",
+                "videoLink" : "sxVRwriqAQ4",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/NewThumbnails/Elbow+Plank.png",
+                "duration" : "0:07",
+                "description" : "Elbow Plank: 20 sec",
+                "descriptionAr" : "الثبات على الأكواع :20 ثانية  3 مجموعات راحة 10 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "Push Ups",
+                "titleAr" : "تمارين ضغط",
+                "videoLink" : "v9LABVJzv8A",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/push+ups+bilingual.jpg",
+                "duration" : "0:10",
+                "description" : "Push Ups: 10 times",
+                "descriptionAr" : "تمارين ضغط : 10 تكرارات 3 مجموعات راحة 30 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "Side Jacks",
+                "titleAr" : "ثبات جانبي",
+                "videoLink" : "JHdVMkRBuRA",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/side+jacks+bilingual.jpg",
+                "duration" : "0:11",
+                "description" : "Side Jacks: 20 times",
+                "descriptionAr" : "ثبات جانبي :20 ثانية  3 مجموعات راحة 10 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "March Steps",
+                "titleAr" : "الركض في",
+                "videoLink" : "1mt1d1wsaWU",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/march+steps+bilingual.jpg",
+                "duration" : "0:25",
+                "description" : "March Steps: 20 times",
+                "descriptionAr" : "الركض في المكان مع رفع الركبة للاعلى:20 تكرار 3 مجموعات راحة 30 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "High Knees",
+                "titleAr" : "رفع الركبة لأعلى ",
+                "videoLink" : "uRLqN7X6B10",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/high+knees+bilingual.jpg",
+                "duration" : "0:17",
+                "description" : "High Knees: 20 times",
+                "descriptionAr" : "رفع الركبة لأعلى : 20  تكرار 3 مجموعات راحة 30 ثانية بين كل مجموعة"
+                },
+                {
+                "title" : "Calf Raises",
+                "titleAr" : "الساق الخلفيةعضلات",
+                "videoLink" : "v1Gn_r98VK0",
+                "thumbnail" : "https://cdn-assets.grintafy.com/Workout+Pictures/Thumbnails/calves+strengthening+bilingual.jpg",
+                "duration" : "0:46",
+                "description" : "Calf Raises: 20 times",
+                "descriptionAr" : "عضلات الساق الخلفية : 20  تكرار 3 مجموعات راحة 30 ثانية بين كل مجموعة"
+                }
+            ]
+        }
+    ]
+        
+}

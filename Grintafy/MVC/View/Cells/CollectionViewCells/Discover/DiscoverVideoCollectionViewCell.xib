@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21225" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21207"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="DiscoverVideoCollectionViewCell" id="jdk-Tz-kqv" customClass="DiscoverVideoCollectionViewCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="143" height="172"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO">
+                <rect key="frame" x="0.0" y="0.0" width="143" height="172"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleAspectFill" translatesAutoresizingMaskIntoConstraints="NO" id="cwZ-Vi-4T6" customClass="AnimatableView" customModule="IBAnimatable">
+                        <rect key="frame" x="0.0" y="0.0" width="143" height="172"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="aZV-yn-3WE">
+                                <rect key="frame" x="0.0" y="0.0" width="143" height="148"/>
+                                <color key="backgroundColor" name="color_bg_new"/>
+                                <color key="tintColor" white="0.67000000000000004" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="8"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="aZV-yn-3WE" firstAttribute="top" secondItem="cwZ-Vi-4T6" secondAttribute="top" id="Emn-7A-Ean"/>
+                            <constraint firstItem="aZV-yn-3WE" firstAttribute="leading" secondItem="cwZ-Vi-4T6" secondAttribute="leading" id="P8O-8F-Adb"/>
+                            <constraint firstAttribute="bottom" secondItem="aZV-yn-3WE" secondAttribute="bottom" constant="24" id="clY-Mz-FEO"/>
+                            <constraint firstAttribute="trailing" secondItem="aZV-yn-3WE" secondAttribute="trailing" id="eKh-Ik-5ht"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="R65-0f-t8c">
+                        <rect key="frame" x="54" y="116" width="35" height="48"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_placeholder_B" translatesAutoresizingMaskIntoConstraints="NO" id="MMw-kd-mzc" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="35" height="48"/>
+                                <color key="backgroundColor" name="color_bg_new"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="FgZ-Rm-LlA"/>
+                                    <constraint firstAttribute="width" constant="35" id="kfg-zN-E8P"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="borderLayerColor">
+                                        <color key="value" name="colorOldGreen"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="MMw-kd-mzc" secondAttribute="trailing" id="61S-RK-fLt"/>
+                            <constraint firstItem="MMw-kd-mzc" firstAttribute="top" secondItem="R65-0f-t8c" secondAttribute="top" id="IHa-ar-E9F"/>
+                            <constraint firstItem="MMw-kd-mzc" firstAttribute="leading" secondItem="R65-0f-t8c" secondAttribute="leading" id="fhl-xg-8WA"/>
+                            <constraint firstItem="MMw-kd-mzc" firstAttribute="centerX" secondItem="R65-0f-t8c" secondAttribute="centerX" id="hZC-qb-cw7"/>
+                            <constraint firstAttribute="bottom" secondItem="MMw-kd-mzc" secondAttribute="bottom" id="nMQ-Xz-gXz"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <color key="tintColor" name="colorBackground"/>
+            <constraints>
+                <constraint firstItem="R65-0f-t8c" firstAttribute="centerX" secondItem="aZV-yn-3WE" secondAttribute="centerX" id="AqC-oU-hRO"/>
+                <constraint firstAttribute="bottom" secondItem="cwZ-Vi-4T6" secondAttribute="bottom" id="Bya-X9-nqX"/>
+                <constraint firstItem="cwZ-Vi-4T6" firstAttribute="top" secondItem="jdk-Tz-kqv" secondAttribute="top" id="NYy-4a-XT2"/>
+                <constraint firstAttribute="bottom" secondItem="R65-0f-t8c" secondAttribute="bottom" constant="8" id="aJa-IL-iYX"/>
+                <constraint firstAttribute="trailing" secondItem="cwZ-Vi-4T6" secondAttribute="trailing" id="hgQ-Yi-dTj"/>
+                <constraint firstAttribute="bottom" secondItem="cwZ-Vi-4T6" secondAttribute="bottom" id="lhY-II-5A2"/>
+                <constraint firstItem="cwZ-Vi-4T6" firstAttribute="leading" secondItem="jdk-Tz-kqv" secondAttribute="leading" id="s49-B7-T6O"/>
+            </constraints>
+            <size key="customSize" width="143" height="172"/>
+            <connections>
+                <outlet property="imageViewBgPic" destination="aZV-yn-3WE" id="H6X-1T-EgQ"/>
+                <outlet property="imageViewPlayerPic" destination="MMw-kd-mzc" id="qkg-rb-st7"/>
+            </connections>
+            <point key="canvasLocation" x="31.159420289855074" y="142.63392857142856"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="ic_placeholder_B" width="48" height="48"/>
+        <namedColor name="colorBackground">
+            <color red="0.12549019607843137" green="0.12941176470588237" blue="0.16078431372549021" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="colorOldGreen">
+            <color red="0.30196078431372547" green="0.40784313725490196" blue="0.21176470588235294" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="color_bg_new">
+            <color red="0.098039215686274508" green="0.098039215686274508" blue="0.098039215686274508" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

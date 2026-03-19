@@ -1,0 +1,139 @@
+/* Class = "UILabel"; text = "Primary\n"; ObjectID = "2ss-Cx-Dpl"; */
+"2ss-Cx-Dpl.text" = "المركز الاساسي";
+
+/* Class = "UILabel"; text = "City"; ObjectID = "4hF-XN-8Xy"; */
+"4hF-XN-8Xy.text" = "المدينة";
+
+/* Class = "UIButton"; normalTitle = "Map  "; ObjectID = "5C3-t1-DsH"; */
+"5C3-t1-DsH.normalTitle" = "خريطة  ";
+
+/* Class = "UILabel"; text = "Secondary"; ObjectID = "6o2-lW-mge"; */
+"6o2-lW-mge.text" = "المركز الثانوي";
+
+/* Class = "UILabel"; text = "Number of Goals"; ObjectID = "9o0-of-RfD"; */
+"9o0-of-RfD.text" = "عدد الاهداف";
+
+/* Class = "UILabel"; text = "Games"; ObjectID = "9qp-h6-E2A"; */
+"9qp-h6-E2A.text" = "تمارين";
+
+/* Class = "UILabel"; text = "Nutmegs"; ObjectID = "aYP-Mm-yT4"; */
+"aYP-Mm-yT4.text" = "كبري";
+
+/* Class = "UIButton"; normalTitle = "Sort  "; ObjectID = "BAx-pg-y9P"; */
+"BAx-pg-y9P.normalTitle" = "ترتيب  ";
+
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "bit-Np-FYU"; */
+"bit-Np-FYU.normalTitle" = "اعاده تعيين";
+
+/* Class = "UILabel"; text = "Number of Assists "; ObjectID = "cIQ-x7-Epy"; */
+"cIQ-x7-Epy.text" = "عدد الصناعه";
+
+/* Class = "UILabel"; text = "56"; ObjectID = "dTP-5U-xQ8"; */
+"dTP-5U-xQ8.text" = "56";
+
+/* Class = "UILabel"; text = "(23)"; ObjectID = "E0P-hT-BY7"; */
+"E0P-hT-BY7.text" = "(23)";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "eXR-EV-iVe"; */
+"eXR-EV-iVe.normalTitle" = "ابدا تمرين";
+
+/* Class = "UILabel"; text = "Age"; ObjectID = "gEJ-wC-AnF"; */
+"gEJ-wC-AnF.text" = "العمر";
+
+/* Class = "UILabel"; text = "Games"; ObjectID = "gse-Pm-zaY"; */
+"gse-Pm-zaY.text" = "تمارين";
+
+/* Class = "UIButton"; normalTitle = "Follow"; ObjectID = "Gso-qg-iG1"; */
+"Gso-qg-iG1.normalTitle" = "تابع";
+
+/* Class = "UILabel"; text = "Goals"; ObjectID = "gy6-jM-RnV"; */
+"gy6-jM-RnV.text" = "اهداف";
+
+/* Class = "UIButton"; normalTitle = "Invite"; ObjectID = "hoP-zf-VbP"; */
+"hoP-zf-VbP.normalTitle" = "ادعو";
+
+/* Class = "UILabel"; text = "Assists"; ObjectID = "HXC-lt-uME"; */
+"HXC-lt-uME.text" = "صناعه";
+
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "IUY-R0-u7h"; */
+"IUY-R0-u7h.normalTitle" = "نفذ";
+
+/* Class = "UIButton"; normalTitle = "List  "; ObjectID = "jaF-gq-jw0"; */
+"jaF-gq-jw0.normalTitle" = "قائمة  ";
+
+/* Class = "UILabel"; text = "Filter"; ObjectID = "Jja-zm-vfh"; */
+"Jja-zm-vfh.text" = "تنقيب";
+
+/* Class = "UIButton"; normalTitle = "Apply Filter"; ObjectID = "KRh-oW-nNA"; */
+"KRh-oW-nNA.normalTitle" = "نفذ التنقيب";
+
+/* Class = "UILabel"; text = "Select location"; ObjectID = "mXM-iY-MPG"; */
+"mXM-iY-MPG.text" = "اختر المكان";
+
+/* Class = "UILabel"; text = "Dubai · 25 years"; ObjectID = "nBq-7v-pld"; */
+"nBq-7v-pld.text" = "Dubai · 25 years";
+
+/* Class = "UILabel"; text = "You are not part of any games yet"; ObjectID = "OAv-JJ-PBh"; */
+"OAv-JJ-PBh.text" = "هنا عالم تمارينك‫!‬ جميع التمارين الخاصه بك تظهر هنا";
+
+/* Class = "UILabel"; text = "Price : lowest to highest"; ObjectID = "OFX-dM-uym"; */
+"OFX-dM-uym.text" = "السعر: الاقل إلى الأعلى";
+
+/* Class = "UILabel"; text = "Ratings"; ObjectID = "OWf-Qh-laV"; */
+"OWf-Qh-laV.text" = "التقييم";
+
+/* Class = "UILabel"; text = "Number of games"; ObjectID = "pXl-Da-rt5"; */
+"pXl-Da-rt5.text" = "عدد التمارين";
+
+/* Class = "UILabel"; text = "Goals"; ObjectID = "qDK-gJ-ZES"; */
+"qDK-gJ-ZES.text" = "اهداف";
+
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "Rgz-rg-7zf"; */
+"Rgz-rg-7zf.normalTitle" = "اعاده تعيين";
+
+/* Class = "UILabel"; text = "RB"; ObjectID = "rJc-Em-7EH"; */
+"rJc-Em-7EH.text" = "RB";
+
+/* Class = "UIButton"; normalTitle = "Sort  "; ObjectID = "rY0-bn-PCw"; */
+"rY0-bn-PCw.normalTitle" = "ترتيب  ";
+
+/* Class = "UIButton"; normalTitle = "Filters  "; ObjectID = "Sas-h4-WlX"; */
+"Sas-h4-WlX.normalTitle" = "تنقيب  ";
+
+/* Class = "UIButton"; normalTitle = "Discover games to join"; ObjectID = "sHo-gN-wmu"; */
+"sHo-gN-wmu.normalTitle" = "Discover games to join";
+
+/* Class = "UITextField"; placeholder = "Choose Secondary Position"; ObjectID = "SQ1-ek-J0n"; */
+"SQ1-ek-J0n.placeholder" = "اختر المركز الثانوي";
+
+/* Class = "UILabel"; text = "Number of ratings"; ObjectID = "SS3-ya-qxy"; */
+"SS3-ya-qxy.text" = "عدد التقييم";
+
+/* Class = "UITextField"; placeholder = "Choose Primary Position"; ObjectID = "TgE-xA-SD0"; */
+"TgE-xA-SD0.placeholder" = "اختر المركز الأساسي";
+
+/* Class = "UILabel"; text = "Luis Harper "; ObjectID = "thF-6p-box"; */
+"thF-6p-box.text" = "Luis Harper ";
+
+/* Class = "UILabel"; text = "Discover"; ObjectID = "uSh-Hp-HiA"; */
+"uSh-Hp-HiA.text" = "اكتشف";
+
+/* Class = "UILabel"; text = "56"; ObjectID = "VLm-pG-gaJ"; */
+"VLm-pG-gaJ.text" = "56";
+
+/* Class = "UILabel"; text = "Sort"; ObjectID = "vxg-MK-UJ4"; */
+"vxg-MK-UJ4.text" = "ترتيب";
+
+/* Class = "UILabel"; text = "56"; ObjectID = "wTY-6q-Af8"; */
+"wTY-6q-Af8.text" = "56";
+
+/* Class = "UIButton"; normalTitle = "Filters  "; ObjectID = "xMG-Em-WVC"; */
+"xMG-Em-WVC.normalTitle" = "تنقيب  ";
+
+/* Class = "UILabel"; text = "No Data Available"; ObjectID = "Yr9-E2-0E4"; */
+"Yr9-E2-0E4.text" = "لا يوجد بيانات";
+
+/* Class = "UILabel"; text = "56"; ObjectID = "ZOF-Uz-pao"; */
+"ZOF-Uz-pao.text" = "56";
+
+"cLO-lc-280.text" = "لا يوجد لاعبين بالقرب منك";

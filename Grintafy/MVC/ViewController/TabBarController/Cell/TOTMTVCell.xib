@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="TOTMTVCell" rowHeight="450" id="NwY-1D-vhR" customClass="TOTMTVCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="385" height="450"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="NwY-1D-vhR" id="VXt-ew-KFw">
+                <rect key="frame" x="0.0" y="0.0" width="385" height="450"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view hidden="YES" alpha="0.34999999403953552" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZyF-HL-yEK">
+                        <rect key="frame" x="0.0" y="0.0" width="385" height="450"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Xg6-HA-Hbt">
+                        <rect key="frame" x="16" y="0.0" width="353" height="30"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="TOTM" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3Zx-65-r92">
+                                <rect key="frame" x="0.0" y="3.6666666666666661" width="53.333333333333336" height="23"/>
+                                <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="18"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button hidden="YES" opaque="NO" tag="100" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bgh-iR-1ZD">
+                                <rect key="frame" x="309" y="-7" width="44" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="44" id="4n5-vW-ITi"/>
+                                    <constraint firstAttribute="height" constant="44" id="WFl-cp-w5q"/>
+                                </constraints>
+                            </button>
+                            <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ArrowRight" translatesAutoresizingMaskIntoConstraints="NO" id="SeU-aM-4za">
+                                <rect key="frame" x="323" y="1" width="30" height="28"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="28" id="7ee-7N-KRh"/>
+                                    <constraint firstAttribute="width" constant="30" id="COi-k0-xDn"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="3Zx-65-r92" firstAttribute="leading" secondItem="Xg6-HA-Hbt" secondAttribute="leading" id="4Jc-4i-EGn"/>
+                            <constraint firstItem="Bgh-iR-1ZD" firstAttribute="centerY" secondItem="3Zx-65-r92" secondAttribute="centerY" id="7QW-yr-8Mc"/>
+                            <constraint firstAttribute="height" constant="30" id="fGu-HW-cVa"/>
+                            <constraint firstAttribute="trailing" secondItem="Bgh-iR-1ZD" secondAttribute="trailing" id="gDz-sl-Gyz"/>
+                            <constraint firstAttribute="trailing" secondItem="SeU-aM-4za" secondAttribute="trailing" id="jpZ-fa-KEX"/>
+                            <constraint firstItem="SeU-aM-4za" firstAttribute="centerY" secondItem="3Zx-65-r92" secondAttribute="centerY" id="qQn-jr-UE2"/>
+                            <constraint firstItem="3Zx-65-r92" firstAttribute="centerY" secondItem="Xg6-HA-Hbt" secondAttribute="centerY" id="vGp-Ld-dUr"/>
+                        </constraints>
+                    </view>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CqX-V2-5ez">
+                        <rect key="frame" x="10" y="40" width="365" height="410"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="newDiscoverGround" translatesAutoresizingMaskIntoConstraints="NO" id="CX1-Y0-tic">
+                                <rect key="frame" x="0.0" y="0.0" width="365" height="410"/>
+                            </imageView>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vfu-SX-Fx8">
+                                <rect key="frame" x="114" y="0.0" width="42" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="Dfl-bR-tJe" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="42" id="3Cm-hW-3iN"/>
+                                            <constraint firstAttribute="height" constant="60" id="PY0-qb-cuO"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="Dfl-bR-tJe" firstAttribute="leading" secondItem="vfu-SX-Fx8" secondAttribute="leading" id="MQj-vS-2gP"/>
+                                    <constraint firstItem="Dfl-bR-tJe" firstAttribute="top" secondItem="vfu-SX-Fx8" secondAttribute="top" id="oEF-PL-EFE"/>
+                                    <constraint firstAttribute="trailing" secondItem="Dfl-bR-tJe" secondAttribute="trailing" id="tYt-H8-mQF"/>
+                                    <constraint firstAttribute="bottom" secondItem="Dfl-bR-tJe" secondAttribute="bottom" id="y1y-ba-lLe"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="d4s-nD-IxJ">
+                                <rect key="frame" x="207" y="0.0" width="42" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="jOE-cK-TaO" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="60" id="Eyr-wZ-Fr9"/>
+                                            <constraint firstAttribute="width" constant="42" id="p9Y-6i-Nz3"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="jOE-cK-TaO" firstAttribute="top" secondItem="d4s-nD-IxJ" secondAttribute="top" id="9d4-Ix-pcw"/>
+                                    <constraint firstAttribute="trailing" secondItem="jOE-cK-TaO" secondAttribute="trailing" id="Hck-D7-2fa"/>
+                                    <constraint firstAttribute="bottom" secondItem="jOE-cK-TaO" secondAttribute="bottom" id="Ms9-at-TCD"/>
+                                    <constraint firstItem="jOE-cK-TaO" firstAttribute="leading" secondItem="d4s-nD-IxJ" secondAttribute="leading" id="ZvZ-ye-tbA"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mDm-AQ-81e">
+                                <rect key="frame" x="37" y="72.666666666666671" width="42" height="60.000000000000014"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="EXc-pK-V5Y" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="42" id="Jas-Vd-0mo"/>
+                                            <constraint firstAttribute="height" constant="60" id="xon-Tf-hBa"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="EXc-pK-V5Y" firstAttribute="leading" secondItem="mDm-AQ-81e" secondAttribute="leading" id="6b2-Hu-C2c"/>
+                                    <constraint firstAttribute="bottom" secondItem="EXc-pK-V5Y" secondAttribute="bottom" id="V63-Gw-ODh"/>
+                                    <constraint firstItem="EXc-pK-V5Y" firstAttribute="top" secondItem="mDm-AQ-81e" secondAttribute="top" id="feG-dD-isg"/>
+                                    <constraint firstAttribute="trailing" secondItem="EXc-pK-V5Y" secondAttribute="trailing" id="qCT-XR-ctB"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="l3k-nL-pa2">
+                                <rect key="frame" x="161.66666666666666" y="72.666666666666671" width="42" height="60.000000000000014"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="gO2-SN-9tI" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="60" id="1dx-TK-4u7"/>
+                                            <constraint firstAttribute="width" constant="42" id="MmH-ja-aMf"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="gO2-SN-9tI" firstAttribute="top" secondItem="l3k-nL-pa2" secondAttribute="top" id="Ic3-8w-NRe"/>
+                                    <constraint firstAttribute="trailing" secondItem="gO2-SN-9tI" secondAttribute="trailing" id="X5n-Lg-tXj"/>
+                                    <constraint firstAttribute="bottom" secondItem="gO2-SN-9tI" secondAttribute="bottom" id="fTr-m5-Lid"/>
+                                    <constraint firstItem="gO2-SN-9tI" firstAttribute="leading" secondItem="l3k-nL-pa2" secondAttribute="leading" id="zV6-Q8-XxE"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VXn-6N-6MX">
+                                <rect key="frame" x="282.33333333333331" y="72.666666666666671" width="42" height="60.000000000000014"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="6Rm-rK-TAm" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="42" id="BUu-rw-mOb"/>
+                                            <constraint firstAttribute="height" constant="60" id="Tuq-9s-DcV"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="6Rm-rK-TAm" firstAttribute="leading" secondItem="VXn-6N-6MX" secondAttribute="leading" id="7Ou-a6-qIT"/>
+                                    <constraint firstAttribute="bottom" secondItem="6Rm-rK-TAm" secondAttribute="bottom" id="Xld-6E-mCe"/>
+                                    <constraint firstAttribute="trailing" secondItem="6Rm-rK-TAm" secondAttribute="trailing" id="giO-8a-PNH"/>
+                                    <constraint firstItem="6Rm-rK-TAm" firstAttribute="top" secondItem="VXn-6N-6MX" secondAttribute="top" id="iUK-VA-o8O"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="txe-60-K9e">
+                                <rect key="frame" x="37" y="210" width="42" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="qtf-QE-dUc" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="42" id="GTf-Tc-98o"/>
+                                            <constraint firstAttribute="height" constant="60" id="fjH-r9-X2i"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="qtf-QE-dUc" secondAttribute="trailing" id="2Ef-XK-14k"/>
+                                    <constraint firstItem="qtf-QE-dUc" firstAttribute="top" secondItem="txe-60-K9e" secondAttribute="top" id="JA5-8E-STK"/>
+                                    <constraint firstItem="qtf-QE-dUc" firstAttribute="leading" secondItem="txe-60-K9e" secondAttribute="leading" id="fzX-hN-ugt"/>
+                                    <constraint firstAttribute="bottom" secondItem="qtf-QE-dUc" secondAttribute="bottom" id="gFw-BB-tz3"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Y1O-RA-uff">
+                                <rect key="frame" x="106.66666666666667" y="222" width="42.000000000000014" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="ebx-In-PP7" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="42" id="WVP-kY-oW7"/>
+                                            <constraint firstAttribute="height" constant="60" id="inc-9A-QD4"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="ebx-In-PP7" firstAttribute="leading" secondItem="Y1O-RA-uff" secondAttribute="leading" id="6v2-UL-9gE"/>
+                                    <constraint firstAttribute="bottom" secondItem="ebx-In-PP7" secondAttribute="bottom" id="G9x-SB-u33"/>
+                                    <constraint firstItem="ebx-In-PP7" firstAttribute="top" secondItem="Y1O-RA-uff" secondAttribute="top" id="UIm-Ac-tdc"/>
+                                    <constraint firstAttribute="trailing" secondItem="ebx-In-PP7" secondAttribute="trailing" id="vtG-ke-yba"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AY2-25-KSr">
+                                <rect key="frame" x="161.66666666666666" y="171.33333333333334" width="42" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="hhV-eq-CsG" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="42" id="hE8-aQ-aj7"/>
+                                            <constraint firstAttribute="height" constant="60" id="nRl-1X-HPh"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="hhV-eq-CsG" secondAttribute="trailing" id="BOM-hs-mWB"/>
+                                    <constraint firstItem="hhV-eq-CsG" firstAttribute="top" secondItem="AY2-25-KSr" secondAttribute="top" id="QFR-XE-xgp"/>
+                                    <constraint firstItem="hhV-eq-CsG" firstAttribute="leading" secondItem="AY2-25-KSr" secondAttribute="leading" id="VtR-fR-6DB"/>
+                                    <constraint firstAttribute="bottom" secondItem="hhV-eq-CsG" secondAttribute="bottom" id="vMx-il-1i7"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Shs-A4-RT7">
+                                <rect key="frame" x="216.33333333333334" y="222" width="42.000000000000028" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="ms2-O9-sF7" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="60" id="MUQ-W6-fsQ"/>
+                                            <constraint firstAttribute="width" constant="42" id="vri-Bp-Kgq"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="ms2-O9-sF7" firstAttribute="top" secondItem="Shs-A4-RT7" secondAttribute="top" id="L5M-SF-SjR"/>
+                                    <constraint firstAttribute="trailing" secondItem="ms2-O9-sF7" secondAttribute="trailing" id="PSd-di-oiW"/>
+                                    <constraint firstAttribute="bottom" secondItem="ms2-O9-sF7" secondAttribute="bottom" id="PtI-Hl-8o2"/>
+                                    <constraint firstItem="ms2-O9-sF7" firstAttribute="leading" secondItem="Shs-A4-RT7" secondAttribute="leading" id="mal-gq-0g4"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jfO-Cv-Owb">
+                                <rect key="frame" x="282.33333333333331" y="210" width="42" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="KVY-T8-OM6" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="42" id="IDH-lY-pAf"/>
+                                            <constraint firstAttribute="height" constant="60" id="cyZ-Gh-Z6r"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="KVY-T8-OM6" firstAttribute="top" secondItem="jfO-Cv-Owb" secondAttribute="top" id="Dfh-Gk-hEi"/>
+                                    <constraint firstItem="KVY-T8-OM6" firstAttribute="leading" secondItem="jfO-Cv-Owb" secondAttribute="leading" id="Eyb-mo-KxZ"/>
+                                    <constraint firstAttribute="trailing" secondItem="KVY-T8-OM6" secondAttribute="trailing" id="nwd-n4-3Ed"/>
+                                    <constraint firstAttribute="bottom" secondItem="KVY-T8-OM6" secondAttribute="bottom" id="tMF-Ys-lpN"/>
+                                </constraints>
+                            </view>
+                            <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="D7p-uB-kfd">
+                                <rect key="frame" x="161.66666666666666" y="289.66666666666669" width="42" height="60"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="De3-a7-Bov" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="42" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="60" id="I3e-W6-ZtP"/>
+                                            <constraint firstAttribute="width" constant="42" id="qqr-iq-K1h"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="De3-a7-Bov" secondAttribute="bottom" id="1SW-3M-5z5"/>
+                                    <constraint firstItem="De3-a7-Bov" firstAttribute="top" secondItem="D7p-uB-kfd" secondAttribute="top" id="CRd-pJ-7KK"/>
+                                    <constraint firstItem="De3-a7-Bov" firstAttribute="leading" secondItem="D7p-uB-kfd" secondAttribute="leading" id="CV7-KR-Ikt"/>
+                                    <constraint firstAttribute="trailing" secondItem="De3-a7-Bov" secondAttribute="trailing" id="SeQ-PT-DdR"/>
+                                    <constraint firstItem="De3-a7-Bov" firstAttribute="centerX" secondItem="D7p-uB-kfd" secondAttribute="centerX" id="Xh0-vL-Pse"/>
+                                    <constraint firstAttribute="bottom" secondItem="De3-a7-Bov" secondAttribute="bottom" id="axY-Yx-doq"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="CX1-Y0-tic" secondAttribute="trailing" id="2l8-fh-xE7"/>
+                            <constraint firstItem="CX1-Y0-tic" firstAttribute="top" secondItem="CqX-V2-5ez" secondAttribute="top" id="7Hn-Y9-qGm"/>
+                            <constraint firstItem="jfO-Cv-Owb" firstAttribute="centerY" secondItem="txe-60-K9e" secondAttribute="centerY" id="CoM-93-efd"/>
+                            <constraint firstAttribute="bottom" secondItem="CX1-Y0-tic" secondAttribute="bottom" id="IL8-ne-Wkl"/>
+                            <constraint firstItem="mDm-AQ-81e" firstAttribute="centerY" secondItem="CX1-Y0-tic" secondAttribute="centerY" multiplier="0.5" id="Jg6-Ms-yFE"/>
+                            <constraint firstItem="mDm-AQ-81e" firstAttribute="centerX" secondItem="vfu-SX-Fx8" secondAttribute="centerX" multiplier="0.43" id="JkK-Zq-z5s"/>
+                            <constraint firstItem="vfu-SX-Fx8" firstAttribute="top" secondItem="CX1-Y0-tic" secondAttribute="top" id="Jl5-vE-mLF"/>
+                            <constraint firstItem="Y1O-RA-uff" firstAttribute="centerY" secondItem="txe-60-K9e" secondAttribute="centerY" multiplier="1.05" id="KA6-Be-oor"/>
+                            <constraint firstItem="d4s-nD-IxJ" firstAttribute="centerY" secondItem="vfu-SX-Fx8" secondAttribute="centerY" id="KeK-t2-wuG"/>
+                            <constraint firstItem="AY2-25-KSr" firstAttribute="centerX" secondItem="l3k-nL-pa2" secondAttribute="centerX" id="Li8-TB-PR5"/>
+                            <constraint firstItem="D7p-uB-kfd" firstAttribute="centerY" secondItem="CX1-Y0-tic" secondAttribute="centerY" multiplier="1.56" id="Mkg-4p-MLQ"/>
+                            <constraint firstItem="jfO-Cv-Owb" firstAttribute="centerX" secondItem="VXn-6N-6MX" secondAttribute="centerX" id="Oz9-w2-HKX"/>
+                            <constraint firstItem="l3k-nL-pa2" firstAttribute="centerY" secondItem="mDm-AQ-81e" secondAttribute="centerY" id="PeG-Rg-2UI"/>
+                            <constraint firstItem="CX1-Y0-tic" firstAttribute="leading" secondItem="CqX-V2-5ez" secondAttribute="leading" id="UJ1-II-5R1"/>
+                            <constraint firstItem="vfu-SX-Fx8" firstAttribute="centerX" secondItem="CX1-Y0-tic" secondAttribute="centerX" multiplier="0.74" id="YaX-mf-5E7"/>
+                            <constraint firstItem="txe-60-K9e" firstAttribute="centerX" secondItem="mDm-AQ-81e" secondAttribute="centerX" id="ZHa-fn-7Sx"/>
+                            <constraint firstItem="D7p-uB-kfd" firstAttribute="centerX" secondItem="l3k-nL-pa2" secondAttribute="centerX" id="dHh-4H-zDB"/>
+                            <constraint firstItem="Shs-A4-RT7" firstAttribute="centerY" secondItem="Y1O-RA-uff" secondAttribute="centerY" id="ddF-Sb-IIi"/>
+                            <constraint firstItem="d4s-nD-IxJ" firstAttribute="top" secondItem="CqX-V2-5ez" secondAttribute="top" id="gCv-ok-ZyR"/>
+                            <constraint firstItem="Y1O-RA-uff" firstAttribute="centerX" secondItem="l3k-nL-pa2" secondAttribute="centerX" multiplier="0.7" id="gcb-65-Vy9"/>
+                            <constraint firstItem="VXn-6N-6MX" firstAttribute="centerX" secondItem="d4s-nD-IxJ" secondAttribute="centerX" multiplier="1.33" id="hbR-Ic-pfq"/>
+                            <constraint firstItem="Shs-A4-RT7" firstAttribute="centerX" secondItem="l3k-nL-pa2" secondAttribute="centerX" multiplier="1.3" id="iK5-Kh-nMW"/>
+                            <constraint firstItem="txe-60-K9e" firstAttribute="centerY" secondItem="D7p-uB-kfd" secondAttribute="centerY" multiplier="0.75" id="kXR-CE-KUi"/>
+                            <constraint firstItem="AY2-25-KSr" firstAttribute="centerY" secondItem="Y1O-RA-uff" secondAttribute="centerY" multiplier="0.8" id="ngJ-qy-kFt"/>
+                            <constraint firstItem="VXn-6N-6MX" firstAttribute="centerY" secondItem="l3k-nL-pa2" secondAttribute="centerY" id="oa3-q4-NxI"/>
+                            <constraint firstItem="l3k-nL-pa2" firstAttribute="centerX" secondItem="CX1-Y0-tic" secondAttribute="centerX" id="vSX-ab-hra"/>
+                            <constraint firstItem="d4s-nD-IxJ" firstAttribute="centerX" secondItem="CX1-Y0-tic" secondAttribute="centerX" multiplier="1.25" id="y6c-AN-skz"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="ZyF-HL-yEK" secondAttribute="bottom" id="2nc-bq-GfY"/>
+                    <constraint firstItem="Xg6-HA-Hbt" firstAttribute="top" secondItem="VXt-ew-KFw" secondAttribute="top" id="6Ay-wm-pY3"/>
+                    <constraint firstAttribute="trailing" secondItem="CqX-V2-5ez" secondAttribute="trailing" constant="10" id="AIV-cL-9mq"/>
+                    <constraint firstAttribute="trailing" secondItem="Xg6-HA-Hbt" secondAttribute="trailing" constant="16" id="E28-7b-oca"/>
+                    <constraint firstItem="CqX-V2-5ez" firstAttribute="top" secondItem="Xg6-HA-Hbt" secondAttribute="bottom" constant="10" id="Jyg-C2-8uv"/>
+                    <constraint firstItem="ZyF-HL-yEK" firstAttribute="leading" secondItem="VXt-ew-KFw" secondAttribute="leading" id="XcS-9c-gSz"/>
+                    <constraint firstAttribute="bottom" secondItem="CqX-V2-5ez" secondAttribute="bottom" id="dFI-uq-Pxy"/>
+                    <constraint firstItem="CqX-V2-5ez" firstAttribute="leading" secondItem="VXt-ew-KFw" secondAttribute="leading" constant="10" id="dkd-6u-2K1"/>
+                    <constraint firstItem="Xg6-HA-Hbt" firstAttribute="leading" secondItem="VXt-ew-KFw" secondAttribute="leading" constant="16" id="dqW-qY-KZh"/>
+                    <constraint firstItem="ZyF-HL-yEK" firstAttribute="top" secondItem="VXt-ew-KFw" secondAttribute="top" id="u0p-gS-LmQ"/>
+                    <constraint firstAttribute="trailing" secondItem="ZyF-HL-yEK" secondAttribute="trailing" id="u3c-2O-W9d"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="DSv-qr-dqO"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="imgCB1" destination="ebx-In-PP7" id="9K5-5w-LWT"/>
+                <outlet property="imgCB2" destination="ms2-O9-sF7" id="yXe-nK-TwK"/>
+                <outlet property="imgCDM" destination="hhV-eq-CsG" id="ITU-nZ-vc9"/>
+                <outlet property="imgGK" destination="De3-a7-Bov" id="jag-0A-6HI"/>
+                <outlet property="imgLB" destination="qtf-QE-dUc" id="MR7-dU-BLi"/>
+                <outlet property="imgLW" destination="EXc-pK-V5Y" id="INi-jx-dz3"/>
+                <outlet property="imgRAM" destination="gO2-SN-9tI" id="cFF-MP-jQz"/>
+                <outlet property="imgRB" destination="KVY-T8-OM6" id="cPs-12-w7N"/>
+                <outlet property="imgRW" destination="6Rm-rK-TAm" id="28h-DZ-VFo"/>
+                <outlet property="imgST1" destination="Dfl-bR-tJe" id="sW9-8D-HDS"/>
+                <outlet property="imgST2" destination="jOE-cK-TaO" id="Oih-TH-gTJ"/>
+                <outlet property="lblTotmTxt" destination="3Zx-65-r92" id="go5-4y-AbK"/>
+            </connections>
+            <point key="canvasLocation" x="95.419847328244273" y="110.56338028169014"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ArrowRight" width="48" height="48"/>
+        <image name="ic_place_holder" width="150" height="200"/>
+        <image name="newDiscoverGround" width="700" height="724"/>
+    </resources>
+</document>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-medium.otf">
+            <string>CircularStd-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ViewStandingClub" customModule="Grintafy" customModuleProvider="target">
+            <connections>
+                <outlet property="labelHeaderTitle" destination="Ibo-cd-Dhg" id="h8E-aH-LjT"/>
+                <outlet property="tableViewStandingClub" destination="hEU-mO-8KE" id="6io-hq-iuk"/>
+                <outlet property="viewContent" destination="iN0-l3-epB" id="V53-AP-MWf"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="BG1" translatesAutoresizingMaskIntoConstraints="NO" id="mTC-5h-r9b">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                </imageView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ibo-cd-Dhg">
+                    <rect key="frame" x="24" y="109" width="345" height="0.0"/>
+                    <fontDescription key="fontDescription" name="CircularStd-Medium" family="Circular Std" pointSize="20"/>
+                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" bounces="NO" scrollEnabled="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" bouncesZoom="NO" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="hEU-mO-8KE">
+                    <rect key="frame" x="0.0" y="139" width="393" height="679"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <inset key="separatorInset" minX="15" minY="0.0" maxX="15" maxY="0.0"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="HNp-Rf-vie"/>
+                        <outlet property="delegate" destination="-1" id="ZdD-zW-f4g"/>
+                    </connections>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="Ibo-cd-Dhg" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="24" id="BHw-Uz-Vcr"/>
+                <constraint firstItem="mTC-5h-r9b" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="IF6-L7-VqG"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="hEU-mO-8KE" secondAttribute="bottom" id="KZb-es-d2c"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="hEU-mO-8KE" secondAttribute="trailing" id="MiR-PZ-tLO"/>
+                <constraint firstAttribute="bottom" secondItem="mTC-5h-r9b" secondAttribute="bottom" id="Vad-zD-f1m"/>
+                <constraint firstItem="hEU-mO-8KE" firstAttribute="top" secondItem="Ibo-cd-Dhg" secondAttribute="bottom" constant="30" id="Wfn-Yu-dPf"/>
+                <constraint firstItem="Ibo-cd-Dhg" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" constant="50" id="YMJ-w6-Vho"/>
+                <constraint firstItem="mTC-5h-r9b" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Yu9-Yd-jaK"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="mTC-5h-r9b" secondAttribute="trailing" id="aRe-oe-iRf"/>
+                <constraint firstItem="hEU-mO-8KE" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="dfp-HL-3iw"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="Ibo-cd-Dhg" secondAttribute="trailing" constant="24" id="eVd-LQ-239"/>
+            </constraints>
+            <point key="canvasLocation" x="130.53435114503816" y="-32.394366197183103"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="BG1" width="780" height="1688"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

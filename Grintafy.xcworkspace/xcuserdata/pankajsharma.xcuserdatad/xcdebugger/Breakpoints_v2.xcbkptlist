@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "F757FA32-07A0-41DF-A885-F3DC0F4F6555"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2A01F514-62A2-4DB7-8025-9C0CC892D7CF"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/AppDelegate/AppDelegateExtensionNotifications.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "162"
+            endingLineNumber = "162"
+            landmarkName = "apiAdvertisement(type:fieldId:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "2A01F514-62A2-4DB7-8025-9C0CC892D7CF - 55af1ad99f88d98"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Grintafy.AppDelegate.apiAdvertisement(type: Swift.Double, fieldId: Swift.Optional&lt;Swift.String&gt;) -&gt; ()"
+                  moduleName = "Grintafy"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pankajsharma/Documents/Office/GrintafyRepo/grintafy-2/Grintafy/AppDelegate/AppDelegateExtensionNotifications.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "162"
+                  endingLineNumber = "162"
+                  offsetFromSymbolStart = "161">
+               </Location>
+               <Location
+                  uuid = "2A01F514-62A2-4DB7-8025-9C0CC892D7CF - c87ad3e67ef5f3b5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Grintafy.Response) -&gt; () in Grintafy.AppDelegate.apiAdvertisement(type: Swift.Double, fieldId: Swift.Optional&lt;Swift.String&gt;) -&gt; ()"
+                  moduleName = "Grintafy"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pankajsharma/Documents/Office/GrintafyRepo/grintafy-2/Grintafy/AppDelegate/AppDelegateExtensionNotifications.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "167"
+                  endingLineNumber = "167"
+                  offsetFromSymbolStart = "118">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "ED0BDEFD-3A8A-4F47-8B17-96DDF9A9AC71"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/ViewController/CommonViewControllers/SearchViewController/SearchViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "431"
+            endingLineNumber = "431"
+            landmarkName = "getFieldDetails(grpId:index:dates:isFromDiscoverTab:bookingDetail:delegate:indexPath:isHideBottomBtn:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "25CDB467-93A7-40EC-9DDC-C32AC0229883"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Grintafy/MVC/ViewController/BookAField/FieldsListViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "283"
+            endingLineNumber = "283"
+            landmarkName = "apiFieldsListing(router:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

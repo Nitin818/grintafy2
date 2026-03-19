@@ -1,0 +1,172 @@
+/* Class = "UIButton"; normalTitle = "Skills"; ObjectID = "18M-hY-wek"; */
+"18M-hY-wek.normalTitle" = "la habilidad";
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "1ed-tB-Yrx"; */
+"1ed-tB-Yrx.normalTitle" = "aplicar";
+/* Class = "UIButton"; normalTitle = "CAM"; ObjectID = "1nJ-Vp-3M1"; */
+"1nJ-Vp-3M1.normalTitle" = "CAM";
+/* Class = "UILabel"; text = "What do u want to watch?"; ObjectID = "275-zf-Wbw"; */
+"275-zf-Wbw.text" = "Qué quieres ver?";
+/* Class = "UILabel"; text = "Age Group"; ObjectID = "2Kf-Hj-RLh"; */
+"2Kf-Hj-RLh.text" = "edad";
+/* Class = "UIButton"; normalTitle = "RM"; ObjectID = "2ZK-dK-Lwk"; */
+"2ZK-dK-Lwk.normalTitle" = "RM";
+/* Class = "UILabel"; text = "Filter"; ObjectID = "2l0-YI-f1L"; */
+"2l0-YI-f1L.text" = "filtro";
+/* Class = "UILabel"; text = "City"; ObjectID = "36I-3m-z4b"; */
+"36I-3m-z4b.text" = "la ciudad";
+/* Class = "UILabel"; text = "Filter"; ObjectID = "4Qv-9I-Kn8"; */
+"4Qv-9I-Kn8.text" = "filtro";
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "6zX-7P-A4m"; */
+"6zX-7P-A4m.normalTitle" = "presentar";
+/* Class = "UIButton"; normalTitle = "RW"; ObjectID = "7eO-2D-HIV"; */
+"7eO-2D-HIV.normalTitle" = "RW";
+/* Class = "UILabel"; text = "Country"; ObjectID = "8x0-xK-oqE"; */
+"8x0-xK-oqE.text" = "el país";
+/* Class = "UILabel"; text = "Select Positions"; ObjectID = "AJ4-t0-gjE"; */
+"AJ4-t0-gjE.text" = "Seleccionar posiciones";
+/* Class = "UILabel"; text = "Age Group"; ObjectID = "AQe-7u-yP4"; */
+"AQe-7u-yP4.text" = "edad";
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "CtR-vP-5R2"; */
+"CtR-vP-5R2.normalTitle" = "cancelar";
+/* Class = "UILabel"; text = "Payment History"; ObjectID = "Hm9-yR-NfI"; */
+"Hm9-yR-NfI.text" = "Historial de pagos";
+/* Class = "UILabel"; text = "Age Group"; ObjectID = "IDm-bO-GMd"; */
+"IDm-bO-GMd.text" = "edad";
+/* Class = "UILabel"; text = "Nearby"; ObjectID = "IFm-IB-uEi"; */
+"IFm-IB-uEi.text" = "cerca de";
+/* Class = "UIButton"; normalTitle = "RB"; ObjectID = "JKV-ky-Jxd"; */
+"JKV-ky-Jxd.normalTitle" = "RB";
+/* Class = "UILabel"; text = "Filter"; ObjectID = "JXY-AI-95v"; */
+"JXY-AI-95v.text" = "filtro";
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "JuB-l0-GLz"; */
+"JuB-l0-GLz.normalTitle" = "aplicar";
+/* Class = "UIButton"; normalTitle = "CM"; ObjectID = "KYI-rs-gj5"; */
+"KYI-rs-gj5.normalTitle" = "CM";
+/* Class = "UILabel"; text = "Why are you deleting your account?"; ObjectID = "ONt-8q-uOv"; */
+"ONt-8q-uOv.text" = "Por qué eliminas tu cuenta?";
+/* Class = "UIButton"; normalTitle = "LW"; ObjectID = "OXv-rj-dEQ"; */
+"OXv-rj-dEQ.normalTitle" = "LW";
+/* Class = "UILabel"; text = "Select Positions"; ObjectID = "PBI-aH-dGx"; */
+"PBI-aH-dGx.text" = "Seleccionar posiciones";
+/* Class = "UILabel"; text = "Nearby"; ObjectID = "QPp-pf-dwu"; */
+"QPp-pf-dwu.text" = "cerca de";
+/* Class = "UILabel"; text = "Create your video by clicking on the\nadd button below."; ObjectID = "QTf-oD-EHm"; */
+"QTf-oD-EHm.text" = "Cree su video haciendo clic en el botón \nadd a continuación.";
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "QnB-sL-T8M"; */
+"QnB-sL-T8M.normalTitle" = "reajustar";
+/* Class = "UILabel"; text = "What to watch"; ObjectID = "R1e-g5-XXq"; */
+"R1e-g5-XXq.text" = "Qué ver?";
+/* Class = "UILabel"; text = "Nearby"; ObjectID = "TAd-mU-pmH"; */
+"TAd-mU-pmH.text" = "cerca de";
+/* Class = "UIButton"; normalTitle = "Goal Keeping"; ObjectID = "TNs-de-CYm"; */
+"TNs-de-CYm.normalTitle" = "Mantenimiento de objetivos";
+/* Class = "UITextField"; placeholder = "Enter city"; ObjectID = "UPD-5w-Jhy"; */
+"UPD-5w-Jhy.placeholder" = "Entrar en la ciudad";
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "VQa-Re-IBT"; */
+"VQa-Re-IBT.normalTitle" = "Aplicar";
+/* Class = "UIButton"; normalTitle = "Goal Keeping"; ObjectID = "VTQ-kx-Xvy"; */
+"VTQ-kx-Xvy.normalTitle" = "Mantenimiento de objetivos";
+/* Class = "UILabel"; text = "Delete Account"; ObjectID = "VzN-F1-VwI"; */
+"VzN-F1-VwI.text" = "Eliminar cuenta";
+/* Class = "UIButton"; normalTitle = "LB"; ObjectID = "XMh-zC-ssY"; */
+"XMh-zC-ssY.normalTitle" = "LB";
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "Y4V-Es-E3b"; */
+"Y4V-Es-E3b.normalTitle" = "reajustar";
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "Zg7-n4-8wF"; */
+"Zg7-n4-8wF.normalTitle" = "reajustar";
+/* Class = "UISearchBar"; placeholder = "Search here"; ObjectID = "Zmt-oH-nR7"; */
+"Zmt-oH-nR7.placeholder" = "Buscar aquí";
+/* Class = "UIButton"; normalTitle = "All"; ObjectID = "aGN-Bq-dGU"; */
+"aGN-Bq-dGU.normalTitle" = "todo";
+/* Class = "UIButton"; normalTitle = "CDM"; ObjectID = "aVJ-j1-Pfr"; */
+"aVJ-j1-Pfr.normalTitle" = "CDM";
+/* Class = "UILabel"; text = "City"; ObjectID = "aux-Z3-yYC"; */
+"aux-Z3-yYC.text" = "la ciudad";
+/* Class = "UILabel"; text = "Country"; ObjectID = "ay4-Ak-94D"; */
+"ay4-Ak-94D.text" = "el país";
+/* Class = "UISearchBar"; placeholder = "Search here"; ObjectID = "b8M-vB-8ij"; */
+"b8M-vB-8ij.placeholder" = "Buscar aquí";
+/* Class = "UILabel"; text = "Categories"; ObjectID = "bxj-Jz-xCb"; */
+"bxj-Jz-xCb.text" = "la categoría";
+/* Class = "UILabel"; text = "Select Positions"; ObjectID = "cUh-Ox-4o1"; */
+"cUh-Ox-4o1.text" = "Seleccionar posiciones";
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "d7z-fH-sfX"; */
+"d7z-fH-sfX.normalTitle" = "cancelar";
+/* Class = "UILabel"; text = "Categories"; ObjectID = "eU1-Do-KKG"; */
+"eU1-Do-KKG.text" = "la categoría";
+/* Class = "UILabel"; text = "Nearby"; ObjectID = "fbN-cd-3Qk"; */
+"fbN-cd-3Qk.text" = "cerca de";
+/* Class = "UITextField"; placeholder = "Enter country"; ObjectID = "fdo-zN-z19"; */
+"fdo-zN-z19.placeholder" = "Entrar al país";
+/* Class = "UIButton"; normalTitle = "CB"; ObjectID = "ffs-b4-m2c"; */
+"ffs-b4-m2c.normalTitle" = "CB";
+/* Class = "UIButton"; normalTitle = "Images"; ObjectID = "g8k-c4-sob"; */
+"g8k-c4-sob.normalTitle" = " imagen";
+/* Class = "UIButton"; normalTitle = "Reset"; ObjectID = "gBT-hc-huH"; */
+"gBT-hc-huH.normalTitle" = "reajustar";
+/* Class = "UILabel"; text = "No payment history available"; ObjectID = "gLH-cz-sa0"; */
+"gLH-cz-sa0.text" = "No hay historial de pagos disponible";
+/* Class = "UILabel"; text = "Categories"; ObjectID = "gYy-LX-xIW"; */
+"gYy-LX-xIW.text" = "la categoría";
+/* Class = "UILabel"; text = "City"; ObjectID = "gbQ-0S-bxo"; */
+"gbQ-0S-bxo.text" = "la ciudad";
+/* Class = "UILabel"; text = "Age Group"; ObjectID = "hTZ-X7-p8O"; */
+"hTZ-X7-p8O.text" = "edad";
+/* Class = "UILabel"; text = "Select Positions"; ObjectID = "i0F-nU-NBj"; */
+"i0F-nU-NBj.text" = "Seleccionar posiciones";
+/* Class = "UILabel"; text = "No Videos Yet !"; ObjectID = "i1f-Xh-6sF"; */
+"i1f-Xh-6sF.text" = "¡Aún no hay videos!";
+/* Class = "UITextField"; placeholder = "Enter country"; ObjectID = "iPG-l1-a2x"; */
+"iPG-l1-a2x.placeholder" = "Entrar al país";
+/* Class = "UILabel"; text = "Payment History"; ObjectID = "k7Z-cb-v77"; */
+"k7Z-cb-v77.text" = "Historial de pagos";
+/* Class = "UITextField"; placeholder = "Enter city"; ObjectID = "kaJ-Ps-p6R"; */
+"kaJ-Ps-p6R.placeholder" = "Entrar en la ciudad";
+/* Class = "UITextField"; placeholder = "Enter country"; ObjectID = "l4V-cR-cht"; */
+"l4V-cR-cht.placeholder" = "Entrar al país";
+/* Class = "UILabel"; text = "City"; ObjectID = "lTR-Hi-vRD"; */
+"lTR-Hi-vRD.text" = "la ciudad";
+/* Class = "UIButton"; normalTitle = "Games"; ObjectID = "m4v-nt-ypY"; */
+"m4v-nt-ypY.normalTitle" = "el juego";
+/* Class = "UIButton"; normalTitle = "LM"; ObjectID = "nTr-uE-AG2"; */
+"nTr-uE-AG2.normalTitle" = "LM";
+/* Class = "UITextField"; placeholder = "Enter city"; ObjectID = "oDC-Oh-qiQ"; */
+"oDC-Oh-qiQ.placeholder" = "Entrar en la ciudad";
+/* Class = "UILabel"; text = "Filter"; ObjectID = "oQ4-Mu-Je3"; */
+"oQ4-Mu-Je3.text" = "filtro";
+/* Class = "UIButton"; normalTitle = "GK"; ObjectID = "pUA-Cr-xhF"; */
+"pUA-Cr-xhF.normalTitle" = "GK";
+/* Class = "UILabel"; text = "Country"; ObjectID = "pUE-gB-wAb"; */
+"pUE-gB-wAb.text" = "el país";
+/* Class = "UIButton"; normalTitle = "ST"; ObjectID = "pdI-lX-SrV"; */
+"pdI-lX-SrV.normalTitle" = "ST";
+/* Class = "UIButton"; normalTitle = "Skills"; ObjectID = "pk2-Km-5ys"; */
+"pk2-Km-5ys.normalTitle" = "la habilidad";
+/* Class = "UIButton"; normalTitle = "Bookings"; ObjectID = "pxf-Yk-txl"; */
+"pxf-Yk-txl.normalTitle" = "la reservación";
+/* Class = "UIButton"; normalTitle = "Videos"; ObjectID = "qnj-g4-MI0"; */
+"qnj-g4-MI0.normalTitle" = "Videos";
+/* Class = "UIButton"; normalTitle = "Create a tryout"; ObjectID = "rKb-ET-bD8"; */
+"rKb-ET-bD8.normalTitle" = "Crear una puesta a prueba";
+/* Class = "UIButton"; normalTitle = "Discover tryouts"; ObjectID = "sEE-9S-0oM"; */
+"sEE-9S-0oM.normalTitle" = "Descubre las pruebas";
+/* Class = "UITextField"; placeholder = "Enter country"; ObjectID = "sGP-0l-w7W"; */
+"sGP-0l-w7W.placeholder" = "Entrar al país";
+/* Class = "UILabel"; text = "Select Positions"; ObjectID = "uFp-aj-AU3"; */
+"uFp-aj-AU3.text" = "Seleccionar posiciones";
+/* Class = "UILabel"; text = "Country"; ObjectID = "xfh-Ly-vA9"; */
+"xfh-Ly-vA9.text" = "el país";
+/* Class = "UITextField"; placeholder = "Enter city"; ObjectID = "yb6-Un-qa1"; */
+"yb6-Un-qa1.placeholder" = "Entrar en la ciudad";
+/* Class = "UIButton"; normalTitle = "Apply"; ObjectID = "zWZ-aJ-6Cp"; */
+"zWZ-aJ-6Cp.normalTitle" = "Aplicar";
+
+"rFw-iV-kCj.normalTitle" = "Camps"; //Camps
+
+"d65-uC-UMR.text" = "no se han encontrado datos"; //No data found
+
+"xTD-HY-rw2.text" = "Promociones"; //Promotions
+
+"onL-fy-3FM.normalTitle" = "Basic Promocodes";
+
+"BWJ-hX-hyR.normalTitle" = "G+ Promocodes";

@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="DAGGERSQUARE.otf">
+            <string>DAGGERSQUARE</string>
+        </array>
+        <array key="circular-book.otf">
+            <string>CircularStd-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ChallengeHeaderView" customModule="Grintafy" customModuleProvider="target"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="ChallengeHeaderView" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="120"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="neG-0L-bME" customClass="ViewMainBackground" customModule="Grintafy" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="120"/>
+                    <subviews>
+                        <stackView opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" axis="vertical" alignment="top" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="QN5-l5-10j">
+                            <rect key="frame" x="16" y="32" width="414" height="56"/>
+                            <subviews>
+                                <label hidden="YES" opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Goal Keeper" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3gc-qL-ows" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="0.0" width="382" height="0.0"/>
+                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="18"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label hidden="YES" opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Left For Submissions" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="raS-Cl-yvo">
+                                    <rect key="frame" x="0.0" y="0.0" width="382" height="0.0"/>
+                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="18"/>
+                                    <color key="textColor" name="red"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label hidden="YES" opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Left for submission" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dMX-i3-uBV">
+                                    <rect key="frame" x="0.0" y="0.0" width="382" height="0.0"/>
+                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="14"/>
+                                    <color key="textColor" systemColor="systemRedColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Bhj-om-Z8f">
+                                    <rect key="frame" x="0.0" y="0.0" width="414" height="56"/>
+                                    <subviews>
+                                        <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="DyK-Zx-M36">
+                                            <rect key="frame" x="103.5" y="2.5" width="175" height="43.5"/>
+                                            <subviews>
+                                                <stackView opaque="NO" contentMode="scaleToFill" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="q2g-Rq-Oro">
+                                                    <rect key="frame" x="0.0" y="0.0" width="41.5" height="43.5"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="I3l-uQ-UhB">
+                                                            <rect key="frame" x="0.0" y="0.0" width="32" height="43.5"/>
+                                                            <subviews>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="05" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1P6-Jj-QBB" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="32" height="28"/>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="24"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="day(s)" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YUA-d5-1dM" customClass="LabelTitleGreen" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="28" width="32" height="15.5"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="15.5" id="m8s-xC-4Gs"/>
+                                                                    </constraints>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                        <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text=":" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Tas-cl-uyL" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                            <rect key="frame" x="36" y="0.0" width="5.5" height="43.5"/>
+                                                            <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="18"/>
+                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                                <stackView opaque="NO" contentMode="scaleToFill" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="VqM-xi-VMI">
+                                                    <rect key="frame" x="49.5" y="0.0" width="36.5" height="43.5"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="B7k-jT-h6c">
+                                                            <rect key="frame" x="0.0" y="0.0" width="27" height="43.5"/>
+                                                            <subviews>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="24" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Hzt-Mq-opd" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="27" height="28"/>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="24"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="hr(s)" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vj3-sL-YvF" customClass="LabelTitleGreen" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="28" width="27" height="15.5"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="15.5" id="iWG-4b-oP0"/>
+                                                                    </constraints>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                        <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text=":" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KWh-ow-xVG" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                            <rect key="frame" x="31" y="0.0" width="5.5" height="43.5"/>
+                                                            <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="18"/>
+                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                                <stackView opaque="NO" contentMode="scaleToFill" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="g4a-Aq-XJr">
+                                                    <rect key="frame" x="94" y="0.0" width="41.5" height="43.5"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="1kG-is-HrI">
+                                                            <rect key="frame" x="0.0" y="0.0" width="32" height="43.5"/>
+                                                            <subviews>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="05" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rhq-Cl-WHF" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="32" height="28"/>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="24"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="min(s)" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z5A-f7-Aik" customClass="LabelTitleGreen" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="28" width="32" height="15.5"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="15.5" id="lGE-fy-fHP"/>
+                                                                    </constraints>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                        <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text=":" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ojA-cA-h6k" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                            <rect key="frame" x="36" y="0.0" width="5.5" height="43.5"/>
+                                                            <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="18"/>
+                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                                <stackView opaque="NO" contentMode="scaleToFill" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="75A-db-csw">
+                                                    <rect key="frame" x="143.5" y="0.0" width="31.5" height="43.5"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="fKr-yY-FgK">
+                                                            <rect key="frame" x="0.0" y="0.0" width="31.5" height="43.5"/>
+                                                            <subviews>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="06" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3iN-3e-pjG" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="0.0" width="31.5" height="28"/>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="24"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="sec(s)" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wpp-2b-d2k" customClass="LabelTitleGreen" customModule="Grintafy" customModuleProvider="target">
+                                                                    <rect key="frame" x="0.0" y="28" width="31.5" height="15.5"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="height" constant="15.5" id="gAV-nQ-F2K"/>
+                                                                    </constraints>
+                                                                    <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                        </stackView>
+                                                        <label hidden="YES" opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text=":" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2v5-13-e7r" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                            <rect key="frame" x="0.0" y="0.0" width="0.0" height="43.5"/>
+                                                            <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="18"/>
+                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                        </stackView>
+                                    </subviews>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="56" id="OaB-zp-cxk"/>
+                                        <constraint firstItem="DyK-Zx-M36" firstAttribute="centerY" secondItem="Bhj-om-Z8f" secondAttribute="centerY" constant="-4" id="cgL-lx-gR6"/>
+                                    </constraints>
+                                </view>
+                                <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="324" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="r0i-5P-boz" customClass="LabelTitleGreen" customModule="Grintafy" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="0.0" width="382" height="0.0"/>
+                                    <fontDescription key="fontDescription" name="DAGGERSQUARE" family="DAGGERSQUARE" pointSize="16"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <constraints>
+                                <constraint firstItem="3gc-qL-ows" firstAttribute="width" secondItem="raS-Cl-yvo" secondAttribute="width" id="3HA-qT-cce"/>
+                                <constraint firstItem="dMX-i3-uBV" firstAttribute="width" secondItem="raS-Cl-yvo" secondAttribute="width" id="NSG-rx-Xrk"/>
+                                <constraint firstItem="Bhj-om-Z8f" firstAttribute="width" secondItem="QN5-l5-10j" secondAttribute="width" id="bZ8-cs-hOA"/>
+                                <constraint firstItem="raS-Cl-yvo" firstAttribute="centerX" secondItem="DyK-Zx-M36" secondAttribute="centerX" id="wp4-0c-9hL"/>
+                                <constraint firstItem="r0i-5P-boz" firstAttribute="width" secondItem="raS-Cl-yvo" secondAttribute="width" id="yZM-LX-noC"/>
+                            </constraints>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="DyK-Zx-M36" firstAttribute="centerX" secondItem="neG-0L-bME" secondAttribute="centerX" id="8h6-4V-yed"/>
+                        <constraint firstItem="QN5-l5-10j" firstAttribute="centerY" secondItem="neG-0L-bME" secondAttribute="centerY" id="Nzh-A2-Xdr"/>
+                        <constraint firstItem="QN5-l5-10j" firstAttribute="leading" secondItem="neG-0L-bME" secondAttribute="leading" constant="16" id="OyA-mB-Bq9"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="neG-0L-bME" secondAttribute="bottom" id="G4d-EH-VMg"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="neG-0L-bME" secondAttribute="trailing" id="L8g-Qr-DsS"/>
+                <constraint firstItem="neG-0L-bME" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="qkp-bM-UCF"/>
+                <constraint firstItem="neG-0L-bME" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="qzC-sH-i74"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="lblCenterTitle" destination="raS-Cl-yvo" id="cPW-Fz-SEd"/>
+                <outlet property="lblMessage" destination="dMX-i3-uBV" id="h5s-TN-bPw"/>
+                <outlet property="lblNameDay" destination="YUA-d5-1dM" id="H00-bP-3pa"/>
+                <outlet property="lblNameHr" destination="vj3-sL-YvF" id="lr8-hg-QwU"/>
+                <outlet property="lblNameMin" destination="Z5A-f7-Aik" id="R3x-EY-Wat"/>
+                <outlet property="lblNameSec" destination="wpp-2b-d2k" id="z0D-7B-qda"/>
+                <outlet property="lblSubtitle" destination="r0i-5P-boz" id="GKA-c1-TVc"/>
+                <outlet property="lblTitle" destination="3gc-qL-ows" id="JuD-hT-xPD"/>
+                <outlet property="lblTitleDays" destination="1P6-Jj-QBB" id="h2n-2u-Xh9"/>
+                <outlet property="lblTitleHours" destination="Hzt-Mq-opd" id="jTY-mF-81u"/>
+                <outlet property="lblTitleMins" destination="rhq-Cl-WHF" id="lSr-cO-pUs"/>
+                <outlet property="lblTitleSec" destination="3iN-3e-pjG" id="GAT-VS-Nqb"/>
+                <outlet property="viewTimer" destination="Bhj-om-Z8f" id="9OT-6j-JQP"/>
+            </connections>
+            <point key="canvasLocation" x="118.84057971014494" y="-121.20535714285714"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="red">
+            <color red="0.99607843137254903" green="0.27843137254901962" blue="0.27843137254901962" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.23137254901960785" blue="0.18823529411764706" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

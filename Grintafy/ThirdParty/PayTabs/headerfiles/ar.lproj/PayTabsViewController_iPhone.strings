@@ -1,0 +1,33 @@
+/* Class = "UIButton"; normalTitle = "Back"; ObjectID = "Hib-hz-gyG"; */
+"Hib-hz-gyG.normalTitle" = "رجوع";
+
+/* Class = "UITextField"; placeholder = "Enter Pin Code Here"; ObjectID = "Ii2-ub-mUq"; */
+"Ii2-ub-mUq.placeholder" = "أدخل رمز هنا";
+
+/* Class = "UITextField"; placeholder = "CVV"; ObjectID = "iUP-c9-oAu"; */
+"iUP-c9-oAu.placeholder" = "الكود الموجود على ظهر البطاقة ‫‬CVV";
+
+/* Class = "UITextField"; placeholder = "Card Number"; ObjectID = "j4d-Yo-zdE"; */
+"j4d-Yo-zdE.placeholder" = "رقم البطاقة";
+
+/* Class = "UITextField"; placeholder = "Exp. Date (MM/YY)"; ObjectID = "KMG-Tf-nfD"; */
+"KMG-Tf-nfD.placeholder" = "انتهاء البطاقة (MM/YY)";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "qAq-SZ-E9K"; */
+"qAq-SZ-E9K.text" = "Label";
+
+/* Class = "UIButton"; normalTitle = "PAY NOW"; ObjectID = "qg6-Uw-Jlj"; */
+"qg6-Uw-Jlj.normalTitle" = "ادفع الان";
+
+/* Class = "UILabel"; text = "Pin Code Verification"; ObjectID = "RL7-sF-uWV"; */
+"RL7-sF-uWV.text" = "التحقق من الرمز";
+
+/* Class = "UILabel"; text = "BHD"; ObjectID = "TYn-el-a6g"; */
+"TYn-el-a6g.text" = "ر س ";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "uLf-fu-Ia5"; */
+"uLf-fu-Ia5.normalTitle" = "ادخل";
+
+/* Class = "UITextField"; placeholder = "Card Holder Full Name"; ObjectID = "vxF-dg-4vF"; */
+"vxF-dg-4vF.placeholder" = "اسم صاحب البطاقه";
+

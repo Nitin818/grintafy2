@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="nav-9p-L8k" customClass="Shield_Spikes_Small" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="324" height="493"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bYe-Sz-NrH" userLabel="Shield_One_Small">
+                    <rect key="frame" x="0.0" y="50" width="324" height="393"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="spike_shield-min" translatesAutoresizingMaskIntoConstraints="NO" id="jgL-Uc-HMh">
+                            <rect key="frame" x="0.0" y="0.0" width="324" height="393"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="jgL-Uc-HMh" secondAttribute="height" multiplier="809:981" id="e9X-wf-uZ2"/>
+                            </constraints>
+                        </imageView>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="spike_mask_small-min" translatesAutoresizingMaskIntoConstraints="NO" id="bEy-Cb-9xc" customClass="UIImageViewWithMask" customModule="Grintafy" customModuleProvider="target">
+                            <rect key="frame" x="32" y="13" width="258.33333333333331" height="376.33333333333331"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="image" keyPath="maskImage" value="spike_mask_small-min"/>
+                            </userDefinedRuntimeAttributes>
+                        </imageView>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qrx-ox-Z49" userLabel="Right_Alignment">
+                            <rect key="frame" x="30.333333333333343" y="0.0" width="293.66666666666663" height="389"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cgZ-kR-LIz" userLabel="Left_Alignment">
+                                    <rect key="frame" x="0.0" y="0.0" width="258.33333333333331" height="389"/>
+                                    <subviews>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="E2j-eq-4zE" userLabel="Top_Alignment">
+                                            <rect key="frame" x="0.0" y="12.666666666666657" width="258.33333333333331" height="376.33333333333337"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </view>
+                                    </subviews>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstItem="E2j-eq-4zE" firstAttribute="leading" secondItem="cgZ-kR-LIz" secondAttribute="leading" id="PUd-cU-fZx"/>
+                                        <constraint firstAttribute="bottom" secondItem="E2j-eq-4zE" secondAttribute="bottom" id="e8d-jj-eGe"/>
+                                        <constraint firstAttribute="trailing" secondItem="E2j-eq-4zE" secondAttribute="trailing" id="jvX-5C-nft"/>
+                                        <constraint firstItem="E2j-eq-4zE" firstAttribute="height" secondItem="cgZ-kR-LIz" secondAttribute="height" multiplier="0.968" id="zfW-EZ-EM8"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="cgZ-kR-LIz" firstAttribute="top" secondItem="qrx-ox-Z49" secondAttribute="top" id="AQC-fq-1Bw"/>
+                                <constraint firstItem="cgZ-kR-LIz" firstAttribute="leading" secondItem="qrx-ox-Z49" secondAttribute="leading" id="EQd-NU-l5M"/>
+                                <constraint firstItem="cgZ-kR-LIz" firstAttribute="width" secondItem="qrx-ox-Z49" secondAttribute="width" multiplier="0.88" id="Oko-S5-CD3"/>
+                                <constraint firstAttribute="bottom" secondItem="cgZ-kR-LIz" secondAttribute="bottom" id="RHn-qU-fsu"/>
+                            </constraints>
+                        </view>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="GrintafyPlusIconSmall" translatesAutoresizingMaskIntoConstraints="NO" id="7i5-lK-yQ0">
+                            <rect key="frame" x="151" y="361" width="24" height="24"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        </imageView>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="logo_spikes" translatesAutoresizingMaskIntoConstraints="NO" id="zkG-DK-lTp">
+                            <rect key="frame" x="149" y="334" width="24" height="24"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        </imageView>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="grintafy_logo_top" translatesAutoresizingMaskIntoConstraints="NO" id="qZx-PV-2cK">
+                            <rect key="frame" x="142" y="19" width="40" height="24"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="qrx-ox-Z49" firstAttribute="height" secondItem="jgL-Uc-HMh" secondAttribute="height" multiplier="0.99" id="GzM-fs-e0y"/>
+                        <constraint firstAttribute="bottom" secondItem="jgL-Uc-HMh" secondAttribute="bottom" id="Jf0-ac-JfN"/>
+                        <constraint firstItem="jgL-Uc-HMh" firstAttribute="leading" secondItem="bYe-Sz-NrH" secondAttribute="leading" id="NOt-We-QeW"/>
+                        <constraint firstAttribute="trailing" secondItem="jgL-Uc-HMh" secondAttribute="trailing" id="ZKD-Su-VUI"/>
+                        <constraint firstItem="qrx-ox-Z49" firstAttribute="top" secondItem="bYe-Sz-NrH" secondAttribute="top" id="bNO-Lt-2bU"/>
+                        <constraint firstItem="qrx-ox-Z49" firstAttribute="width" secondItem="jgL-Uc-HMh" secondAttribute="width" multiplier="0.906" id="fLX-2i-rrC"/>
+                        <constraint firstItem="jgL-Uc-HMh" firstAttribute="top" secondItem="bYe-Sz-NrH" secondAttribute="top" id="vHn-K6-WVO"/>
+                        <constraint firstAttribute="trailing" secondItem="qrx-ox-Z49" secondAttribute="trailing" id="ysM-IQ-YNC"/>
+                    </constraints>
+                    <variation key="default">
+                        <mask key="subviews">
+                            <exclude reference="qrx-ox-Z49"/>
+                        </mask>
+                    </variation>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="HjH-oZ-ifb"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="bYe-Sz-NrH" firstAttribute="leading" secondItem="nav-9p-L8k" secondAttribute="leading" id="Eyr-VO-HSm"/>
+                <constraint firstAttribute="trailing" secondItem="bYe-Sz-NrH" secondAttribute="trailing" id="OJc-dh-PJR"/>
+                <constraint firstItem="bYe-Sz-NrH" firstAttribute="centerY" secondItem="nav-9p-L8k" secondAttribute="centerY" id="VPN-cd-SeS"/>
+                <constraint firstItem="bYe-Sz-NrH" firstAttribute="centerX" secondItem="nav-9p-L8k" secondAttribute="centerX" id="xin-je-f8L"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="imageViewPlayer" destination="bEy-Cb-9xc" id="sHN-ge-vdS"/>
+            </connections>
+            <point key="canvasLocation" x="64.615384615384613" y="-107.70142180094786"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="bEy-Cb-9xc">
+            <size key="intrinsicContentSize" width="3615" height="5231"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="GrintafyPlusIconSmall" width="16" height="15.333333015441895"/>
+        <image name="grintafy_logo_top" width="91" height="23"/>
+        <image name="logo_spikes" width="269" height="269"/>
+        <image name="spike_mask_small-min" width="3615" height="5231"/>
+        <image name="spike_shield-min" width="809" height="981"/>
+    </resources>
+</document>

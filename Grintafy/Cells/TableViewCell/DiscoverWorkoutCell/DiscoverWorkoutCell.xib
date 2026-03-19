@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15705" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15706"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="DiscoverWorkoutCell" rowHeight="207" id="KGk-i7-Jjw" customClass="DiscoverWorkoutCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="152"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="152"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="background" translatesAutoresizingMaskIntoConstraints="NO" id="VQz-ya-SRR">
+                        <rect key="frame" x="15" y="6" width="290" height="150"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="150" id="k5l-Ub-XGN"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DzE-cN-dyM">
+                        <rect key="frame" x="15" y="6" width="290" height="150"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Today's Workouts" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Xu-eg-4AO">
+                                <rect key="frame" x="5" y="110" width="124" height="19"/>
+                                <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="15"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="12 Excercises" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DaQ-6k-INQ">
+                                <rect key="frame" x="5" y="129" width="79.5" height="16"/>
+                                <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="13"/>
+                                <color key="textColor" white="0.80095069920091322" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.20000000000000001" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="DaQ-6k-INQ" secondAttribute="bottom" constant="5" id="9AZ-yi-P11"/>
+                            <constraint firstItem="DaQ-6k-INQ" firstAttribute="leading" secondItem="DzE-cN-dyM" secondAttribute="leading" constant="5" id="DFf-hS-JQT"/>
+                            <constraint firstItem="DaQ-6k-INQ" firstAttribute="top" secondItem="4Xu-eg-4AO" secondAttribute="bottom" id="HSa-SB-QfK"/>
+                            <constraint firstItem="4Xu-eg-4AO" firstAttribute="leading" secondItem="DaQ-6k-INQ" secondAttribute="leading" id="WWz-pN-9cA"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="DzE-cN-dyM" firstAttribute="top" secondItem="VQz-ya-SRR" secondAttribute="top" id="AEP-iF-u5Q"/>
+                    <constraint firstAttribute="bottom" secondItem="VQz-ya-SRR" secondAttribute="bottom" constant="6" id="BCw-ss-Pkd"/>
+                    <constraint firstItem="DzE-cN-dyM" firstAttribute="leading" secondItem="VQz-ya-SRR" secondAttribute="leading" id="Feh-0R-WFn"/>
+                    <constraint firstItem="DzE-cN-dyM" firstAttribute="trailing" secondItem="VQz-ya-SRR" secondAttribute="trailing" id="Jmf-IR-fLc"/>
+                    <constraint firstAttribute="trailing" secondItem="VQz-ya-SRR" secondAttribute="trailing" constant="15" id="Rxj-WV-pNr"/>
+                    <constraint firstItem="VQz-ya-SRR" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="6" id="pAR-JS-hyE"/>
+                    <constraint firstItem="DzE-cN-dyM" firstAttribute="bottom" secondItem="VQz-ya-SRR" secondAttribute="bottom" id="uQH-Ac-nxb"/>
+                    <constraint firstItem="VQz-ya-SRR" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="xcg-Dy-fSb"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="imgExcercise" destination="VQz-ya-SRR" id="LfF-YZ-WL1"/>
+                <outlet property="lblExcerciseCount" destination="DaQ-6k-INQ" id="oZ4-Mz-WvH"/>
+                <outlet property="lblWorkoutName" destination="4Xu-eg-4AO" id="V5k-EG-xNo"/>
+            </connections>
+            <point key="canvasLocation" x="131.8840579710145" y="129.91071428571428"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="background" width="360" height="213"/>
+    </resources>
+</document>

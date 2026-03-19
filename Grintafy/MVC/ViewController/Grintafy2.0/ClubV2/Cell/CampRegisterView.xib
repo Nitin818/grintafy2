@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="CampRegisterView" customModule="Grintafy" customModuleProvider="target">
+            <connections>
+                <outlet property="buttonCheck" destination="ao8-S1-Wxk" id="Rzs-ge-B0a"/>
+                <outlet property="buttonRegister" destination="ckT-ee-QkE" id="0ap-xO-aTe"/>
+                <outlet property="labelTermCondition" destination="CD6-wv-usu" id="Ywu-Cf-bRp"/>
+                <outlet property="viewContent" destination="iN0-l3-epB" id="YHA-81-d0r"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="514" height="317"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ao8-S1-Wxk">
+                    <rect key="frame" x="14" y="20" width="30" height="30"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="30" id="1LV-g0-oIP"/>
+                        <constraint firstAttribute="width" constant="30" id="cdu-Jj-0Cb"/>
+                    </constraints>
+                    <color key="tintColor" name="colorLightGreen"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" image="square" catalog="system"/>
+                    <state key="selected" image="checkmark.square.fill" catalog="system"/>
+                    <connections>
+                        <action selector="actionCheck:" destination="-1" eventType="touchUpInside" id="0w5-Rn-UFs"/>
+                    </connections>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CD6-wv-usu" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                    <rect key="frame" x="52" y="20" width="438" height="173"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                    <color key="textColor" name="white"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ckT-ee-QkE">
+                    <rect key="frame" x="24" y="213" width="466" height="50"/>
+                    <color key="backgroundColor" name="colorLightGreen"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="1ks-jF-ucZ"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="14"/>
+                    <state key="normal" title="Register">
+                        <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="5"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="buttonResgiter:" destination="-1" eventType="touchUpInside" id="7fo-tl-8WS"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="ckT-ee-QkE" firstAttribute="top" secondItem="CD6-wv-usu" secondAttribute="bottom" constant="20" id="92j-7z-uc2"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="CD6-wv-usu" secondAttribute="trailing" constant="24" id="CVB-e4-UgR"/>
+                <constraint firstItem="CD6-wv-usu" firstAttribute="leading" secondItem="ao8-S1-Wxk" secondAttribute="trailing" constant="8" id="I0k-3q-6Pe"/>
+                <constraint firstItem="ckT-ee-QkE" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="24" id="Q9d-VR-q08"/>
+                <constraint firstItem="ao8-S1-Wxk" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="20" id="S7p-ya-6h7"/>
+                <constraint firstItem="ao8-S1-Wxk" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="14" id="VLh-Ru-oER"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="ckT-ee-QkE" secondAttribute="bottom" constant="20" id="cdM-0i-Hg2"/>
+                <constraint firstItem="CD6-wv-usu" firstAttribute="top" secondItem="ao8-S1-Wxk" secondAttribute="top" id="eez-8w-R4q"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="ckT-ee-QkE" secondAttribute="trailing" constant="24" id="kfY-x0-CbL"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-123.66412213740458" y="-112.32394366197184"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="checkmark.square.fill" catalog="system" width="32" height="32"/>
+        <image name="square" catalog="system" width="32" height="32"/>
+        <namedColor name="colorLightGreen">
+            <color red="0.25882352941176473" green="0.77254901960784317" blue="0.35294117647058826" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="white">
+            <color red="0.96862745098039216" green="0.96862745098039216" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

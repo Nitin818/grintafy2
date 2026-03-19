@@ -1,0 +1,207 @@
+
+/* Class = "UILabel"; text = "Team B"; ObjectID = "0FY-xC-ZgM"; */
+"0FY-xC-ZgM.text" = "Equipo B";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "13x-c6-KI0"; */
+"13x-c6-KI0.text" = "4.5";
+
+/* Class = "UILabel"; text = "Double tap to rearrange players"; ObjectID = "1V3-49-7Gb"; */
+"1V3-49-7Gb.text" = "Doble toque para reorganizar a los jugadores";
+
+/* Class = "UILabel"; text = "CDM"; ObjectID = "2Cr-cA-Oey"; */
+"2Cr-cA-Oey.text" = "CDM";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "57f-OH-Qwi"; */
+"57f-OH-Qwi.text" = "4.5";
+
+/* Class = "UILabel"; text = "Do you want to send notification to joined players?"; ObjectID = "5Mv-5L-rcf"; */
+"5Mv-5L-rcf.text" = "¿Quieres enviar una notificación a los jugadores unidos?";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "6To-6D-iUy"; */
+"6To-6D-iUy.text" = "4.5";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "8DP-Aw-v1m"; */
+"8DP-Aw-v1m.normalTitle" = "el botón";
+
+/* Class = "UIButton"; normalTitle = "SAVE"; ObjectID = "8kL-YG-4b3"; */
+"8kL-YG-4b3.normalTitle" = "salvar";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "9Pv-rS-YZ4"; */
+"9Pv-rS-YZ4.text" = "CF";
+
+/* Class = "UILabel"; text = "CAM"; ObjectID = "9e4-kZ-sHa"; */
+"9e4-kZ-sHa.text" = "CAM";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "9fG-bK-oa9"; */
+"9fG-bK-oa9.normalTitle" = "salvar";
+
+/* Class = "UILabel"; text = "Player3"; ObjectID = "9in-8h-0XS"; */
+"9in-8h-0XS.text" = "Jugador3";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "BOC-yF-XNV"; */
+"BOC-yF-XNV.text" = "4.5";
+
+/* Class = "UILabel"; text = "Player6"; ObjectID = "By5-YA-r5k"; */
+"By5-YA-r5k.text" = "Jugador6";
+
+/* Class = "UILabel"; text = "Player9"; ObjectID = "CGC-Yj-QOY"; */
+"CGC-Yj-QOY.text" = "Jugador9";
+
+/* Class = "UILabel"; text = "Do you want to send notification to joined players?"; ObjectID = "CXn-rH-FqZ"; */
+"CXn-rH-FqZ.text" = "¿Quieres enviar una notificación a los jugadores unidos?";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "DnB-4K-OES"; */
+"DnB-4K-OES.text" = "4.5";
+
+/* Class = "UILabel"; text = "Subtitutions"; ObjectID = "EFv-mJ-ehb"; */
+"EFv-mJ-ehb.text" = "Sustituciones";
+
+/* Class = "UILabel"; text = "Edit"; ObjectID = "EHw-Dy-sNC"; */
+"EHw-Dy-sNC.text" = "corregir";
+
+/* Class = "UILabel"; text = "Team Formation"; ObjectID = "Enm-Zm-gkb"; */
+"Enm-Zm-gkb.text" = "Formación de equipo";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "HI4-x1-zhh"; */
+"HI4-x1-zhh.text" = "4.5";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "JZg-Tx-Keb"; */
+"JZg-Tx-Keb.text" = "4.5";
+
+/* Class = "UILabel"; text = "Tap on a player to manually switch and on teams to edit"; ObjectID = "K8b-Td-3wI"; */
+"K8b-Td-3wI.text" = "Toca un reproductor para cambiar manualmente y enciende los equipos para editar";
+
+/* Class = "UILabel"; text = "Team Sorting"; ObjectID = "KsB-T7-Dvc"; */
+"KsB-T7-Dvc.text" = "Clasificación de equipos";
+
+/* Class = "UITextField"; text = "Team A"; ObjectID = "LUA-Xc-PdI"; */
+"LUA-Xc-PdI.text" = "Equipo A";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "N3g-Sd-1A9"; */
+"N3g-Sd-1A9.text" = "4.5";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "PxT-et-T0Y"; */
+"PxT-et-T0Y.text" = "4.5";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "Qim-Rr-Va3"; */
+"Qim-Rr-Va3.text" = "4.5";
+
+/* Class = "UILabel"; text = "Subtitute"; ObjectID = "QwD-Kh-DGo"; */
+"QwD-Kh-DGo.text" = "Sustituto";
+
+/* Class = "UILabel"; text = "Team B"; ObjectID = "R5I-9J-PAl"; */
+"R5I-9J-PAl.text" = "Equipo B";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "V06-bp-IhH"; */
+"V06-bp-IhH.text" = "CF";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "VTU-TJ-XBp"; */
+"VTU-TJ-XBp.text" = "4.5";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "ViF-M1-sbm"; */
+"ViF-M1-sbm.text" = "CF";
+
+/* Class = "UILabel"; text = "SDM"; ObjectID = "W63-Xc-zKt"; */
+"W63-Xc-zKt.text" = "SDM";
+
+/* Class = "UIButton"; normalTitle = "Auto shuffle"; ObjectID = "WKH-I7-K2A"; */
+"WKH-I7-K2A.normalTitle" = "Reproducción aleatoria automática";
+
+/* Class = "UILabel"; text = "CDM"; ObjectID = "Y59-7t-Sf5"; */
+"Y59-7t-Sf5.text" = "CDM";
+
+/* Class = "UILabel"; text = "Dafan Al Nakeel Ras al Khainah, UAE"; ObjectID = "YnG-Ei-qhp"; */
+"YnG-Ei-qhp.text" = "Dafan Al Nakeel Ras al Khainah, UAE";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "ZWz-jX-00s"; */
+"ZWz-jX-00s.text" = "4.5";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "acB-OK-HY4"; */
+"acB-OK-HY4.text" = "CF";
+
+/* Class = "UILabel"; text = "Player2"; ObjectID = "agq-Xx-4b2"; */
+"agq-Xx-4b2.text" = "Jugador2";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "atN-N2-CuJ"; */
+"atN-N2-CuJ.text" = "CF";
+
+/* Class = "UILabel"; text = "29 Jun · 05:00 pm"; ObjectID = "ccc-ks-9tA"; */
+"ccc-ks-9tA.text" = "29 Jun · 05:00 pm";
+
+/* Class = "UILabel"; text = "Player1"; ObjectID = "dCQ-Lr-oat"; */
+"dCQ-Lr-oat.text" = "Jugador1";
+
+/* Class = "UILabel"; text = "Team Sorting"; ObjectID = "e46-ew-emI"; */
+"e46-ew-emI.text" = "Clasificación de equipos";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "ebp-Io-quv"; */
+"ebp-Io-quv.text" = "CF";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "h9c-Ec-w3y"; */
+"h9c-Ec-w3y.text" = "CF";
+
+/* Class = "UILabel"; text = "Team Sorting"; ObjectID = "jKf-0d-S4Y"; */
+"jKf-0d-S4Y.text" = "Clasificación de equipos";
+
+/* Class = "UILabel"; text = "Player7"; ObjectID = "jcS-gk-Uz5"; */
+"jcS-gk-Uz5.text" = "Jugador7";
+
+/* Class = "UIButton"; normalTitle = "No"; ObjectID = "jdo-KK-KLU"; */
+"jdo-KK-KLU.normalTitle" = "No";
+
+/* Class = "UILabel"; text = "Player5"; ObjectID = "k6v-hC-IIT"; */
+"k6v-hC-IIT.text" = "Jugador5";
+
+/* Class = "UILabel"; text = "Player4"; ObjectID = "kH2-DB-xII"; */
+"kH2-DB-xII.text" = "Jugador4";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "ky4-7x-DCq"; */
+"ky4-7x-DCq.text" = "CF";
+
+/* Class = "UILabel"; text = "Player11"; ObjectID = "lSS-Gi-mAs"; */
+"lSS-Gi-mAs.text" = "Jugador11";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "lya-5R-Y8O"; */
+"lya-5R-Y8O.text" = "4.5";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "mwk-xp-hZF"; */
+"mwk-xp-hZF.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "oYS-I2-zby"; */
+"oYS-I2-zby.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "odj-Wx-4x4"; */
+"odj-Wx-4x4.text" = "4.5";
+
+/* Class = "UILabel"; text = "Team A"; ObjectID = "qLF-OB-h6X"; */
+"qLF-OB-h6X.text" = "Equipo A";
+
+/* Class = "UILabel"; text = "Team A"; ObjectID = "rIH-ww-T4D"; */
+"rIH-ww-T4D.text" = "Equipo A";
+
+/* Class = "UIButton"; normalTitle = "Yes"; ObjectID = "rZH-bS-Ifl"; */
+"rZH-bS-Ifl.normalTitle" = "sí";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "sTB-6I-aX1"; */
+"sTB-6I-aX1.text" = "CF";
+
+/* Class = "UIButton"; normalTitle = "Done"; ObjectID = "sYI-ZP-0Ew"; */
+"sYI-ZP-0Ew.normalTitle" = "hecho";
+
+/* Class = "UIButton"; normalTitle = "Yes"; ObjectID = "sqh-eq-1fC"; */
+"sqh-eq-1fC.normalTitle" = "sí";
+
+/* Class = "UILabel"; text = "Player8"; ObjectID = "sxg-Un-e7l"; */
+"sxg-Un-e7l.text" = "Jugador8";
+
+/* Class = "UILabel"; text = "Revenge Match"; ObjectID = "tJP-eu-MHa"; */
+"tJP-eu-MHa.text" = "Partido de venganza";
+
+/* Class = "UILabel"; text = "Player10"; ObjectID = "txk-Lq-QKw"; */
+"txk-Lq-QKw.text" = "Jugador10";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "zOu-ZH-qjZ"; */
+"zOu-ZH-qjZ.text" = "CF";
+
+/* Class = "UIButton"; normalTitle = "No"; ObjectID = "ziW-6d-RSr"; */
+"ziW-6d-RSr.normalTitle" = "No";

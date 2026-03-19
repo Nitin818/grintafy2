@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-book.otf">
+            <string>CircularStd-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="profileBubbleCollectionCell" id="q3w-lq-cYt" customClass="profileBubbleCollectionCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="74" height="92"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="74" height="92"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Xkh-8E-C52">
+                        <rect key="frame" x="0.0" y="0.0" width="84" height="92"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="eUS-FI-NDa" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="84" height="92"/>
+                                <color key="backgroundColor" white="0.66666666669999997" alpha="1" colorSpace="calibratedWhite"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IRf-vg-aVU">
+                                <rect key="frame" x="0.0" y="0.0" width="84" height="92"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                <color key="textColor" name="white"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="IRf-vg-aVU" firstAttribute="bottom" secondItem="eUS-FI-NDa" secondAttribute="bottom" id="85a-D1-2Wp"/>
+                            <constraint firstItem="IRf-vg-aVU" firstAttribute="leading" secondItem="eUS-FI-NDa" secondAttribute="leading" id="AEH-fy-AQn"/>
+                            <constraint firstAttribute="trailing" secondItem="eUS-FI-NDa" secondAttribute="trailing" id="C0P-wB-H8j"/>
+                            <constraint firstItem="eUS-FI-NDa" firstAttribute="leading" secondItem="Xkh-8E-C52" secondAttribute="leading" id="UVs-I8-Ga0"/>
+                            <constraint firstItem="IRf-vg-aVU" firstAttribute="trailing" secondItem="eUS-FI-NDa" secondAttribute="trailing" id="dGJ-lk-MEb"/>
+                            <constraint firstAttribute="bottom" secondItem="eUS-FI-NDa" secondAttribute="bottom" id="dcd-7I-dIv"/>
+                            <constraint firstItem="IRf-vg-aVU" firstAttribute="top" secondItem="eUS-FI-NDa" secondAttribute="top" id="k3I-j9-FtG"/>
+                            <constraint firstItem="eUS-FI-NDa" firstAttribute="top" secondItem="Xkh-8E-C52" secondAttribute="top" id="yFu-SV-Zri"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="Xkh-8E-C52" secondAttribute="bottom" id="HUg-yd-720"/>
+                <constraint firstItem="Xkh-8E-C52" firstAttribute="top" secondItem="q3w-lq-cYt" secondAttribute="top" id="UXT-Ta-FN2"/>
+                <constraint firstItem="Xkh-8E-C52" firstAttribute="leading" secondItem="q3w-lq-cYt" secondAttribute="leading" id="VQv-kt-faY"/>
+                <constraint firstAttribute="trailing" secondItem="Xkh-8E-C52" secondAttribute="trailing" constant="-10" id="qdr-Lg-caV"/>
+            </constraints>
+            <size key="customSize" width="74" height="92"/>
+            <connections>
+                <outlet property="imageViewPlayerPic" destination="eUS-FI-NDa" id="UqJ-6G-0kc"/>
+                <outlet property="lblCount" destination="IRf-vg-aVU" id="z9y-Zo-azn"/>
+            </connections>
+            <point key="canvasLocation" x="84.057971014492765" y="91.741071428571431"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="white">
+            <color red="0.96862745098039216" green="0.96862745098039216" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

@@ -1,0 +1,17 @@
+/* 
+  InfoPlist.strings
+  Grintafy
+
+  Created by Manpreet Sains on 16/12/20.
+  Copyright © 2020 com.example. All rights reserved.
+*/
+NSCameraUsageDescription = "Grintafy quiere que permitas el acceso a tu cámara para la foto de perfil y los mensajes.";
+
+NSLocationWhenInUseUsageDescription = "Grintafy quiere que permitas el acceso a la ubicación para mostrar los campos cercanos";
+
+NSMicrophoneUsageDescription = "Grintafy quiere que permitas el servicio de micrófono para la publicación del vídeo";
+
+NSPhotoLibraryAddUsageDescription = "Grintafy quiere que permitas el acceso a tu galería de fotos para guardar fotos.";
+
+NSPhotoLibraryUsageDescription = "Grintafy quiere que permitas el acceso a tu Galería de Fotos para la foto de perfil y los mensajes.";
+

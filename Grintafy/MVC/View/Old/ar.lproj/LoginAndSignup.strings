@@ -1,0 +1,532 @@
+
+/* Class = "UILabel"; text = "Secondary"; ObjectID = "03D-aU-EVh"; */
+"03D-aU-EVh.text" = "الثانوي";
+
+/* Class = "UILabel"; text = "Speed"; ObjectID = "1kp-nx-gaf"; */
+"1kp-nx-gaf.text" = "السرعه";
+
+/* Class = "UILabel"; text = "Primary"; ObjectID = "2b4-aZ-4Wc"; */
+"2b4-aZ-4Wc.text" = "الاساسي";
+
+/* Class = "UIButton"; normalTitle = "+966"; ObjectID = "4rm-Ld-zED"; */
+"4rm-Ld-zED.normalTitle" = "+966";
+
+/* Class = "UITextField"; placeholder = "EMAIL ID"; ObjectID = "5Ro-Gd-H27"; */
+"5Ro-Gd-H27.placeholder" = "البريد الالكتروني";
+
+/* Class = "UILabel"; text = "Select position"; ObjectID = "6IZ-4B-fOD"; */
+"6IZ-4B-fOD.text" = "مركزك في الملعب";
+
+/* Class = "UILabel"; text = "Tap to upload cover photo"; ObjectID = "72K-FR-7H1"; */
+"72K-FR-7H1.text" = "اضغط لاضافه صوره غلاف";
+
+/* Class = "UILabel"; text = "911"; ObjectID = "7Ez-VE-q5R"; */
+"7Ez-VE-q5R.text" = "911";
+
+/* Class = "UILabel"; text = "Book a Field. Organize a Game. Socailize."; ObjectID = "7j2-5F-ksI"; */
+"7j2-5F-ksI.text" = "احجز ملاعب. نسق تمارين. اتكلم مع متابعيك.";
+
+/* Class = "UILabel"; text = "Remember me"; ObjectID = "90I-hS-Svc"; */
+"90I-hS-Svc.text" = "تذكرني";
+
+/* Class = "UILabel"; text = "Setup your profile"; ObjectID = "994-eE-8Jx"; */
+"994-eE-8Jx.text" = "انشئ ملفك الرياضي";
+
+/* Class = "UILabel"; text = "23 Reviews"; ObjectID = "9gc-fC-DbO"; */
+"9gc-fC-DbO.text" = "23 تقييم";
+
+/* Class = "UILabel"; text = "Already have an account?"; ObjectID = "C5F-44-fKY"; */
+"C5F-44-fKY.text" = "هل لديك حساب؟";
+
+/* Class = "UITextField"; placeholder = "USERNAME"; ObjectID = "Cig-AK-Alp"; */
+"Cig-AK-Alp.placeholder" = "اسم المستخدم";
+
+/* Class = "UITextField"; placeholder = "PHONE NUMBER"; ObjectID = "E99-Gu-dt1"; */
+"E99-Gu-dt1.placeholder" = "رقم الجوال";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "EWG-WS-8VC"; */
+"EWG-WS-8VC.text" = "4.5";
+
+/* Class = "UILabel"; text = "for now"; ObjectID = "Ffg-lG-Uaj"; */
+"Ffg-lG-Uaj.text" = "سجل";
+
+/* Class = "UIButton"; normalTitle = "Resend SMS?"; ObjectID = "FpC-4H-CeC"; */
+"FpC-4H-CeC.normalTitle" = "اعادة الارسال؟";
+
+/* Class = "UILabel"; text = "My skills"; ObjectID = "FuQ-TA-rg3"; */
+"FuQ-TA-rg3.text" = "مهاراتي";
+
+/* Class = "UILabel"; text = "Attitude"; ObjectID = "Hat-1k-Eoa"; */
+"Hat-1k-Eoa.text" = "السلوك";
+
+/* Class = "UITextField"; placeholder = "CITY"; ObjectID = "IlM-ng-VK4"; */
+"IlM-ng-VK4.placeholder" = "المدينه";
+
+/* Class = "UITextField"; placeholder = "NATIONALITY"; ObjectID = "KRF-BX-F4h"; */
+"KRF-BX-F4h.placeholder" = "البلد";
+
+/* Class = "UITextField"; placeholder = "BIO"; ObjectID = "NQn-we-b0a"; */
+"NQn-we-b0a.placeholder" = "معلومات عنك";
+
+/* Class = "UITextField"; Text = "BIO"; ObjectID = "NQn-we-b0a"; */
+"NQn-we-b0a.text" = "مستخدم جديد للتطبيق، حستخدمه لاحجز. العب. اتكلم كوره!";
+
+/* Class = "UITextField"; placeholder = "USERNAME"; ObjectID = "Opo-ag-fpM"; */
+"Opo-ag-fpM.placeholder" = "اسم المستخدم";
+
+/* Class = "UITextField"; placeholder = "STATE"; ObjectID = "P52-YE-UcJ"; */
+"P52-YE-UcJ.placeholder" = "المنطقه";
+
+/* Class = "UIButton"; normalTitle = "REGISTER"; ObjectID = "PGv-Kb-XLp"; */
+//"PGv-Kb-XLp.normalTitle" = "سجل";
+
+/* Class = "UIButton"; normalTitle = "Forgot login details?"; ObjectID = "QgS-DA-4Vw"; */
+"QgS-DA-4Vw.normalTitle" = "نسيت معلومات المرور؟";
+
+/* Class = "UIButton"; normalTitle = "DONE"; ObjectID = "S1S-ea-YcP"; */
+"S1S-ea-YcP.normalTitle" = "تم";
+
+/* Class = "UIButton"; normalTitle = "LOGIN"; ObjectID = "TAG-0S-qAQ"; */
+"TAG-0S-qAQ.normalTitle" = "دخول";
+
+/* Class = "UITextField"; placeholder = "choose secondary position"; ObjectID = "TBm-U0-k4J"; */
+"TBm-U0-k4J.placeholder" = "اختر مركزك الثانوي";
+
+/* Class = "UILabel"; text = "Select technical skills"; ObjectID = "TMH-X3-NtS"; */
+"TMH-X3-NtS.text" = "كن واقعي ، لأن تقييماتك ستتغير بمجرد حصولك على تقييم من قِبل لاعبين آخرين";
+
+/* Class = "UITextField"; placeholder = "FULL NAME"; ObjectID = "VIH-mL-Pdx"; */
+"VIH-mL-Pdx.placeholder" = "الاسم الكامل";
+
+/* Class = "UILabel"; text = "Pick up game \ncreated successfully"; ObjectID = "Vre-mK-CUV"; */
+"Vre-mK-CUV.text" = "جهز نفسك، تم حفظ معلومات التمرين";
+
+/* Class = "UITextField"; placeholder = "PASSWORD"; ObjectID = "XZi-fT-jvV"; */
+"XZi-fT-jvV.placeholder" = "كلمة المرور";
+
+/* Class = "UITextView"; text = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda."; ObjectID = "YEx-QW-u12"; */
+"YEx-QW-u12.text" = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "ZWE-JN-Kh3"; */
+"ZWE-JN-Kh3.text" = "عنوان";
+
+/* Class = "UILabel"; text = "Stamina"; ObjectID = "aW4-Wy-0SV"; */
+"aW4-Wy-0SV.text" = "اللياقة";
+
+/* Class = "UILabel"; text = "Passing"; ObjectID = "biP-IB-6at"; */
+"biP-IB-6at.text" = "المناولة";
+
+/* Class = "UILabel"; text = "Book. Ball. Brag"; ObjectID = "cOg-Ch-p2I"; */
+"cOg-Ch-p2I.text" = "أنشئ وطور ملفك الكروي";
+
+/* Class = "UILabel"; text = "Zedrovitsky"; ObjectID = "ccH-As-n51"; */
+"ccH-As-n51.text" = "Zedrovitsky";
+
+/* Class = "UILabel"; text = "Jul 15 2017"; ObjectID = "dhp-PR-680"; */
+"dhp-PR-680.text" = "Jul 15 2017";
+
+/* Class = "UILabel"; text = "Verify your identity"; ObjectID = "eIH-Ec-zKK"; */
+"eIH-Ec-zKK.text" = "التحقق من هويتك";
+
+/* Class = "UIButton"; normalTitle = "SEND CODE"; ObjectID = "egF-jH-RCl"; */
+"egF-jH-RCl.normalTitle" = "ارسل رمز التحقق";
+
+/* Class = "UITextField"; placeholder = "PASSWORD"; ObjectID = "fTP-ty-Ubn"; */
+"fTP-ty-Ubn.placeholder" = "كلمه المرور";
+
+/* Class = "UIButton"; normalTitle = "NEXT"; ObjectID = "fei-kH-lhR"; */
+"fei-kH-lhR.normalTitle" = "التالي";
+
+/* Class = "UILabel"; text = "You can manage this game in my games"; ObjectID = "gL5-WI-pVx"; */
+"gL5-WI-pVx.text" = "يمكنك إدارة تجربة الأداء في قسم تمارينك";
+
+/* Class = "UILabel"; text = "i agree to the terms and conditions of service of the contract"; ObjectID = "d9r-Hk-FeL"; */
+"d9r-Hk-FeL.text" = "اوافق على";
+
+/* Class = "UILabel"; text = "i agree to the terms and conditions of service of the contract"; ObjectID = "gRZ-eJ-SK9"; */
+"gRZ-eJ-SK9.text" = "اوافق على";
+
+//terms and conditions
+"1Rr-sC-v4v.text" = "الشروط و الاحكام";
+
+/* Class = "UIButton"; normalTitle = "Login"; ObjectID = "iDA-dm-DYB"; */
+/*"iDA-dm-DYB.normalTitle" = "دخول";*/
+
+/* Class = "UIButton"; normalTitle = "CREATE ACCOUNT"; ObjectID = "iGW-w0-gGs"; */
+//"iGW-w0-gGs.normalTitle" = "انشئ حساب";
+
+/* Class = "UILabel"; text = "Shooting"; ObjectID = "k0Z-Hh-H8n"; */
+"k0Z-Hh-H8n.text" = "الشوت";
+
+/* Class = "UISegmentedControl"; l7L-Oa-ywN.segmentTitles[0] = "English"; ObjectID = "l7L-Oa-ywN"; */
+"l7L-Oa-ywN.segmentTitles[0]" = "English";
+
+/* Class = "UISegmentedControl"; l7L-Oa-ywN.segmentTitles[1] = "عربي"; ObjectID = "l7L-Oa-ywN"; */
+"l7L-Oa-ywN.segmentTitles[1]" = "عربي";
+
+/* Class = "UILabel"; text = "Your booking is confirmed"; ObjectID = "n88-eI-DRV"; */
+"n88-eI-DRV.text" = "تم إرسال طلبك لصاحب الملعب بنجاح";
+
+/* Class = "UIButton"; normalTitle = "Skip"; ObjectID = "s0q-0i-xOa"; */
+"s0q-0i-xOa.normalTitle" = "تخطي";
+
+/* Class = "UIButton"; normalTitle = "Skip"; ObjectID = "t6r-fe-WA4"; */
+"t6r-fe-WA4.normalTitle" = "أكمل كزائر";
+
+"VMe-MI-jBa.normalTitle" = "أكمل كزائر";
+
+/* Class = "UITextField"; placeholder = "choose primary position"; ObjectID = "tJL-UC-0Wc"; */
+"tJL-UC-0Wc.placeholder" = "اختر مركزك الاساسي";
+
+/* Class = "UILabel"; text = "Personal"; ObjectID = "vw3-jl-yG7"; */
+"vw3-jl-yG7.text" = "معلوماتي";
+
+/* Class = "UILabel"; text = "Press Resend SMS if you don’t recieve it in 2 minutes"; ObjectID = "x3Q-As-18x"; */
+"x3Q-As-18x.text" = "اضغط اعادة إرسال إذا لم تستلم الرساله خلال دقيقتين";
+
+/* Class = "UITextField"; placeholder = "DATE OF BIRTH"; ObjectID = "xNi-iU-my2"; */
+"xNi-iU-my2.placeholder" = "تاريخ الميلاد";
+
+/* Class = "UISegmentedControl"; y28-UP-mIP.segmentTitles[0] = "English"; ObjectID = "y28-UP-mIP"; */
+"y28-UP-mIP.segmentTitles[0]" = "English";
+
+/* Class = "UISegmentedControl"; y28-UP-mIP.segmentTitles[1] = "عربي"; ObjectID = "y28-UP-mIP"; */
+"y28-UP-mIP.segmentTitles[1]" = "عربي";
+
+/* Class = "UILabel"; text = "Dribbling"; ObjectID = "zAe-uO-1uP"; */
+"zAe-uO-1uP.text" = "المحاوره";
+
+/* Class = "UILabel"; text = "Enter verification code sent to your mobile no."; ObjectID = "zKl-cK-8jD"; */
+"zKl-cK-8jD.text" = "أدخل رمز التحقق الذي تم إرساله إلى رقم هاتفك الجوال.";
+
+/* Class = "UILabel"; text = "Service level agreement/contract"; ObjectID = "zUo-8o-4So"; */
+"zUo-8o-4So.text" = "الشروط و الاحكام";
+
+/* Class = "UILabel"; text = "description"; ObjectID = "6SJ-YC-DdC"; */
+"6SJ-YC-DdC.text" = "وصف";
+
+/* Class = "UILabel"; text = "You can manage this booking in"; ObjectID = "7U3-Ru-5Kt"; */
+"7U3-Ru-5Kt.text" = "تقدر تشوف تفاصيل الحجوزات في";
+
+/* Class = "UIButton"; normalTitle = "CF"; ObjectID = "H44-dn-327"; */
+"H44-dn-327.normalTitle" = "CF";
+
+/* Class = "UILabel"; text = "Your booking is
+ confirmed"; ObjectID = "n88-eI-DRV"; */
+"n88-eI-DRV.text" = "تم إرسال طلبك لصاحب الملعب بنجاح";
+
+/* Class = "UILabel"; text = "Set Skills"; ObjectID = "ngw-cq-Fkb"; */
+"ngw-cq-Fkb.text" = "سجل مهاراتك";
+
+/* Class = "UILabel"; text = "you can set skills here and select your positions"; ObjectID = "r1X-dJ-xoE"; */
+"r1X-dJ-xoE.text" = "خليك واقعي، اصحابك راح يقيموك!";
+
+/* Class = "UILabel"; text = "24 July 2017"; ObjectID = "ztL-66-r2F"; */
+"ztL-66-r2F.text" = "24 July 2017";
+
+/* Class = "UIButton"; normalTitle = "Login"; ObjectID = "Xot-U9-LyC"; */
+"Xot-U9-LyC.normalTitle" = "تسجيل الدخول";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "N4M-e9-eg7"; */
+"N4M-e9-eg7.normalTitle" = "الغاء";
+
+/* Class = "UIButton"; normalTitle = "OK"; ObjectID = "plt-Ew-TJf"; */
+"plt-Ew-TJf.normalTitle" = "تم";
+
+/* Class = "UIButton"; normalTitle = "CREATE  ACCOUNT"; ObjectID = "hHf-o3-Jx7"; */
+/*"hHf-o3-Jx7.normalTitle" = "أنشئ حساب";*/
+
+/* Class = "UIButton"; normalTitle = "CREATE a NEW ACCOUNT"; ObjectID = "Fml-qP-t2S"; */
+"Fml-qP-t2S.normalTitle" = "إنشاء حساب";
+
+/* Class = "UILabel"; text = "Enjoy all the feature of Application"; ObjectID = "yMN-oR-lBZ"; */
+"yMN-oR-lBZ.text" = "لازم يكون عندك قرنتا للاستمرار سجل في التطبيق";
+
+/* Class = "UILabel"; text = "i'll join"; ObjectID = "wsT-hC-XM7"; */
+"wsT-hC-XM7.text" = "راح اسجل";
+
+/* Class = "UILabel"; text = "Who do you think played the best? Would you like to vote ?"; ObjectID = "U69-Yw-1ZD"; */
+"U69-Yw-1ZD.text" = "، مين يستحق يكون أفضل لاعب ؟ تحب تصوت؟";
+
+/* Class = "UIButton"; normalTitle = "Later"; ObjectID = "x1f-5e-ob1"; */
+"x1f-5e-ob1.normalTitle" = "لاحقا";
+
+/* Class = "UILabel"; text = "The game is OnGoing"; ObjectID = "FxY-a1-1qQ"; */
+"FxY-a1-1qQ.text" = "التمرين بيتلعب! تقدر تقيم بعد انتهاء التمرين .";
+
+/* Class = "UILabel"; text = "Defense"; ObjectID = "gI9-wo-lEz"; */
+"gI9-wo-lEz.text" = "الدفاع";
+
+/* Class = "UILabel"; text = "Goal Keeping"; ObjectID = "a5Y-Pn-QKS"; */
+"a5Y-Pn-QKS.text" = "الحراسة";
+
+/* Class = "UILabel"; text = "Reset password ?"; ObjectID = "zT5-jQ-aJK"; */
+"zT5-jQ-aJK.text" = "اعادة تعيين كلمه المرور؟";
+
+/* Class = "UILabel"; text = "Choose your recovery method"; ObjectID = "drm-W8-6LW"; */
+"drm-W8-6LW.text" = "كيف حابب توصلك رسالة إعادة تعيين كلمة المرور؟";
+
+/* Class = "UILabel"; text = "Recover via e mail address"; ObjectID = "4Cf-0X-fjb"; */
+"4Cf-0X-fjb.text" = "عن طريق البريد الاكتروني";
+
+/* Class = "UILabel"; text = "Recover via mobile number"; ObjectID = "X2o-UG-1VW"; */
+"X2o-UG-1VW.text" = "عن طريق رقم الجوال";
+
+/* Class = "UILabel"; text = "RESET PASSWORD"; ObjectID = "lP2-zg-YLt"; */
+"lP2-zg-YLt.text" = "اعاده تعين كلمه المرور";
+
+/* Class = "UILabel"; text = "Enter your mobile number where  new password can be set"; ObjectID = "U9i-Bh-HcB"; */
+"U9i-Bh-HcB.text" = "ادخل رقم الجوال المسجل في التطبيق لارسال رابط إعادة تعيين كلمة المرور";
+
+/* Class = "UIButton"; normalTitle = "RESET PASSWORD"; ObjectID = "U3u-6r-ZH6"; */
+"U3u-6r-ZH6.normalTitle" = "اعاده تعين كلمه المرور";
+
+/* Class = "UITextField"; placeholder = "PHONE NUMBER"; ObjectID = "XgJ-A3-Fdy"; */
+"XgJ-A3-Fdy.placeholder" = "رقم الجوال";
+
+/* Class = "UITextField"; placeholder = "Nationality"; ObjectID = "wl4-4l-JCX"; */
+"wl4-4l-JCX.placeholder" = "الجنسية";
+
+"vs6-B2-w6u.text" = "القائمة الجانبية";
+"bI2-kh-2ex.normalTitle" = "حجوزاتي";//"My Bookings";
+"17o-kM-zU4.placeholder" = "رمز التسجيل (إختياري)";//Referaal code (Optional)
+
+"Npg-4b-Rog.normalTitle" = "صوت الان";
+"b1E-Cp-9OM.normalTitle" = "تخطى";
+"XN8-D5-x0h.normalTitle" = "تخطي";
+//"c0r-Au-AUg.normalTitle" = "الأن";
+
+"c0r-Au-AUg.normalTitle" = "صوت";
+
+"O8h-rp-AOG.text" = "تعديل ملفك الشخصي";
+"mzy-sc-NSh.text" = "باقي خطوه و تكمل معلوماتك الشخصيه افتح ملفك الشخصي و ضيف معلوماتك";
+"47X-BU-hMo.normalTitle" = "افتح الملف الشخصي";
+"5UZ-y1-xhh.text" = "دخول";
+"gOY-Ac-WT8.text" = "إعادة تعيين كلمة المرور";
+
+"TxX-cn-Ldt.text" = "إرسال الرمز";
+
+"IaP-Vu-oxD.segmentTitles[0]" = "الجوال";
+"IaP-Vu-oxD.segmentTitles[1]" = "الايميل";
+"71l-vc-XdS.text" = "سجل لإنشاء ملف رياضي كروي خاص بك و احصل على أول بطاقة لاعب ";
+"TMo-ym-tuO.text" = "إنشاء حساب";
+"W2x-qb-OTu.text" = "الرجاء ادخال رقم الجوال الخاص بك ";
+
+"Uio-MR-pRk.text" = "الرجاء ادخال رمز التفعيل المرسل الى رقم الجوال";
+
+"gkK-E9-aAh.text" = "لم يصل رمز التفعيل ؟ ";
+
+"b01-CP-HYM.text" = "اعادة ارسال رمز التفعيل ";
+
+"l92-y0-YFt.text" = " معدل التقييم";
+
+"v7h-1f-Vw2.placeholder" = "البريد الالكتروني";
+
+"7BR-ze-wxU.placeholder" = "رقم الجوال";
+
+"Lmf-ZI-Fhq.text" = "سجل";
+
+"TcY-hH-KkO.placeholder" = "اسمك الكامل";
+
+"zZH-7F-tf9.text" = "في هذه الخانه الرجاء ادخال الحروف و الأرقام";
+"4CN-NW-E2l.text" = "او";
+"OM5-jR-u55.placeholder" =  "رقم الجوال";
+
+"xSc-EI-mSe.segmentTitles[1]" = "الجوال";
+
+"xSc-EI-mSe.segmentTitles[0]" = "اسم المستخدم";
+"KEg-Qy-DtF.text" = "ليس لديك حساب؟";
+"wvF-LZ-Wv5.text" = "للتسجيل";
+"PA9-m6-Bnz.text" = "لديك حساب؟";
+"PZ8-Xl-luG.text" = "سجل دخول";
+"YWw-bN-aFp.normalTitle" = "اعرف المزيد";
+"4fI-Kz-fTJ.normalTitle" = "اقرأ أقل";
+
+
+//Manpreet
+"AS8-Xx-s9I.text" = "الرجاء تعبئة المعلومات المطلوبه للانضمام لتجربة الاداء";
+"5lZ-Wz-Bpd.text" = "قد تجد رمز التحقق الخاص بك في الرسائل المهمله";
+//Proceed to payment
+"gf6-71-ohD.normalTitle" = "اكمل اجرائات الدفع";
+//Total
+"8jz-e5-EHG.text" = "اجمالي";
+//Online Payment Fees
+"gNB-zs-8YX.text" = "رسوم الخدمه";
+//Game Price
+"hJF-0y-MtO.text" = "مبلغ التمرين";
+//Payment Details
+"uKL-g9-dtR.text" = "تفاصيل الدفع";
+
+//Please confirm your STC Pay number
+"meE-ky-Qyl.text" = "يرجى تأكيد رقم STC Pay الخاص بك";
+//Confirm
+"sQK-Bc-Xqe.normalTitle" = "تأكيد";
+"qPs-YF-b8b.text" = "لانشاء حساب STCpay";
+//Please enter your STC Pay number
+"H4Y-Zm-pI2.text" = "الرجاء إدخال رقم STC Pay الخاص بك";
+
+//Confirm
+"dF1-vj-nxW.normalTitle" = "تأكيد";
+
+//Click here
+"Pei-DY-2SG.normalTitle" = "اضغط هنا";
+"imi-q1-KYW.text" = "سجل";
+"ndP-IH-8Dc.text" = "اختر تاريخ الانضمام";
+"GFp-FP-YH7.text" = "مدة الاشتراك";
+"OyE-g8-iBR.normalTitle" = "ارسال";
+"rge-VY-YqU.text" = "الدفع الالكتروني";
+"YdQ-a3-aUN.text" = "التأكد من صحة رقم الجوال";
+"qcL-4b-DdL.text" = "•    الرجاء التأكد من صحة رقم جوال STC Pay المسجل.";
+"Fl1-VW-9SW.text" = "وقت تحويل مبلغ التمرين";
+"nii-N5-7aB.text" = "•    سيتم تحويل المبلغ الكامل تلقائيًا إلى حساب STC PAY الخاص بك بعد النصف الأول من وقت التمرين.";
+"4aA-0m-ole.text" = "قواعد تغيير طرق الدفع";
+"hA9-Pp-sh9.text" = "•   لا يمكن تغيير طريقة الدفع الى كاش اذا انضم لاعب واحد على الأقل وقام بالدفع الالكتروني.";
+"8qD-uQ-aa3.text" = "شكاوي اللاعبين ";
+"Pge-UO-mWa.text" = "•    في حالة وجود شكوى من أحد اللاعبين إلى فريق الدعم لدينا ، فإن تحويل مبلغ التمرين إلى المنظم يخضع لحظر مؤقت حتى يتم استكمال التقييم والمراجعة من قبل فريقنا في غضون 5 أيام عمل.";
+"hKC-rC-Aie.normalTitle" = "تعديل";
+"gy0-pY-KDg.text" = "أختر السبب";
+"zTg-Io-rkH.normalTitle"= "ارسال";
+
+//Signup
+"iEK-9Z-aYl.normalTitle" = "للتسجيل";
+//Login
+"yld-Eu-uOk.normalTitle" = "سجل دخول";
+//Continue as guest
+"b5t-xA-UXa.normalTitle" = "أكمل كزائر";
+//By Joining Grintafy, you agree to our
+"3an-0A-kT1.text" = "من خلال الانضمام إلى قرنتافاي، فإنك توافق على";
+//Terms and Conditions
+"kjV-c9-8WV.text" = "الشروط و الاحكام";
+//Login
+"uLx-jm-6d7.text" = "الدخول";
+//Phone Number
+"dB6-hc-eni.normalTitle" = "رقم الجوال";
+//Email/Username
+"nGL-ce-p7j.normalTitle" = "البريد الالكتروني / اسم المستخدم";
+//Phone Number
+"ZPw-Wh-9qd.placeholder" = "رقم الجوال";
+//Password
+"tb7-oX-Koq.placeholder" = "كلمة المرور";
+//Email or Username
+"s70-L7-7AJ.placeholder" = "البريد الالكتروني / اسم المستخدم";
+//Remember me
+"PT8-BW-BPY.text" = "تذكرني";
+//Forgot account details?
+"Tbm-Fq-jdh.normalTitle" = "نسيت كلمة المرور؟";
+//Submit
+"SU4-vO-tfU.normalTitle" = "الدخول";
+//Not a member yet?
+"z7b-vx-gRh.text" = "ليس لديك حساب؟";
+//Signup
+"fXT-4f-fQx.normalTitle" = "للتسجيل";
+//Signup
+"fA9-5E-zFI.text" = "للتسجيل";
+//Email or Username
+"f3Y-Kv-G08.placeholder" = "البريد الاكتروني";
+//Phone Number
+"Q9i-Ki-flB.placeholder" = "رقم الجوال";
+//Submit
+"J4G-3Z-nY3.normalTitle" = "سجل";
+//or
+"zPN-Wt-bID.text" = "او";
+//Already a user
+"aQc-rA-A3Z.text" = "لديك حساب؟";
+//Submit
+"iGW-w0-gGs.normalTitle" = "التالي";
+//Complete your profile
+"wN2-vK-wuh.text" = "أكمل ملفك الشخصي";
+//Gender
+"pwM-2e-f5x.text" = "نوع المستخدم";
+//Male
+"pVG-DM-DQQ.text" = "ذكر";
+//Female
+"X84-fp-9n9.text" = "انثى";
+//Next
+"BaN-N1-kDB.normalTitle" = "تخطي";
+//Complete your profile
+"hPr-FL-h3l.text" = "أكمل ملفك الشخصي";
+//Rate your skills
+"fwR-ai-gTE.text" = "قيم مهاراتك";
+//Submit
+"gMC-TH-xZB.normalTitle" = "يجي";
+
+//Login
+"fsJ-Ig-eEM.normalTitle" = "سجل دخول";
+
+//Suggestion
+"MG0-6C-GCu.text" = "اقتراحات ";
+
+//Re-enter password
+"N7c-Qq-QY0.placeholder" = "اعادة ادخال كلمة المرور";
+
+//Complete your profile
+"fvJ-Qf-VeT.text" = "الرجاء أكمل ملفك الشخصي";
+
+//Next
+"PGv-Kb-XLp.normalTitle" = "التالى";
+
+"kxl-hO-6xg.text" = "لم يصلك رمز التحقق؟";
+
+"mKp-9N-tRr.normalTitle" = "اضغط لتحميل صورة الغلاف";
+"gqy-pa-Oeh.text" = "تفاصيل الاشتراك";
+"GNI-O3-DI5.text" = "حسنا";
+"qpY-Wr-fGU.text" = "الجنس";
+"vi7-f3-kPi.text" = "ذكر";
+"5wJ-Gv-Cjc.text" = "أنثى";
+"RVv-nV-gAo.placeholder" = "تاريخ الميلاد";
+"Uld-eo-gae.normalTitle" = "اضغط لاضافه صوره غلاف";
+"vVU-sc-gfU.normalTitle" = "تخطي";
+"i8b-D3-vxk.text" = "الرجاء التأكيد ";
+"LYG-vJ-gZx.placeholder" = "البلد";
+"dcV-V8-fOO.placeholder" = "المدينة";
+"j1b-kN-E1g.placeholder" = "البلد";
+"Muf-Bj-9ab.placeholder" = "الاساسي";
+"85X-yb-7V8.placeholder" = "الثانوي";
+"f1A-sI-8wU.normalTitle" = "أرسل";
+"KQP-dC-5lZ.text" = "تفاصيل الاشتراك";
+"xgm-8X-MPs.normalTitle" = "تم";
+"jdd-P3-JjP.text" = "المركز";
+"omN-l7-zfv.normalTitle" = "إذهب للمهارات";
+"yuQ-V0-eQD.text" = "مدة الاشتراك ";
+"Smf-pP-S1K.normalTitle" = "تخطي";
+
+"l45-Yr-FJd.text" = "تم ارفاق الفيديو بنجاح ";
+"1nU-eO-NAN.text" = "الفيديو المرفق قيد المراجعه ";
+"pQp-i9-eOi.text" = "الرجاء تعبئة المعلومات المطلوبه للانضمام لتجربة الاداء";
+"JD8-wd-fxU.text" = "الوزن";
+"BW6-bt-A4Z.text" = "الطول";
+"zKv-2y-Eee.text" = "رقم الهوية الوطنية او الإقامة";
+"sMw-dZ-0ED.text" = "صورة اللاعب ";
+"8fQ-X8-kf4.text" = "مسيرتي الكروية";
+"V8w-6s-DNW.normalTitle" = "انضم لتجربة الأداء";
+
+"SYE-40-T84.text" = "خصم";
+"xTN-du-dlh.text" = "احصل على";
+"oQo-uo-280.text" = "انقر لنسخ الرمز";
+"mXK-xg-Yzx.text" = "فعال حتى";
+"aTd-q2-WeE.normalTitle" = "انضم الآن";
+"5Bp-uo-QyL.text" = "خصم";
+
+"9PK-Rf-ACd.text" = "في حال قام المنظم بالغاء التمرين سوف تسترد المبلغ المدفوع";
+"R2a-aS-hPP.text" = "في حال قمت بالانسحاب قبل بدء التمرين سوف تسترد المبلغ المدفوع";
+"azg-N8-kYG.text" = "في حال قمت بابلاغ فريق قرنتافاي عن أي مشكلة في النصف الأول في التمرين سوف تسترد المبلغ المدفوع";
+
+"Hb5-Fu-ojG.text" = "في حال قام المنظم بالغاء التمرين سوف تسترد المبلغ المدفوع";
+"IK1-4X-jKv.text" = "في حال قمت بالانسحاب قبل بدء التمرين سوف تسترد المبلغ المدفوع";
+"FcC-yU-4Ak.text" = "في حال قمت بابلاغ فريق قرنتافاي عن أي مشكلة في النصف الأول في التمرين سوف تسترد المبلغ المدفوع ";
+"8y6-Uz-F9J.text" = "مبلغ التمرين في امان";
+"vwG-Qt-Rxi.text" = "مبلغ التمرين في امان";
+"LCf-Jm-ZMA.normalTitle" = "تخطي";//Skip
+//Total after discount
+"h1K-mV-KL9.text" = "الإجمالي بعد الخصم";
+
+"PsQ-WW-wV7.text" = "أوافق على استلام رسائل التسويق عبر البريد الإلكتروني وتطبيق الواتساب من قرنتافاي";
+"ihs-7h-S4H.text" = "الرجاء تأكيد المعلومات";
+
+"IGu-EQ-Rzh.placeholder" = "البلد";
+"FDB-aw-dET.placeholder" = "المدينة";
+"2ev-KJ-SKQ.placeholder" = "الجنسية";
+"YoS-Pp-6M1.placeholder" = "مركز اللعب الأساسي";
+"fsu-mF-QXy.placeholder" = "مركز اللعب الثانوي ";
+"hyY-4v-o5Z.text" = "مركز اللعب";
+"FSJ-z8-Lb3.normalTitle" = "ادخل";

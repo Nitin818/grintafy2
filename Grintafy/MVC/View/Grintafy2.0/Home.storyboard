@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="3lF-m8-NRe">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Root View Controller-->
+        <scene sceneID="e3y-Yl-ev1">
+            <objects>
+                <viewController storyboardIdentifier="LMRootViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="i8n-IV-e4X" customClass="LMRootViewController" customModule="Grintafy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qQH-Pe-O3J">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="ByM-oN-cQl"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="449-bP-HkE"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="2vJ-sx-QuI" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-951" y="-171"/>
+        </scene>
+        <!--Root View Controller-->
+        <scene sceneID="eAf-Ed-Twv">
+            <objects>
+                <tableViewController id="wh4-AY-K0f" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" id="1yR-wQ-oIf">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <prototypes>
+                            <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" id="L9x-fw-oKE">
+                                <rect key="frame" x="0.0" y="50" width="393" height="43.666667938232422"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="L9x-fw-oKE" id="DmB-EC-wZj">
+                                    <rect key="frame" x="0.0" y="0.0" width="393" height="43.666667938232422"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableViewCellContentView>
+                            </tableViewCell>
+                        </prototypes>
+                        <connections>
+                            <outlet property="dataSource" destination="wh4-AY-K0f" id="F1N-U0-fSw"/>
+                            <outlet property="delegate" destination="wh4-AY-K0f" id="fCO-EM-Yx1"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Root View Controller" id="NGg-g0-tcq"/>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4yz-6U-gNU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1351" y="-171"/>
+        </scene>
+        <!--Side Menu Navigation Controller-->
+        <scene sceneID="tte-6B-Dhu">
+            <objects>
+                <navigationController navigationBarHidden="YES" id="6ek-CR-nDW" customClass="SideMenuNavigationController" customModule="SideMenu" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="FaK-I3-xPJ">
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="wh4-AY-K0f" kind="relationship" relationship="rootViewController" id="DbF-7W-eF0"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="e15-D2-hbd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="582" y="-171"/>
+        </scene>
+        <!--Custom Navigation Controller-->
+        <scene sceneID="UvB-1b-bjo">
+            <objects>
+                <navigationController storyboardIdentifier="CustomNavigationController" automaticallyAdjustsScrollViewInsets="NO" useStoryboardIdentifierAsRestorationIdentifier="YES" navigationBarHidden="YES" id="3lF-m8-NRe" customClass="CustomNavigationController" customModule="Grintafy" customModuleProvider="target" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="lJD-0Y-sCT">
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="i8n-IV-e4X" kind="relationship" relationship="rootViewController" id="pqD-tk-uGE"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="pry-jt-3f4" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1942" y="-171"/>
+        </scene>
+        <!--Main Page View Controller-->
+        <scene sceneID="fjp-uh-EaD">
+            <objects>
+                <pageViewController storyboardIdentifier="MainPageViewController" autoresizesArchivedViewToFullSize="NO" transitionStyle="scroll" navigationOrientation="horizontal" spineLocation="none" id="H0b-ds-w6G" customClass="MainPageViewController" customModule="Grintafy" customModuleProvider="target" sceneMemberID="viewController"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="PIg-Q8-xky" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2105" y="-171"/>
+        </scene>
+        <!--NewGameFixtureDetailPlayTabVC-->
+        <scene sceneID="RZx-Hx-c8Y">
+            <objects>
+                <viewControllerPlaceholder storyboardIdentifier="NewGameFixtureDetailPlayTabVC" storyboardName="Play" referencedIdentifier="NewGameFixtureDetailPlayTabVC" id="09g-Un-3hk" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="S0T-NP-dH6"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7gX-fK-Hwg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-569" y="-644"/>
+        </scene>
+        <!--ClubNewVC-->
+        <scene sceneID="F9y-nd-X73">
+            <objects>
+                <viewControllerPlaceholder storyboardIdentifier="ClubNewVC" storyboardName="ClubV2" referencedIdentifier="ClubNewVC" id="u4H-Rh-vHI" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="Gz2-OQ-4WL"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="nDT-lc-H5A" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="498" y="-644"/>
+        </scene>
+        <!--Home Tab Bar View Controller-->
+        <scene sceneID="H8j-HB-orJ">
+            <objects>
+                <tabBarController storyboardIdentifier="HomeTabBarViewController" extendedLayoutIncludesOpaqueBars="YES" automaticallyAdjustsScrollViewInsets="NO" useStoryboardIdentifierAsRestorationIdentifier="YES" id="ISH-1A-Ker" customClass="HomeTabBarViewController" customModule="Grintafy" customModuleProvider="target" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="itM-Uw-rk2"/>
+                    <tabBar key="tabBar" opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" backgroundImage="clear-1" itemPositioning="fill" id="cEN-Ow-t0f" customClass="FrostyTabBar" customModule="Grintafy" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="1" alpha="0.94986087330000002" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="barTintColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                        <color key="selectedImageTintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="color" keyPath="indicatorColor">
+                            <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <outlet property="frostyTabBar" destination="cEN-Ow-t0f" id="w9i-o4-nZ2"/>
+                        <segue destination="78t-xY-73w" kind="relationship" relationship="viewControllers" id="7qC-EI-0w9"/>
+                        <segue destination="09g-Un-3hk" kind="relationship" relationship="viewControllers" id="YZS-Hn-F9C"/>
+                        <segue destination="Rad-ZO-iEy" kind="relationship" relationship="viewControllers" id="sQN-6q-qBZ"/>
+                        <segue destination="u4H-Rh-vHI" kind="relationship" relationship="viewControllers" id="cqI-5q-AOm"/>
+                        <segue destination="WlS-Td-Syb" kind="relationship" relationship="viewControllers" id="dH0-bh-lEX"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="cMQ-gv-oXo" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-222" y="-1158"/>
+        </scene>
+        <!--ChatLogsNewVC-->
+        <scene sceneID="1F7-E4-OEe">
+            <objects>
+                <viewControllerPlaceholder storyboardIdentifier="ChatLogsNewVC" storyboardName="Chat" referencedIdentifier="ChatLogsNewVC" id="WlS-Td-Syb" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="1ZF-QG-nMq"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="oAc-0n-pi5" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="134" y="-644"/>
+        </scene>
+        <!--NewDashboardTabVC-->
+        <scene sceneID="ey1-Bm-ZfT">
+            <objects>
+                <viewControllerPlaceholder storyboardIdentifier="NewDashboardTabVC" storyboardName="SideMenu" referencedIdentifier="NewDashboardTabVC" id="Rad-ZO-iEy" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="ndS-3T-yDw"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="YUD-QJ-Qfg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-221" y="-644"/>
+        </scene>
+        <!--FeedsViewController-->
+        <scene sceneID="bLM-7W-nKi">
+            <objects>
+                <viewControllerPlaceholder storyboardIdentifier="FeedsViewController" storyboardName="Feed2" referencedIdentifier="FeedsViewController" id="78t-xY-73w" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Item" id="aIH-KR-uUq"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="WSz-rS-FCU" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-831" y="-644"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="clear-1" width="1" height="1"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

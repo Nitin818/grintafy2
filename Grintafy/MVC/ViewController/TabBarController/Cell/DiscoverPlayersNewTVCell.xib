@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="DiscoverPlayersNewTVCell" rowHeight="225" id="KGk-i7-Jjw" customClass="DiscoverPlayersNewTVCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="391" height="225"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="391" height="225"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Player near me" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vBO-V4-V5l">
+                        <rect key="frame" x="16" y="0.0" width="124" height="23"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="23" id="evb-0n-TZ8"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="18"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" tag="100" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="u06-Mk-SiJ">
+                        <rect key="frame" x="337" y="-10.666666666666666" width="54" height="44.333333333333336"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="44" id="Vwa-DQ-vP2"/>
+                            <constraint firstAttribute="width" constant="54" id="hTd-vO-FwC"/>
+                        </constraints>
+                        <connections>
+                            <action selector="arrowClicked:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="8ef-mK-YnV"/>
+                        </connections>
+                    </button>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ArrowRight" translatesAutoresizingMaskIntoConstraints="NO" id="2GB-Qx-NhQ">
+                        <rect key="frame" x="345" y="-2.6666666666666661" width="30" height="28.333333333333329"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="28" id="5VL-V4-RrO"/>
+                            <constraint firstAttribute="width" constant="30" id="slo-VX-Yvk"/>
+                        </constraints>
+                    </imageView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="XPa-yz-rR7">
+                        <rect key="frame" x="16" y="29" width="375" height="186"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" bounces="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" bouncesZoom="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="IWX-gA-9d0">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="186"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="pgV-7i-ZTP">
+                                    <size key="itemSize" width="128" height="128"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </collectionView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="IWX-gA-9d0" firstAttribute="top" secondItem="XPa-yz-rR7" secondAttribute="top" id="Qe2-9e-yAl"/>
+                            <constraint firstItem="IWX-gA-9d0" firstAttribute="leading" secondItem="XPa-yz-rR7" secondAttribute="leading" id="iWl-xi-K6X"/>
+                            <constraint firstAttribute="trailing" secondItem="IWX-gA-9d0" secondAttribute="trailing" id="q4s-N8-Rir"/>
+                            <constraint firstAttribute="bottom" secondItem="IWX-gA-9d0" secondAttribute="bottom" id="tNh-IY-3EN"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="XPa-yz-rR7" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="16" id="0cl-rc-0V5"/>
+                    <constraint firstAttribute="bottom" secondItem="XPa-yz-rR7" secondAttribute="bottom" constant="10" id="93N-Ba-eGb"/>
+                    <constraint firstAttribute="trailing" secondItem="XPa-yz-rR7" secondAttribute="trailing" id="9cF-nl-reb"/>
+                    <constraint firstItem="vBO-V4-V5l" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="16" id="DJc-aj-rJY"/>
+                    <constraint firstItem="u06-Mk-SiJ" firstAttribute="centerY" secondItem="vBO-V4-V5l" secondAttribute="centerY" id="JwH-ZQ-LEx"/>
+                    <constraint firstItem="XPa-yz-rR7" firstAttribute="top" secondItem="vBO-V4-V5l" secondAttribute="bottom" constant="6" id="Qtz-BU-vjV"/>
+                    <constraint firstItem="vBO-V4-V5l" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="RLT-vk-7D5"/>
+                    <constraint firstItem="2GB-Qx-NhQ" firstAttribute="centerY" secondItem="u06-Mk-SiJ" secondAttribute="centerY" id="X9I-kg-4KZ"/>
+                    <constraint firstAttribute="trailing" secondItem="u06-Mk-SiJ" secondAttribute="trailing" id="Zih-8x-GVM"/>
+                    <constraint firstAttribute="trailing" secondItem="2GB-Qx-NhQ" secondAttribute="trailing" constant="16" id="nyF-2S-dEV"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="arrowImg" destination="2GB-Qx-NhQ" id="7gF-qK-Erf"/>
+                <outlet property="discoverPlayerCV" destination="IWX-gA-9d0" id="JeG-7i-ZWN"/>
+                <outlet property="lblTitle" destination="vBO-V4-V5l" id="ruH-4N-6e4"/>
+            </connections>
+            <point key="canvasLocation" x="185.49618320610685" y="31.338028169014088"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ArrowRight" width="48" height="48"/>
+    </resources>
+</document>

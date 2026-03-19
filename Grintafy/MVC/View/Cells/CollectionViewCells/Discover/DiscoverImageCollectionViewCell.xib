@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21225" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21207"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="DiscoverImageCollectionViewCell" id="gTV-IL-0wX" customClass="DiscoverImageCollectionViewCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="261" height="196"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="261" height="196"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="tgC-5N-EpY">
+                        <rect key="frame" x="0.0" y="0.0" width="261" height="196"/>
+                    </imageView>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="tgC-5N-EpY" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="j2i-xN-rl6"/>
+                <constraint firstAttribute="bottom" secondItem="tgC-5N-EpY" secondAttribute="bottom" id="mIb-FY-eDJ"/>
+                <constraint firstItem="tgC-5N-EpY" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="t5N-fT-S0k"/>
+                <constraint firstAttribute="trailing" secondItem="tgC-5N-EpY" secondAttribute="trailing" id="uDE-Gr-mFa"/>
+            </constraints>
+            <size key="customSize" width="261" height="196"/>
+            <connections>
+                <outlet property="imageViewCard" destination="tgC-5N-EpY" id="xUB-kW-3X0"/>
+            </connections>
+            <point key="canvasLocation" x="293.07692307692309" y="40.521327014218009"/>
+        </collectionViewCell>
+    </objects>
+</document>

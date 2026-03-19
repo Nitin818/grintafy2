@@ -1,0 +1,873 @@
+
+/* Class = "UIButton"; normalTitle = "Remove Players"; ObjectID = "0Bz-jq-UNd"; */
+"0Bz-jq-UNd.normalTitle" = "Remove Players";
+
+/* Class = "UILabel"; text = "Thomas Caldwell"; ObjectID = "0Od-OC-jvm"; */
+"0Od-OC-jvm.text" = "Thomas Caldwell";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "0XH-ec-oeZ"; */
+"0XH-ec-oeZ.text" = "80 %";
+
+/* Class = "UIButton"; normalTitle = "6"; ObjectID = "0Zn-xi-mky"; */
+"0Zn-xi-mky.normalTitle" = "6";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "16G-3e-IXU"; */
+"16G-3e-IXU.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "16q-7l-j3Q"; */
+"16q-7l-j3Q.text" = "4.5";
+
+/* Class = "UILabel"; text = "No Data Available"; ObjectID = "1as-XE-RTD"; */
+"1as-XE-RTD.text" = "No Data Available";
+
+/* Class = "UILabel"; text = "Zedrovitsky"; ObjectID = "1fW-o6-Rj0"; */
+"1fW-o6-Rj0.text" = "Zedrovitsky";
+
+/* Class = "UILabel"; text = "29 Jun · 05:00 pm"; ObjectID = "20C-Yc-pSh"; */
+"20C-Yc-pSh.text" = "29 Jun · 05:00 pm";
+
+/* Class = "UILabel"; text = "Rate field"; ObjectID = "21c-bP-PbC"; */
+"21c-bP-PbC.text" = "Rate field";
+
+/* Class = "UILabel"; text = "Receipt"; ObjectID = "2K3-81-fbh"; */
+"2K3-81-fbh.text" = "Receipt";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "2X5-U7-Gak"; */
+"2X5-U7-Gak.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "2bM-rb-8c9"; */
+"2bM-rb-8c9.text" = "4.5";
+
+/* Class = "UILabel"; text = "Defense"; ObjectID = "2cm-zU-aTY"; */
+"2cm-zU-aTY.text" = "Defense";
+
+/* Class = "UILabel"; text = "+3"; ObjectID = "2mi-N1-fMW"; */
+"2mi-N1-fMW.text" = "+3";
+
+/* Class = "UIButton"; normalTitle = "Select"; ObjectID = "3N6-gG-sIX"; */
+"3N6-gG-sIX.normalTitle" = "Select";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "3Pm-RY-IDF"; */
+"3Pm-RY-IDF.normalTitle" = "Create a game";
+
+/* Class = "UIButton"; normalTitle = "Remove Players"; ObjectID = "4Zc-Ji-RHw"; */
+"4Zc-Ji-RHw.normalTitle" = "Remove Players";
+
+/* Class = "UILabel"; text = "6 GRT"; ObjectID = "55F-U6-qRW"; */
+"55F-U6-qRW.text" = "6 GRT";
+
+/* Class = "UILabel"; text = "Rating motivate players to improve their skills and helps organizers choose skills players for their games"; ObjectID = "56L-lR-I0Q"; */
+"56L-lR-I0Q.text" = "Rating motivate players to improve their skills and helps organizers choose skills players for their games";
+
+/* Class = "UILabel"; text = "Accepted"; ObjectID = "5A1-4b-DF7"; */
+"5A1-4b-DF7.text" = "Accepted";
+
+/* Class = "UIButton"; normalTitle = "4"; ObjectID = "5Nl-dD-881"; */
+"5Nl-dD-881.normalTitle" = "4";
+
+/* Class = "UILabel"; text = "No                                       Man of the match"; ObjectID = "5hY-NC-Smu"; */
+"5hY-NC-Smu.text" = "No                                       Man of the match";
+
+/* Class = "UILabel"; text = "05:00 pm · 3 hrs"; ObjectID = "5vw-Sc-HHk"; */
+"5vw-Sc-HHk.text" = "05:00 pm · 3 hrs";
+
+/* Class = "UILabel"; text = "  "; ObjectID = "62b-Ub-Nea"; */
+"62b-Ub-Nea.text" = "  ";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "6Kf-4t-Bck"; */
+"6Kf-4t-Bck.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "Mark players as no show"; ObjectID = "6hQ-ia-kWU"; */
+"6hQ-ia-kWU.text" = "Mark players as no show";
+
+/* Class = "UILabel"; text = "CAM"; ObjectID = "6wz-1n-iYf"; */
+"6wz-1n-iYf.text" = "CAM";
+
+/* Class = "UILabel"; text = "Organizer"; ObjectID = "78I-BD-wJd"; */
+"78I-BD-wJd.text" = "Organizer";
+
+/* Class = "UIButton"; normalTitle = "Post"; ObjectID = "7AD-fs-vau"; */
+"7AD-fs-vau.normalTitle" = "Post";
+
+/* Class = "UILabel"; text = "Voting list"; ObjectID = "7IE-4S-k2J"; */
+"7IE-4S-k2J.text" = "Voting list";
+
+/* Class = "UILabel"; text = "Pending Payments"; ObjectID = "7bB-lF-dmI"; */
+"7bB-lF-dmI.text" = "Pending Payments";
+
+/* Class = "UILabel"; text = "Joined"; ObjectID = "7gE-6z-7dp"; */
+"7gE-6z-7dp.text" = "Joined";
+
+/* Class = "UILabel"; text = "2019"; ObjectID = "7jl-g6-w9f"; */
+"7jl-g6-w9f.text" = "2019";
+
+/* Class = "UILabel"; text = "29 Jun · 05:00 pm"; ObjectID = "7lD-cS-R51"; */
+"7lD-cS-R51.text" = "29 Jun · 05:00 pm";
+
+/* Class = "UILabel"; text = "Request a copy of the game"; ObjectID = "7oS-81-O4w"; */
+"7oS-81-O4w.text" = "Request a copy of the game";
+
+/* Class = "UILabel"; text = "Payment Pending"; ObjectID = "7tO-hO-bY6"; */
+"7tO-hO-bY6.text" = "Payment Pending";
+
+/* Class = "UILabel"; text = "Select player to rate"; ObjectID = "88t-aC-f7E"; */
+"88t-aC-f7E.text" = "Select player to rate";
+
+/* Class = "UILabel"; text = "Invited"; ObjectID = "8Mg-J9-QNp"; */
+"8Mg-J9-QNp.text" = "Invited";
+
+/* Class = "UIButton"; normalTitle = "Discover games to join"; ObjectID = "8VK-A5-0d9"; */
+"8VK-A5-0d9.normalTitle" = "Discover games to join";
+
+/* Class = "UILabel"; text = "Support"; ObjectID = "8X1-bC-zTj"; */
+"8X1-bC-zTj.text" = "Support";
+
+/* Class = "UILabel"; text = "SA"; ObjectID = "9Es-8h-WKj"; */
+"9Es-8h-WKj.text" = "SA";
+
+/* Class = "UILabel"; text = "gdfg "; ObjectID = "9UQ-Ln-gS0"; */
+"9UQ-Ln-gS0.text" = "gdfg ";
+
+/* Class = "UIButton"; normalTitle = "No Show"; ObjectID = "9jx-8M-g6o"; */
+"9jx-8M-g6o.normalTitle" = "No Show";
+
+/* Class = "UILabel"; text = "CAM"; ObjectID = "9mZ-5d-XPl"; */
+"9mZ-5d-XPl.text" = "CAM";
+
+/* Class = "UILabel"; text = "--"; ObjectID = "A0i-lw-Kwh"; */
+"A0i-lw-Kwh.text" = "--";
+
+/* Class = "UILabel"; text = "6 STM"; ObjectID = "AIB-xw-PAq"; */
+"AIB-xw-PAq.text" = "6 STM";
+
+/* Class = "UIButton"; normalTitle = "45"; ObjectID = "Bp8-l8-PjY"; */
+"Bp8-l8-PjY.normalTitle" = "45";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "C2Q-nl-EGv"; */
+"C2Q-nl-EGv.text" = "4.5";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "CAv-wL-N97"; */
+"CAv-wL-N97.text" = "80 %";
+
+/* Class = "UILabel"; text = "Shooting"; ObjectID = "CNg-xQ-0ol"; */
+"CNg-xQ-0ol.text" = "Shooting";
+
+/* Class = "UILabel"; text = "gdfg "; ObjectID = "Cch-bF-uUi"; */
+"Cch-bF-uUi.text" = "gdfg ";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "Ch3-WV-RQf"; */
+"Ch3-WV-RQf.text" = "Revenge match";
+
+/* Class = "UILabel"; text = "Choose Man of the Match"; ObjectID = "Cm0-uZ-Ae3"; */
+"Cm0-uZ-Ae3.text" = "Choose Man of the Match";
+
+/* Class = "UIButton"; normalTitle = "Cancel Invite"; ObjectID = "D91-y2-rDI"; */
+"D91-y2-rDI.normalTitle" = "Cancel Invite";
+
+/* Class = "UILabel"; text = "Organiser rating will help them in enhancing their game experience."; ObjectID = "DSN-fG-iI1"; */
+"DSN-fG-iI1.text" = "Organiser rating will help them in enhancing their game experience.";
+
+/* Class = "UILabel"; text = "Played Game"; ObjectID = "DYw-41-uEs"; */
+"DYw-41-uEs.text" = "Played Game";
+
+/* Class = "UILabel"; text = "Game details"; ObjectID = "Dcb-fC-vYV"; */
+"Dcb-fC-vYV.text" = "Game details";
+
+/* Class = "UILabel"; text = "88"; ObjectID = "Dky-YB-NSb"; */
+"Dky-YB-NSb.text" = "88";
+
+/* Class = "UILabel"; text = "18 - 23"; ObjectID = "E7e-qY-y4t"; */
+"E7e-qY-y4t.text" = "18 - 23";
+
+/* Class = "UILabel"; text = "Share the games score card, your goals, assists and nutmegs… show them that you have Grinta!"; ObjectID = "EEK-Ef-LUF"; */
+"EEK-Ef-LUF.text" = "Share the games score card, your goals, assists and nutmegs… show them that you have Grinta!";
+
+/* Class = "UILabel"; text = "  "; ObjectID = "EZy-vT-Tbx"; */
+"EZy-vT-Tbx.text" = "  ";
+
+/* Class = "UILabel"; text = "Passing"; ObjectID = "Eg9-lq-Hwa"; */
+"Eg9-lq-Hwa.text" = "Passing";
+
+/* Class = "UILabel"; text = "Grinta"; ObjectID = "EgX-4T-3G1"; */
+"EgX-4T-3G1.text" = "Grinta";
+
+/* Class = "UIButton"; normalTitle = "8"; ObjectID = "Ewa-wX-lUV"; */
+"Ewa-wX-lUV.normalTitle" = "8";
+
+/* Class = "UILabel"; text = "game title"; ObjectID = "F3D-O5-5cN"; */
+"F3D-O5-5cN.text" = "game title";
+
+/* Class = "UILabel"; text = "6 DEF"; ObjectID = "F4a-8v-CDA"; */
+"F4a-8v-CDA.text" = "6 DEF";
+
+/* Class = "UILabel"; text = "Received"; ObjectID = "FLk-XO-pE4"; */
+"FLk-XO-pE4.text" = "Received";
+
+/* Class = "UILabel"; text = "Stand By"; ObjectID = "FZD-TX-vHG"; */
+"FZD-TX-vHG.text" = "Stand By";
+
+/* Class = "UILabel"; text = "•"; ObjectID = "Fap-Te-50L"; */
+"Fap-Te-50L.text" = "•";
+
+/* Class = "UILabel"; text = "No Data Available"; ObjectID = "FdX-cV-y1E"; */
+"FdX-cV-y1E.text" = "No Data Available";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "Fkw-e0-jdu"; */
+"Fkw-e0-jdu.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "Team sorting"; ObjectID = "G3C-ai-VXv"; */
+"G3C-ai-VXv.text" = "Team sorting";
+
+/* Class = "UILabel"; text = "Majdi k  allulu"; ObjectID = "GVQ-3y-Ee7"; */
+"GVQ-3y-Ee7.text" = "Majdi k  allulu";
+
+/* Class = "UILabel"; text = "0 positions left of 0"; ObjectID = "GdC-hk-trH"; */
+"GdC-hk-trH.text" = "0 positions left of 0";
+
+/* Class = "UILabel"; text = "Do you want to exclude\nthese players from the vote?"; ObjectID = "Gj1-jy-AlP"; */
+"Gj1-jy-AlP.text" = "Do you want to exclude\nthese players from the vote?";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "HL5-Qk-Vvb"; */
+"HL5-Qk-Vvb.text" = "Revenge match";
+
+/* Class = "UIButton"; normalTitle = "Vote"; ObjectID = "HQA-4h-oKw"; */
+"HQA-4h-oKw.normalTitle" = "Vote";
+
+/* Class = "UILabel"; text = "Broadcasts"; ObjectID = "Hdk-je-hAd"; */
+"Hdk-je-hAd.text" = "Broadcasts";
+
+/* Class = "UILabel"; text = "6 PAS"; ObjectID = "HeO-5r-fmn"; */
+"HeO-5r-fmn.text" = "6 PAS";
+
+/* Class = "UILabel"; text = "Wednesday · 9:00 am"; ObjectID = "Hkp-Au-MfC"; */
+"Hkp-Au-MfC.text" = "Wednesday · 9:00 am";
+
+/* Class = "UIButton"; normalTitle = "Select All"; ObjectID = "HqH-rZ-UTK"; */
+"HqH-rZ-UTK.normalTitle" = "Select All";
+
+/* Class = "UILabel"; text = "left for voting"; ObjectID = "Hve-u8-xZC"; */
+"Hve-u8-xZC.text" = "left for voting";
+
+/* Class = "UILabel"; text = "Remove"; ObjectID = "I2G-zi-HDb"; */
+"I2G-zi-HDb.text" = "Remove";
+
+/* Class = "UILabel"; text = "Total"; ObjectID = "I2m-U3-hoS"; */
+"I2m-U3-hoS.text" = "Total";
+
+/* Class = "UILabel"; text = "CFC"; ObjectID = "IAm-Y6-kCP"; */
+"IAm-Y6-kCP.text" = "CFC";
+
+/* Class = "UILabel"; text = " "; ObjectID = "JAV-U1-zNn"; */
+"JAV-U1-zNn.text" = " ";
+
+/* Class = "UILabel"; text = "Send to all"; ObjectID = "JBX-5W-zzk"; */
+"JBX-5W-zzk.text" = "Send to all";
+
+/* Class = "UILabel"; text = "Revenge Game"; ObjectID = "JSb-dc-iud"; */
+"JSb-dc-iud.text" = "Revenge Game";
+
+/* Class = "UILabel"; text = "Football Field"; ObjectID = "JZx-me-HCe"; */
+"JZx-me-HCe.text" = "Football Field";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "Jaj-6Y-saj"; */
+"Jaj-6Y-saj.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "Jao-uQ-WPT"; */
+"Jao-uQ-WPT.text" = "4.5";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "Jk5-qr-lIW"; */
+"Jk5-qr-lIW.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "+3"; ObjectID = "K0U-al-5v3"; */
+"K0U-al-5v3.text" = "+3";
+
+/* Class = "UILabel"; text = "Sending to pending payments list"; ObjectID = "KH5-vC-Krg"; */
+"KH5-vC-Krg.text" = "Sending to pending payments list";
+
+/* Class = "UILabel"; text = "30 Jun 2017"; ObjectID = "KSm-6y-B2o"; */
+"KSm-6y-B2o.text" = "30 Jun 2017";
+
+/* Class = "UILabel"; text = "29 Jun · 05:00 pm"; ObjectID = "Km2-vt-yo1"; */
+"Km2-vt-yo1.text" = "29 Jun · 05:00 pm";
+
+/* Class = "UIButton"; normalTitle = "View positions"; ObjectID = "KnT-kz-2QD"; */
+"KnT-kz-2QD.normalTitle" = "View positions";
+
+/* Class = "UILabel"; text = "+3"; ObjectID = "L4A-n5-M9e"; */
+"L4A-n5-M9e.text" = "+3";
+
+/* Class = "UIButton"; normalTitle = "Invite People"; ObjectID = "L5T-Cd-G7x"; */
+"L5T-Cd-G7x.normalTitle" = "Invite People";
+
+/* Class = "UILabel"; text = "Online Game"; ObjectID = "LXf-h7-j3s"; */
+"LXf-h7-j3s.text" = "Online Game";
+
+/* Class = "UILabel"; text = "+ 96 656 995 52 25"; ObjectID = "M7l-Um-bcn"; */
+"M7l-Um-bcn.text" = "+ 96 656 995 52 25";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "Mg3-XO-nc5"; */
+"Mg3-XO-nc5.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "98.0%"; ObjectID = "MlM-Yw-9te"; */
+"MlM-Yw-9te.text" = "98.0%";
+
+/* Class = "UIButton"; normalTitle = "Submit rating"; ObjectID = "Mqr-3T-Nsh"; */
+"Mqr-3T-Nsh.normalTitle" = "Submit rating";
+
+/* Class = "UILabel"; text = "22:10:56"; ObjectID = "Myg-cw-mwn"; */
+"Myg-cw-mwn.text" = "22:10:56";
+
+/* Class = "UILabel"; text = "  "; ObjectID = "O98-C5-gDV"; */
+"O98-C5-gDV.text" = "  ";
+
+/* Class = "UILabel"; text = "+3"; ObjectID = "OCz-Xk-rf8"; */
+"OCz-Xk-rf8.text" = "+3";
+
+/* Class = "UILabel"; text = "You already rated this organiser."; ObjectID = "OOn-Gd-osi"; */
+"OOn-Gd-osi.text" = "You already rated this organiser.";
+
+/* Class = "UILabel"; text = "left for voting"; ObjectID = "OQr-6r-zTW"; */
+"OQr-6r-zTW.text" = "left for voting";
+
+/* Class = "UILabel"; text = "Remove"; ObjectID = "OVI-db-Nkp"; */
+"OVI-db-Nkp.text" = "Remove";
+
+/* Class = "UILabel"; text = "150 SAR"; ObjectID = "PAn-1m-52b"; */
+"PAn-1m-52b.text" = "150 SAR";
+
+/* Class = "UIButton"; normalTitle = "City"; ObjectID = "PGL-1t-qr1"; */
+"PGL-1t-qr1.normalTitle" = "City";
+
+/* Class = "UILabel"; text = "Abdul al naem stadium"; ObjectID = "PQm-8U-5Jq"; */
+"PQm-8U-5Jq.text" = "Abdul al naem stadium";
+
+/* Class = "UILabel"; text = "Rate Your Organiser"; ObjectID = "PXa-2B-7Wy"; */
+"PXa-2B-7Wy.text" = "Rate Your Organiser";
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "Pgr-xR-mhe"; */
+"Pgr-xR-mhe.text" = "Discount";
+
+/* Class = "UIButton"; normalTitle = "Pending"; ObjectID = "PwW-YM-wjU"; */
+"PwW-YM-wjU.normalTitle" = "Pending";
+
+/* Class = "UIButton"; normalTitle = "Select All"; ObjectID = "PzI-qV-8dK"; */
+"PzI-qV-8dK.normalTitle" = "Select All";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "QAc-ln-l1s"; */
+"QAc-ln-l1s.text" = "80 %";
+
+/* Class = "UILabel"; text = "+3"; ObjectID = "QJr-lR-0DT"; */
+"QJr-lR-0DT.text" = "+3";
+
+/* Class = "UILabel"; text = "19 Jan 2018 5:30 pm"; ObjectID = "QpE-Kw-Ihu"; */
+"QpE-Kw-Ihu.text" = "19 Jan 2018 5:30 pm";
+
+/* Class = "UIButton"; normalTitle = "Yes"; ObjectID = "R3Z-ei-8R0"; */
+"R3Z-ei-8R0.normalTitle" = "Yes";
+
+/* Class = "UILabel"; text = " "; ObjectID = "R86-QN-FTA"; */
+"R86-QN-FTA.text" = " ";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "RFJ-S3-rJS"; */
+"RFJ-S3-rJS.normalTitle" = "Cancel";
+
+/* Class = "UIButton"; normalTitle = "Invite more friends"; ObjectID = "RHb-2Y-xkJ"; */
+"RHb-2Y-xkJ.normalTitle" = "Invite more friends";
+
+/* Class = "UILabel"; text = "Support"; ObjectID = "RIR-uM-xhY"; */
+"RIR-uM-xhY.text" = "Support";
+
+/* Class = "UILabel"; text = "Price : SAR 0"; ObjectID = "RUr-4l-efN"; */
+"RUr-4l-efN.text" = "Price : SAR 0";
+
+/* Class = "UILabel"; text = "Game ended grab a copy of the game to review your performance"; ObjectID = "Rnv-GP-drJ"; */
+"Rnv-GP-drJ.text" = "Game ended grab a copy of the game to review your performance";
+
+/* Class = "UIButton"; normalTitle = "Cancel Request"; ObjectID = "Rsv-wI-e6I"; */
+"Rsv-wI-e6I.normalTitle" = "Cancel Request";
+
+/* Class = "UIButton"; normalTitle = "Submit Review"; ObjectID = "SD8-3g-62H"; */
+"SD8-3g-62H.normalTitle" = "Submit Review";
+
+/* Class = "UILabel"; text = "Majdi k  allulu"; ObjectID = "SIb-c8-nYb"; */
+"SIb-c8-nYb.text" = "Majdi k  allulu";
+
+/* Class = "UILabel"; text = "Competetion"; ObjectID = "SN3-0S-zuE"; */
+"SN3-0S-zuE.text" = "Competetion";
+
+/* Class = "UILabel"; text = "Vote for man of the match"; ObjectID = "STP-QI-F8e"; */
+"STP-QI-F8e.text" = "Vote for man of the match";
+
+/* Class = "UILabel"; text = "+ 96 656 995 52 25"; ObjectID = "STT-36-gv4"; */
+"STT-36-gv4.text" = "+ 96 656 995 52 25";
+
+/* Class = "UILabel"; text = "•"; ObjectID = "Sny-NF-HgH"; */
+"Sny-NF-HgH.text" = "•";
+
+/* Class = "UILabel"; text = "Great"; ObjectID = "T0n-qF-lIb"; */
+"T0n-qF-lIb.text" = "Great";
+
+/* Class = "UILabel"; text = "You already rated this field."; ObjectID = "TF0-17-QyE"; */
+"TF0-17-QyE.text" = "You already rated this field.";
+
+/* Class = "UILabel"; text = "80%"; ObjectID = "TL3-vM-QbY"; */
+"TL3-vM-QbY.text" = "80%";
+
+/* Class = "UIButton"; normalTitle = "Join Game"; ObjectID = "TRi-9C-sZJ"; */
+"TRi-9C-sZJ.normalTitle" = "Join Game";
+
+/* Class = "UILabel"; text = "150 SAR"; ObjectID = "TZK-JF-6Yd"; */
+"TZK-JF-6Yd.text" = "150 SAR";
+
+/* Class = "UILabel"; text = "6 SHO"; ObjectID = "TgL-yY-BiM"; */
+"TgL-yY-BiM.text" = "6 SHO";
+
+/* Class = "UIButton"; normalTitle = "Broadcasts"; ObjectID = "ThS-Ko-Suh"; */
+"ThS-Ko-Suh.normalTitle" = "Broadcasts";
+
+/* Class = "UILabel"; text = "Select Captains"; ObjectID = "Tq6-GG-j6X"; */
+"Tq6-GG-j6X.text" = "Select Captains";
+
+/* Class = "UILabel"; text = "Requested"; ObjectID = "U0M-dp-Nsp"; */
+"U0M-dp-Nsp.text" = "Requested";
+
+/* Class = "UILabel"; text = "88"; ObjectID = "UP6-RR-u43"; */
+"UP6-RR-u43.text" = "88";
+
+/* Class = "UIButton"; normalTitle = "Send Request"; ObjectID = "Uj0-LQ-aqX"; */
+"Uj0-LQ-aqX.normalTitle" = "Send Request";
+
+/* Class = "UILabel"; text = "17 Oct · 09:00 · Thursday"; ObjectID = "UwN-ef-EtC"; */
+"UwN-ef-EtC.text" = "17 Oct · 09:00 · Thursday";
+
+/* Class = "UILabel"; text = "CAM"; ObjectID = "VQG-nd-LCw"; */
+"VQG-nd-LCw.text" = "CAM";
+
+/* Class = "UILabel"; text = "Upload game score card"; ObjectID = "VoG-KY-VSo"; */
+"VoG-KY-VSo.text" = "Upload game score card";
+
+/* Class = "UIButton"; normalTitle = "60k XP"; ObjectID = "W8w-Fe-rxE"; */
+"W8w-Fe-rxE.normalTitle" = "60k XP";
+
+/* Class = "UIButton"; normalTitle = "View"; ObjectID = "WVb-wP-zut"; */
+"WVb-wP-zut.normalTitle" = "View";
+
+/* Class = "UIButton"; normalTitle = "Remove Players"; ObjectID = "WzN-IU-69F"; */
+"WzN-IU-69F.normalTitle" = "Remove Players";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "X6c-6P-YGm"; */
+"X6c-6P-YGm.text" = "4.5";
+
+/* Class = "UIButton"; normalTitle = "Vote"; ObjectID = "XV6-W9-ueO"; */
+"XV6-W9-ueO.normalTitle" = "Vote";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "XWX-Jo-eae"; */
+"XWX-Jo-eae.text" = "4.5";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "XcU-Lt-nq7"; */
+"XcU-Lt-nq7.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "@username"; ObjectID = "Xig-Ek-oLz"; */
+"Xig-Ek-oLz.text" = "@username";
+
+/* Class = "UILabel"; text = "Speed"; ObjectID = "Xk2-mV-bXC"; */
+"Xk2-mV-bXC.text" = "Speed";
+
+/* Class = "UILabel"; text = "5/75"; ObjectID = "Xpj-Kq-Qli"; */
+"Xpj-Kq-Qli.text" = "5/75";
+
+/* Class = "UILabel"; text = "Rate players"; ObjectID = "Xpm-LE-Hud"; */
+"Xpm-LE-Hud.text" = "Rate players";
+
+/* Class = "UILabel"; text = "You are not part of any games yet"; ObjectID = "Yg7-ge-YpQ"; */
+"Yg7-ge-YpQ.text" = "You are not part of any games yet";
+
+/* Class = "UILabel"; text = "Review"; ObjectID = "Ygl-Ei-ux8"; */
+"Ygl-Ei-ux8.text" = "Review";
+
+/* Class = "UITextField"; placeholder = "Announcement Title"; ObjectID = "Z4R-pn-7zx"; */
+"Z4R-pn-7zx.placeholder" = "Announcement Title";
+
+/* Class = "UIButton"; normalTitle = "Submit"; ObjectID = "ZDR-Ge-M81"; */
+"ZDR-Ge-M81.normalTitle" = "Submit";
+
+/* Class = "UILabel"; text = " "; ObjectID = "ZaP-W3-U7T"; */
+"ZaP-W3-U7T.text" = " ";
+
+/* Class = "UILabel"; text = "Share your thoughts on the field and its services, this will help players pick suitable fields in future."; ObjectID = "Zdk-9d-kNq"; */
+"Zdk-9d-kNq.text" = "Share your thoughts on the field and its services, this will help players pick suitable fields in future.";
+
+/* Class = "UIButton"; normalTitle = "Join Game"; ObjectID = "aHG-eI-5A6"; */
+"aHG-eI-5A6.normalTitle" = "Join Game";
+
+/* Class = "UILabel"; text = "--"; ObjectID = "aHQ-gJ-Ys3"; */
+"aHQ-gJ-Ys3.text" = "--";
+
+/* Class = "UILabel"; text = "View field details"; ObjectID = "aLZ-hb-1zM"; */
+"aLZ-hb-1zM.text" = "View field details";
+
+/* Class = "UILabel"; text = "Date : 27 July"; ObjectID = "aML-OU-zYC"; */
+"aML-OU-zYC.text" = "Date : 27 July";
+
+/* Class = "UILabel"; text = "SA"; ObjectID = "aOR-Y7-jN7"; */
+"aOR-Y7-jN7.text" = "SA";
+
+/* Class = "UITextView"; text = "There are numerous success stories you will hear about business making it good on the in "; ObjectID = "abr-8y-teM"; */
+"abr-8y-teM.text" = "There are numerous success stories you will hear about business making it good on the in ";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "afM-zK-lcQ"; */
+"afM-zK-lcQ.text" = "Label";
+
+/* Class = "UILabel"; text = "Players"; ObjectID = "ahG-v4-8or"; */
+"ahG-v4-8or.text" = "Players";
+
+/* Class = "UILabel"; text = "Accepted"; ObjectID = "ajy-0b-PgZ"; */
+"ajy-0b-PgZ.text" = "Accepted";
+
+/* Class = "UILabel"; text = "Online Game"; ObjectID = "asV-Wb-Gas"; */
+"asV-Wb-Gas.text" = "Online Game";
+
+/* Class = "UILabel"; text = "Dribbling"; ObjectID = "ayA-rD-8Yf"; */
+"ayA-rD-8Yf.text" = "Dribbling";
+
+/* Class = "UILabel"; text = "Rate Organiser"; ObjectID = "b7i-pc-IUn"; */
+"b7i-pc-IUn.text" = "Rate Organiser";
+
+/* Class = "UIButton"; normalTitle = "Chat group"; ObjectID = "bKc-ZF-klJ"; */
+"bKc-ZF-klJ.normalTitle" = "Chat group";
+
+/* Class = "UILabel"; text = "Price: SAR 0"; ObjectID = "bTK-d1-A0b"; */
+"bTK-d1-A0b.text" = "Price: SAR 0";
+
+/* Class = "UILabel"; text = " "; ObjectID = "bjh-J9-npz"; */
+"bjh-J9-npz.text" = " ";
+
+/* Class = "UILabel"; text = "Game postponed"; ObjectID = "bte-d7-t2m"; */
+"bte-d7-t2m.text" = "Game postponed";
+
+/* Class = "UILabel"; text = "Team status"; ObjectID = "cMW-SK-zSM"; */
+"cMW-SK-zSM.text" = "Team status";
+
+/* Class = "UIButton"; normalTitle = "Select"; ObjectID = "cOI-rg-4r7"; */
+"cOI-rg-4r7.normalTitle" = "Select";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "cQz-bD-lIg"; */
+"cQz-bD-lIg.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "My Activities"; ObjectID = "cW6-q5-1wf"; */
+"cW6-q5-1wf.text" = "My Activities";
+
+/* Class = "UILabel"; text = "name"; ObjectID = "cWp-8y-Cyt"; */
+"cWp-8y-Cyt.text" = "name";
+
+/* Class = "UILabel"; text = "88"; ObjectID = "ccP-DF-2aT"; */
+"ccP-DF-2aT.text" = "88";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "cf4-Di-pZz"; */
+"cf4-Di-pZz.text" = "4.5";
+
+/* Class = "UILabel"; text = "Wednesday · 9:00 am"; ObjectID = "dAp-bl-iXT"; */
+"dAp-bl-iXT.text" = "Wednesday · 9:00 am";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "ddI-gE-Wwb"; */
+"ddI-gE-Wwb.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "Grass"; ObjectID = "eGC-ab-VVM"; */
+"eGC-ab-VVM.text" = "Grass";
+
+/* Class = "UIButton"; normalTitle = "Select"; ObjectID = "eI1-9P-c61"; */
+"eI1-9P-c61.normalTitle" = "Select";
+
+/* Class = "UILabel"; text = "left for voting"; ObjectID = "eZk-eU-C3l"; */
+"eZk-eU-C3l.text" = "left for voting";
+
+/* Class = "UILabel"; text = "Online Game"; ObjectID = "ehX-5T-JBI"; */
+"ehX-5T-JBI.text" = "Online Game";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "ejh-PZ-6wq"; */
+"ejh-PZ-6wq.text" = "xavierperalta";
+
+/* Class = "UIButton"; normalTitle = "Submit review"; ObjectID = "erp-Wv-Y3l"; */
+"erp-Wv-Y3l.normalTitle" = "Submit review";
+
+/* Class = "UILabel"; text = "6 DRI"; ObjectID = "eyw-Fa-YWO"; */
+"eyw-Fa-YWO.text" = "6 DRI";
+
+/* Class = "UIButton"; normalTitle = "Withdraw"; ObjectID = "fVa-4M-WLr"; */
+"fVa-4M-WLr.normalTitle" = "Withdraw";
+
+/* Class = "UILabel"; text = "Man of the match"; ObjectID = "fib-Yw-zAM"; */
+"fib-Yw-zAM.text" = "Man of the match";
+
+/* Class = "UIButton"; normalTitle = "Select All"; ObjectID = "frf-5u-C7S"; */
+"frf-5u-C7S.normalTitle" = "Select All";
+
+/* Class = "UILabel"; text = "Players rating will help them in drafting and maintaining their overall score"; ObjectID = "gS5-Kl-tvH"; */
+"gS5-Kl-tvH.text" = "Players rating will help them in drafting and maintaining their overall score";
+
+/* Class = "UILabel"; text = "Announcement title"; ObjectID = "gaG-e3-EBB"; */
+"gaG-e3-EBB.text" = "Announcement title";
+
+/* Class = "UILabel"; text = "Goal Keeping"; ObjectID = "hOC-5b-LXL"; */
+"hOC-5b-LXL.text" = "Goal Keeping";
+
+/* Class = "UILabel"; text = "22:10:56"; ObjectID = "hXb-hq-cWk"; */
+"hXb-hq-cWk.text" = "22:10:56";
+
+/* Class = "UILabel"; text = "RB"; ObjectID = "hcn-TV-NR0"; */
+"hcn-TV-NR0.text" = "RB";
+
+/* Class = "UILabel"; text = "Send to"; ObjectID = "hgX-Qw-iPZ"; */
+"hgX-Qw-iPZ.text" = "Send to";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "hkK-L1-VZS"; */
+"hkK-L1-VZS.text" = "CF";
+
+/* Class = "UILabel"; text = "Year of birth"; ObjectID = "hyX-NA-Ijj"; */
+"hyX-NA-Ijj.text" = "Year of birth";
+
+/* Class = "UILabel"; text = "0.2 km away"; ObjectID = "i00-mN-REv"; */
+"i00-mN-REv.text" = "0.2 km away";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "i4h-Sg-QPd"; */
+"i4h-Sg-QPd.text" = "4.5";
+
+/* Class = "UILabel"; text = "Chat group"; ObjectID = "iB0-rf-qzH"; */
+"iB0-rf-qzH.text" = "Chat group";
+
+/* Class = "UILabel"; text = "Description"; ObjectID = "iGk-uW-rLa"; */
+"iGk-uW-rLa.text" = "Description";
+
+/* Class = "UIButton"; normalTitle = "Remove Players"; ObjectID = "iPr-6Z-d23"; */
+"iPr-6Z-d23.normalTitle" = "Remove Players";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "jgn-NS-TDs"; */
+"jgn-NS-TDs.text" = "80 %";
+
+/* Class = "UIButton"; normalTitle = "View Directions"; ObjectID = "jvz-3x-HAa"; */
+"jvz-3x-HAa.normalTitle" = "View Directions";
+
+/* Class = "UILabel"; text = "CFC"; ObjectID = "jxC-Is-3L7"; */
+"jxC-Is-3L7.text" = "CFC";
+
+/* Class = "UILabel"; text = "6 GKR"; ObjectID = "k8y-pI-EyP"; */
+"k8y-pI-EyP.text" = "6 GKR";
+
+/* Class = "UIButton"; normalTitle = "Voted"; ObjectID = "kGL-G3-0T7"; */
+"kGL-G3-0T7.normalTitle" = "Voted";
+
+/* Class = "UILabel"; text = "You have already voted but voting period has not ended yet"; ObjectID = "kVl-c8-m6K"; */
+"kVl-c8-m6K.text" = "You have already voted but voting period has not ended yet";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "kbG-2D-p9D"; */
+"kbG-2D-p9D.text" = "4.5";
+
+/* Class = "UILabel"; text = "•"; ObjectID = "kgR-7G-TCN"; */
+"kgR-7G-TCN.text" = "•";
+
+/* Class = "UILabel"; text = "Game is postponed due to the heavy rainfall, so it is requestefodesfjnsdjkfn"; ObjectID = "lD6-ng-cvb"; */
+"lD6-ng-cvb.text" = "Game is postponed due to the heavy rainfall, so it is requestefodesfjnsdjkfn";
+
+/* Class = "UILabel"; text = "Stamina"; ObjectID = "lGI-d3-MWw"; */
+"lGI-d3-MWw.text" = "Stamina";
+
+/* Class = "UILabel"; text = "Total Payment"; ObjectID = "lSF-xT-2rK"; */
+"lSF-xT-2rK.text" = "Total Payment";
+
+/* Class = "UILabel"; text = "left for voting"; ObjectID = "las-tr-K0D"; */
+"las-tr-K0D.text" = "left for voting";
+
+/* Class = "UILabel"; text = "Receipt"; ObjectID = "lcQ-Mc-dQw"; */
+"lcQ-Mc-dQw.text" = "Receipt";
+
+/* Class = "UILabel"; text = "Select Captains"; ObjectID = "lex-bS-usA"; */
+"lex-bS-usA.text" = "Select Captains";
+
+/* Class = "UILabel"; text = "150 SAR"; ObjectID = "lvB-Ob-5gg"; */
+"lvB-Ob-5gg.text" = "150 SAR";
+
+/* Class = "UILabel"; text = "Players"; ObjectID = "m1X-DD-yqq"; */
+"m1X-DD-yqq.text" = "Players";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "mAg-07-V7S"; */
+"mAg-07-V7S.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "mVP-v3-udH"; */
+"mVP-v3-udH.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "Select player to rate"; ObjectID = "maB-FW-CuW"; */
+"maB-FW-CuW.text" = "Select player to rate";
+
+/* Class = "UILabel"; text = "Voting list"; ObjectID = "me4-aN-CsD"; */
+"me4-aN-CsD.text" = "Voting list";
+
+/* Class = "UILabel"; text = "Standby"; ObjectID = "mmN-GD-hun"; */
+"mmN-GD-hun.text" = "Standby";
+
+/* Class = "UILabel"; text = "24 Votes"; ObjectID = "mpc-0R-qEM"; */
+"mpc-0R-qEM.text" = "24 Votes";
+
+/* Class = "UIButton"; normalTitle = "Pending"; ObjectID = "mtQ-Zg-Lnp"; */
+"mtQ-Zg-Lnp.normalTitle" = "Pending";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "mzo-iS-fay"; */
+"mzo-iS-fay.text" = "80 %";
+
+/* Class = "UIButton"; normalTitle = "Decline"; ObjectID = "n1N-hE-eU4"; */
+"n1N-hE-eU4.normalTitle" = "Decline";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "nBQ-tP-LAz"; */
+"nBQ-tP-LAz.text" = "4.5";
+
+/* Class = "UIButton"; normalTitle = "Select"; ObjectID = "nEy-YJ-b88"; */
+"nEy-YJ-b88.normalTitle" = "Select";
+
+/* Class = "UILabel"; text = "Accepted"; ObjectID = "ngD-Oa-clu"; */
+"ngD-Oa-clu.text" = "Accepted";
+
+/* Class = "UILabel"; text = "CFC"; ObjectID = "nse-UP-bU5"; */
+"nse-UP-bU5.text" = "CFC";
+
+/* Class = "UIButton"; normalTitle = "Left"; ObjectID = "oEd-2J-6YA"; */
+"oEd-2J-6YA.normalTitle" = "Left";
+
+/* Class = "UILabel"; text = "My games calender"; ObjectID = "oj1-NF-n6G"; */
+"oj1-NF-n6G.text" = "My games calender";
+
+/* Class = "UILabel"; text = "5/75"; ObjectID = "on9-Mz-nGG"; */
+"on9-Mz-nGG.text" = "5/75";
+
+/* Class = "UILabel"; text = "left for voting"; ObjectID = "owI-MQ-RjX"; */
+"owI-MQ-RjX.text" = "left for voting";
+
+/* Class = "UILabel"; text = "Do you want to select these players as captains? "; ObjectID = "p0M-lw-eqg"; */
+"p0M-lw-eqg.text" = "Do you want to select these players as captains? ";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "pMD-qm-6mB"; */
+"pMD-qm-6mB.text" = "CF";
+
+/* Class = "UILabel"; text = "Announcements"; ObjectID = "pNQ-BW-Ksm"; */
+"pNQ-BW-Ksm.text" = "Announcements";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "pNn-Vy-mVo"; */
+"pNn-Vy-mVo.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "pbn-re-4Yk"; */
+"pbn-re-4Yk.text" = "Revenge match";
+
+/* Class = "UILabel"; text = "Rate field"; ObjectID = "pho-nX-CWY"; */
+"pho-nX-CWY.text" = "Rate field";
+
+/* Class = "UIButton"; normalTitle = "View details"; ObjectID = "piX-Zd-HUe"; */
+"piX-Zd-HUe.normalTitle" = "View details";
+
+/* Class = "UILabel"; text = "0.2 km away"; ObjectID = "pnn-cd-SqQ"; */
+"pnn-cd-SqQ.text" = "0.2 km away";
+
+/* Class = "UILabel"; text = "Stand By"; ObjectID = "ptL-sO-MED"; */
+"ptL-sO-MED.text" = "Stand By";
+
+/* Class = "UILabel"; text = "--"; ObjectID = "qKy-Mj-9ZX"; */
+"qKy-Mj-9ZX.text" = "--";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "qL1-yY-cR4"; */
+"qL1-yY-cR4.text" = "80 %";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "rNU-oK-98h"; */
+"rNU-oK-98h.text" = "CF";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "rak-Yk-ijP"; */
+"rak-Yk-ijP.text" = "CF";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "ro4-lZ-hik"; */
+"ro4-lZ-hik.text" = "Label";
+
+/* Class = "UILabel"; text = "SAR 0 "; ObjectID = "rpC-fg-vF2"; */
+"rpC-fg-vF2.text" = "SAR 0 ";
+
+/* Class = "UILabel"; text = "23.5%"; ObjectID = "s7k-Lf-UVE"; */
+"s7k-Lf-UVE.text" = "23.5%";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "sD9-3Y-q0j"; */
+"sD9-3Y-q0j.text" = "Revenge match";
+
+/* Class = "UILabel"; text = "left for voting"; ObjectID = "sL2-IK-5A3"; */
+"sL2-IK-5A3.text" = "left for voting";
+
+/* Class = "UILabel"; text = "Game Ended"; ObjectID = "syM-va-77y"; */
+"syM-va-77y.text" = "Game Ended";
+
+/* Class = "UILabel"; text = "Your vote makes future games more competitive and helps players enhance their football CV"; ObjectID = "t5G-0L-S04"; */
+"t5G-0L-S04.text" = "Your vote makes future games more competitive and helps players enhance their football CV";
+
+/* Class = "UILabel"; text = "Remaining"; ObjectID = "t7l-Hh-iHc"; */
+"t7l-Hh-iHc.text" = "Remaining";
+
+/* Class = "UILabel"; text = "5/75"; ObjectID = "tVn-PZ-IwS"; */
+"tVn-PZ-IwS.text" = "5/75";
+
+/* Class = "UILabel"; text = "Players"; ObjectID = "tbJ-VW-nle"; */
+"tbJ-VW-nle.text" = "Players";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "te9-ch-xHx"; */
+"te9-ch-xHx.text" = "4.5";
+
+/* Class = "UILabel"; text = "Payment Pending"; ObjectID = "u1A-1g-ISY"; */
+"u1A-1g-ISY.text" = "Payment Pending";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "uOB-qB-hmb"; */
+"uOB-qB-hmb.text" = "80 %";
+
+/* Class = "UILabel"; text = "80 %"; ObjectID = "ucx-lG-7zo"; */
+"ucx-lG-7zo.text" = "80 %";
+
+/* Class = "UILabel"; text = "Online Game"; ObjectID = "ufo-35-cMG"; */
+"ufo-35-cMG.text" = "Online Game";
+
+/* Class = "UILabel"; text = "6 PAC"; ObjectID = "usG-oj-ulZ"; */
+"usG-oj-ulZ.text" = "6 PAC";
+
+/* Class = "UIButton"; normalTitle = "Yes"; ObjectID = "utB-XZ-qFy"; */
+"utB-XZ-qFy.normalTitle" = "Yes";
+
+/* Class = "UILabel"; text = "CAM"; ObjectID = "v9b-gf-vQY"; */
+"v9b-gf-vQY.text" = "CAM";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "vYQ-Ka-jqF"; */
+"vYQ-Ka-jqF.text" = "4.5";
+
+/* Class = "UILabel"; text = "Date : 27 July"; ObjectID = "vn9-5U-F1J"; */
+"vn9-5U-F1J.text" = "Date : 27 July";
+
+/* Class = "UILabel"; text = "RB"; ObjectID = "vqP-Wz-qaZ"; */
+"vqP-Wz-qaZ.text" = "RB";
+
+/* Class = "UILabel"; text = "Flag Players"; ObjectID = "weu-CI-QGf"; */
+"weu-CI-QGf.text" = "Flag Players";
+
+/* Class = "UILabel"; text = "  "; ObjectID = "wxK-J0-sXZ"; */
+"wxK-J0-sXZ.text" = "  ";
+
+/* Class = "UILabel"; text = "Choose Man of the Match"; ObjectID = "wyN-7x-Pc4"; */
+"wyN-7x-Pc4.text" = "Choose Man of the Match";
+
+/* Class = "UILabel"; text = "CAM"; ObjectID = "xUV-fB-mja"; */
+"xUV-fB-mja.text" = "CAM";
+
+/* Class = "UILabel"; text = "June"; ObjectID = "ywB-Te-Mlk"; */
+"ywB-Te-Mlk.text" = "June";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "yzh-vR-BUN"; */
+"yzh-vR-BUN.normalTitle" = "Cancel";
+
+/* Class = "UIButton"; normalTitle = "8"; ObjectID = "z88-dO-z8G"; */
+"z88-dO-z8G.normalTitle" = "8";
+
+/* Class = "UILabel"; text = "game title"; ObjectID = "zYJ-pl-Fmt"; */
+"zYJ-pl-Fmt.text" = "game title";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "zcl-ds-llY"; */
+"zcl-ds-llY.normalTitle" = "Save";
+
+/* Class = "UILabel"; text = "+9128934584"; ObjectID = "zgx-N8-LME"; */
+"zgx-N8-LME.text" = "+9128934584";

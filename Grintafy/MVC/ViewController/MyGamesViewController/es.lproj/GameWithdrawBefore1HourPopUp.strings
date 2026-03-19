@@ -1,0 +1,9 @@
+
+/* Class = "UILabel"; text = "You cannot withdraw from the Game within 1 hour before its start time. If you do not show up, the organizer will mark you as Noshow."; ObjectID = "LXY-K9-ffF"; */
+"LXY-K9-ffF.text" = "Please note that you cannot withdraw from the game within one hour before it starts, and the payment will not be refunded if already made.In case of your absence, you will be marked as a no-show";
+
+/* Class = "UIButton"; normalTitle = "No Just Withdraw"; ObjectID = "Ncd-ra-ATK"; */
+"Ncd-ra-ATK.normalTitle" = "Withdraw";
+
+/* Class = "UIButton"; normalTitle = "keep Joining The Game"; ObjectID = "Ybv-a7-kxM"; */
+"Ybv-a7-kxM.normalTitle" = "Keep Joining The Game";

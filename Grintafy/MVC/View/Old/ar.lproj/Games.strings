@@ -1,0 +1,210 @@
+
+//Rate a player
+"oaB-1A-tZ4.text" = "قيم اللاعب";
+
+//How you want to
+"JiC-Dg-NPZ.text" = "كيف تريد";
+
+"wJj-mp-3f8.text" = "تقييم اللاعب ؟";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "o0r-6Q-SYq"; */
+"o0r-6Q-SYq.normalTitle" = "ابدا تمرين";
+
+/* Class = "UILabel"; text = "Price: SAR 0"; ObjectID = "0GB-pk-vqS"; */
+"0GB-pk-vqS.text" = "Price: SAR 0";
+
+/* Class = "UIButton"; normalTitle = "0"; ObjectID = "4Bq-ju-nKm"; */
+"4Bq-ju-nKm.normalTitle" = "0";
+
+/* Class = "UITabBarItem"; title = "My Games"; ObjectID = "4h4-Xy-DCu"; */
+"4h4-Xy-DCu.title" = "تماريني";
+
+/* Class = "UILabel"; text = "0.2 km away"; ObjectID = "61I-23-1xC"; */
+"61I-23-1xC.text" = "0.2 km away";
+
+/* Class = "UILabel"; text = "Wednesday · 9:00 am"; ObjectID = "8U5-0b-i7A"; */
+"8U5-0b-i7A.text" = "Wednesday · 9:00 am";
+
+/* Class = "UIButton"; normalTitle = "Create a game"; ObjectID = "94s-6t-TFt"; */
+"94s-6t-TFt.normalTitle" = "ابدا تمرين";
+
+/* Class = "UILabel"; text = "Date : 27 July"; ObjectID = "9vF-Z7-uCz"; */
+"9vF-Z7-uCz.text" = "Date : 27 July";
+
+/* Class = "UIButton"; normalTitle = "Join"; ObjectID = "A28-rQ-9TD"; */
+"A28-rQ-9TD.normalTitle" = "انضم";
+
+/* Class = "UILabel"; text = "Played"; ObjectID = "BIK-Nw-MOH"; */
+"BIK-Nw-MOH.text" = "التمارين السابقة";
+
+/* Class = "UILabel"; text = "Game invites"; ObjectID = "CaV-TM-PsU"; */
+"CaV-TM-PsU.text" = "الدعوات";
+
+/* Class = "UILabel"; text = "No, upcoming games.You have not joined any game yet"; ObjectID = "ELW-iz-NSF"; */
+"ELW-iz-NSF.text" = "لا يوجد تمارين قادمه، لم تطلب المشاركة في اي تمرين";
+
+/* Class = "UILabel"; text = "Date : 27 July"; ObjectID = "IX8-zs-Zbf"; */
+"IX8-zs-Zbf.text" = "Date : 27 July";
+
+/* Class = "UILabel"; text = "0.2 km away"; ObjectID = "J5z-gH-UFo"; */
+"J5z-gH-UFo.text" = "0.2 km away";
+
+/* Class = "UIButton"; normalTitle = "Rate"; ObjectID = "JbD-pS-1xo"; */
+"JbD-pS-1xo.normalTitle" = "قيم";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "KOD-Q8-bBl"; */
+"KOD-Q8-bBl.text" = "0";
+
+
+/* Class = "UILabel"; text = "1000"; ObjectID = "Mc0-01-KIb"; */
+"Mc0-01-KIb.text" = "1000";
+
+/* Class = "UIButton"; normalTitle = "Discover games"; ObjectID = "MwH-Ei-3av"; */
+"MwH-Ei-3av.normalTitle" = "اكتشف تمارين";
+
+/* Class = "UIButton"; normalTitle = "Join"; ObjectID = "OYx-SO-2eX"; */
+"OYx-SO-2eX.normalTitle" = "انضم";
+
+/* Class = "UILabel"; text = "Upcoming"; ObjectID = "QTS-6G-KQQ"; */
+"QTS-6G-KQQ.text" = "التمارين القادمة";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "Sog-04-aa3"; */
+"Sog-04-aa3.text" = "Revenge match";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "TS0-pU-EdL"; */
+"TS0-pU-EdL.text" = "Revenge match";
+
+/* Class = "UILabel"; text = "Game requests"; ObjectID = "WqY-nH-HFu"; */
+"WqY-nH-HFu.text" = "طلباتي للعب";
+
+/* Class = "UILabel"; text = "Date : 27 July"; ObjectID = "Ww8-Zm-kz6"; */
+"Ww8-Zm-kz6.text" = "Date : 27 July";
+
+/* Class = "UILabel"; text = "Joined"; ObjectID = "YMt-5N-05t"; */
+"YMt-5N-05t.text" = "انضم";
+
+
+
+/* Class = "UILabel"; text = "View downloaded live games"; ObjectID = "ahG-jd-c0w"; */
+"ahG-jd-c0w.text" = "View downloaded live games";
+
+/* Class = "UILabel"; text = "0.2 km away"; ObjectID = "cil-GP-yZ2"; */
+"cil-GP-yZ2.text" = "0.2 km away";
+
+
+
+/* Class = "UILabel"; text = "My games"; ObjectID = "dul-pe-BWW"; */
+"dul-pe-BWW.text" = "نشاطاتي";
+
+/* Class = "UILabel"; text = "You have not created any game yetYou have not created any game yet"; ObjectID = "eae-nw-zvl"; */
+"eae-nw-zvl.text" = "هنا عالم تمارينك! جميع التمارين الخاصه بك تظهر هنا";
+
+/* Class = "UILabel"; text = "Created"; ObjectID = "hck-9K-pFX"; */
+"hck-9K-pFX.text" = "التمارين المنشأه";
+//Summary Rating
+"mHJ-jK-p5X.text" = "تقييم سريع";
+//Processing & convenience fees
+"OsN-z1-4i7.text" = "رسوم معالجة الطلب";
+//"Game Price"
+"10d-zc-ZCL.text" = "مبلغ التمرين";
+//Organizer name
+"Ydw-xd-6sN.text" = "اسم المنظم";
+//Total
+"aJg-Sb-6cq.text" = "اجمالي";
+//Payment ID
+"yQf-uO-zdJ.text" = "معرف الدفع";
+//Your Payment has been done.
+"1QW-Kn-bec.text" = "تم الدفع.";
+//Thank You!
+"OUI-MV-Rzg.text" = "شكراً لك!";
+//Detailed Rating
+"PPl-PD-pRb.text" = "تقييم مفصل";
+//Submit review
+"VnY-Hg-TLp.normalTitle" = "حفظ التقييم";
+//Game Details
+"by5-3Q-myF.text" = "تفاصيل التمرين";
+//Left for Voting
+"g75-8x-h6R.text" = "متبقي على انتهاء التصويت";
+//Left for Voting
+"EiW-Bo-qgf.text" = "متبقي على انتهاء التصويت";
+//Game Details
+"Pbh-aT-7TB.text" = "تفاصيل التمرين";
+//Game Details
+"by5-3Q-myF.text" = "تفاصيل التمرين";
+/* Class = "UILabel"; text = "Requests"; ObjectID = "odM-Og-n9j"; */
+"odM-Og-n9j.text" = "طلبات";
+/* Class = "UILabel"; text = "Wednesday · 9:00 am"; ObjectID = "v3k-4c-mOB"; */
+"v3k-4c-mOB.text" = "Wednesday · 9:00 am";
+/* Class = "UIButton"; normalTitle = "0"; ObjectID = "v9Q-bQ-QaN"; */
+"v9Q-bQ-QaN.normalTitle" = "0";
+/* Class = "UILabel"; text = "Price: SAR 0"; ObjectID = "wDV-wg-J4v"; */
+"wDV-wg-J4v.text" = "Price: SAR 0";
+/* Class = "UILabel"; text = "Invites"; ObjectID = "wwD-HX-Rlh"; */
+"wwD-HX-Rlh.text" = "دعوات";
+/* Class = "UILabel"; text = "Price: SAR 0"; ObjectID = "xgj-DM-6pF"; */
+"xgj-DM-6pF.text" = "Price: SAR 0";
+"4sM-Hb-n5N.text" = "الرقم الضريبي";
+
+
+
+"5UG-BL-Zdq.text" = "بانتظار الدفع";
+
+"VYh-W5-7SI.text" = "نشاطاتي";
+
+"EKB-HG-gwQ.normalTitle" = "التمارين";
+
+"7Xm-Vp-tG3.normalTitle" = "تجارب الأداء";
+
+"7YA-cl-9X1.normalTitle" = "الحجوزات";
+
+"KWR-hZ-WBR.normalTitle" = "سجل العمليات";
+
+"Rcl-3K-3CF.normalTitle" = "الملاعب المفضلة";
+
+"GSk-QZ-php.text" = "مكتملة";//Completed
+
+"NDH-qM-SGH.text" = "تجارب الأداء القادمة";
+
+"c7C-tS-gFg.text" = "تجارب الأداء المنشأه";
+
+"brN-Ll-1Zk.text" = "لم تقم بانشاء تجرية أداء ";
+
+"ybn-4s-IlX.normalTitle" = "إنشاء تجربة أداء ";
+
+"4sj-L3-zua.text" = "طلبات الانضمام إلى تجارب الأداء ";
+
+"u0e-eG-Nn9.text" = "دعوات الانضمام إلى تجارب الأداء ";
+
+"EGK-kb-HaY.text" = "في انتظار الدفع";
+
+"eKX-5x-zby.text" = "لا يوجد لديك تجارب أداء قادمة ، انضم إلى تجارب الأداء ";
+
+"sfQ-he-zkR.normalTitle" = "انشئ تجربة أداء";
+
+"0pZ-cX-3re.normalTitle" = "اكتشف تجارب الأداء";
+
+"eL0-gC-UQT.text" = "قادمة";
+
+"l9C-Sm-hC0.text" = "سابقة";
+
+"p8R-iu-nmZ.text" = "لا يوجد لديك حجز مسبق";
+
+"R00-d5-Vzj.text" = "خصم";
+
+"87e-R4-tIR.text" = "لا يوجد لديك حجز مسبق";
+
+"cDA-4V-ew3.text" = "لا يوجد لديك تجارب أداء قادمة ، انضم إلى تجارب الأداء ";
+
+"pK8-2O-R9m.normalTitle" = "احجز ملعب"; //Discover fields to book
+
+"jpn-ZD-uej.normalTitle" = "فيديوهاتي المفضلة"; // My Liked Videos
+
+"Wz6-p5-slR.text" = "طلباتي للعب";//Requests
+"lvx-YT-Pt4.text" = "الدعوات";//Invites
+"fg4-rp-tpT.text" = "بانتظار الدفع";//Pending Payments
+
+"gTY-VV-Hvs.text" = "طلباتي للعب";//Requests
+"WB8-MB-6Q8.text" = "الدعوات";//Invites
+"ma1-Lm-Lmu.text" = "بانتظار الدفع";//Pending Payments
+"lXi-HM-Q0B.normalTitle" = "المعسكرات"; //My camps
+"VcU-sv-yBR.text" = "الإجمالي بعد الخصم"; //Total after discount

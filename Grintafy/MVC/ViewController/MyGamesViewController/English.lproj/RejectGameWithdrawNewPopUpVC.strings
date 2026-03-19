@@ -1,0 +1,9 @@
+
+/* Class = "UILabel"; text = "Would you like to give a reason for withdrawing from the game?"; ObjectID = "BtY-td-hE7"; */
+"BtY-td-hE7.text" = "Are you sure you want to withdraw?\nPlease note: If the fees were paid online, the amount will be refunded as soon as possible";
+
+/* Class = "UIButton"; normalTitle = "Withdraw"; ObjectID = "Tzf-Oh-STE"; */
+"Tzf-Oh-STE.normalTitle" = "Withdraw";
+
+/* Class = "UIButton"; normalTitle = "keep Joining The Game"; ObjectID = "Vnt-1y-1Uf"; */
+"Vnt-1y-1Uf.normalTitle" = "Keep Joining The Game";

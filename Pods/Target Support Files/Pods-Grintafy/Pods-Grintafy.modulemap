@@ -1,0 +1,6 @@
+framework module Pods_Grintafy {
+  umbrella header "Pods-Grintafy-umbrella.h"
+
+  export *
+  module * { export * }
+}

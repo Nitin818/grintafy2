@@ -1,0 +1,263 @@
+/* Class = "UILabel"; text = "Book field for this game"; ObjectID = "0iF-00-Mba"; */
+"0iF-00-Mba.text" = "احجز ملعب لهذا التمرين";
+
+/* Class = "UIButton"; normalTitle = "Following"; ObjectID = "1EX-1b-MSg"; */
+"1EX-1b-MSg.normalTitle" = "متابع";
+
+/* Class = "UIButton"; normalTitle = "Following"; ObjectID = "1EX-1b-MSg"; */
+"1EX-1b-MSg.normalTitle" = "متابع";
+
+/* Class = "UILabel"; text = "No Data Available"; ObjectID = "2hG-rm-SI1"; */
+"2hG-rm-SI1.text" = "لا يوجد بيانات";
+
+/* Class = "UILabel"; text = "Select the player joining requirements"; ObjectID = "2lX-nd-sXA"; */
+"2lX-nd-sXA.text" = "مراكز اللاعبين المطلوبه";
+
+/* Class = "UILabel"; text = "Duration"; ObjectID = "4hq-zB-NmA"; */
+"4hq-zB-NmA.text" = "المدة الزمنية";
+
+/* Class = "UIButton"; normalTitle = "Select location"; ObjectID = "4Z0-5m-y5C"; */
+"4Z0-5m-y5C.normalTitle" = "اختر المكان";
+
+/* Class = "UIButton"; normalTitle = "Skip"; ObjectID = "5bY-ft-Feb"; */
+"5bY-ft-Feb.normalTitle" = "تخطي";
+
+/* Class = "UISearchBar"; placeholder = "Search here"; ObjectID = "5Xq-Os-2OB"; */
+"5Xq-Os-2OB.placeholder" = "ابحث";
+
+/* Class = "UILabel"; text = "Time"; ObjectID = "6Kf-SR-vMh"; */
+"6Kf-SR-vMh.text" = "الوقت";
+
+/* Class = "UIButton"; normalTitle = "Recent"; ObjectID = "8GG-0x-J6V"; */
+"8GG-0x-J6V.normalTitle" = "لعبت معهم";
+
+/* Class = "UIButton"; normalTitle = "Invite"; ObjectID = "9Kt-YO-UN3"; */
+"9Kt-YO-UN3.normalTitle" = "دعوه";
+
+/* Class = "UILabel"; text = "@huntsam"; ObjectID = "9x5-ND-wyT"; */
+"9x5-ND-wyT.text" = "@huntsam";
+
+/* Class = "UILabel"; text = "No.of players needed"; ObjectID = "AaJ-NX-q9b"; */
+"AaJ-NX-q9b.text" = "عدد اللاعبين المطلوبين";
+
+/* Class = "UIButton"; normalTitle = "Followers"; ObjectID = "ABc-qp-fEn"; */
+"ABc-qp-fEn.normalTitle" = "متابعون";
+
+/* Class = "UILabel"; text = "Whats app"; ObjectID = "ajK-7E-r1Q"; */
+"ajK-7E-r1Q.text" = "واتس اب";
+
+/* Class = "UILabel"; text = "Enter the game details below"; ObjectID = "bEI-Af-1N9"; */
+"bEI-Af-1N9.text" = "ادخل تفاصيل التمرين";
+
+/* Class = "UILabel"; text = "Match type"; ObjectID = "BnA-VH-458"; */
+"BnA-VH-458.text" = "نوع التجربه";
+
+/* Class = "UILabel"; text = "@huntsam"; ObjectID = "cW3-gK-jnL"; */
+"cW3-gK-jnL.text" = "@huntsam";
+
+/* Class = "UILabel"; text = "Payment successful"; ObjectID = "DFy-ng-fnu"; */
+"DFy-ng-fnu.text" = "تم الدفع بنجاح";
+
+/* Class = "UIButton"; normalTitle = "Select All"; ObjectID = "ehM-fr-g7p"; */
+"ehM-fr-g7p.normalTitle" = "اختر الكل";
+
+/* Class = "UIButton"; selectedTitle = "Clear All"; ObjectID = "ehM-fr-g7p"; */
+"ehM-fr-g7p.selectedTitle" = "مسح الكل";
+
+/* Class = "UIButton"; normalTitle = "Book a new field"; ObjectID = "ekO-E6-DCw"; */
+"ekO-E6-DCw.normalTitle" = "احجز ملعب جديد";
+
+/* Class = "UILabel"; text = "4 Jul 2017"; ObjectID = "eOO-wJ-dXH"; */
+"eOO-wJ-dXH.text" = "4 Jul 2017";
+
+/* Class = "UIButton"; normalTitle = "Skip"; ObjectID = "fLt-fR-JN4"; */
+"fLt-fR-JN4.normalTitle" = "تخطي";
+
+/* Class = "UIButton"; normalTitle = "Post"; ObjectID = "fOC-oc-UcI"; */
+"fOC-oc-UcI.normalTitle" = "ارسل";
+
+/* Class = "UIButton"; normalTitle = "Invite"; ObjectID = "gbc-ER-d4B"; */
+"gbc-ER-d4B.normalTitle" = "دعوه";
+
+/* Class = "UITextField"; placeholder = "Enter game title"; ObjectID = "ge6-ak-g16"; */
+"ge6-ak-g16.placeholder" = "ادخل اسم التمرين";
+
+/* Class = "UITextField"; placeholder = "Enter Game Duration (hrs)"; ObjectID = "ggj-rR-rAp"; */
+"ggj-rR-rAp.placeholder" = " أدخل مدة اللعبة (ساعة) ";
+
+/* Class = "UILabel"; text = "Invite all players"; ObjectID = "gSi-0X-571"; */
+"gSi-0X-571.text" = "ادعو كل اللاعبين";
+
+/* Class = "UIButton"; normalTitle = "Tap to upload cover photo"; ObjectID = "GTd-FY-fMi"; */
+"GTd-FY-fMi.normalTitle" = "اضغط لاضافه صوره غلاف";
+
+/* Class = "UITextField"; placeholder = "Field"; ObjectID = "gV2-Jm-Nmw"; */
+"gV2-Jm-Nmw.placeholder" = "كم القطه؟ ادخل صفر لو مافي";
+
+/* Class = "UILabel"; text = "Field type"; ObjectID = "GYU-Up-z72"; */
+"GYU-Up-z72.text" = "نوع الملعب";
+
+/* Class = "UIButton"; normalTitle = "jj"; ObjectID = "hG7-2Y-jYs"; */
+"hG7-2Y-jYs.normalTitle" = "jj";
+
+/* Class = "UILabel"; text = "05:00 pm "; ObjectID = "hWb-BD-HfC"; */
+"hWb-BD-HfC.text" = "05:00 pm ";
+
+/* Class = "UILabel"; text = "Paid"; ObjectID = "iSc-bs-1b8"; */
+"iSc-bs-1b8.text" = "مدفوع";
+
+/* Class = "UILabel"; text = "Invite players from"; ObjectID = "J1L-pr-rU0"; */
+"J1L-pr-rU0.text" = "أدعو لاعبين للتمرين";
+
+/* Class = "UILabel"; text = "Invite players from nearby area"; ObjectID = "o2C-Tb-rkd"; */
+"o2C-Tb-rkd.text" = "ادعوا اصدقائك للتمرين";
+
+/* Class = "UILabel"; text = "Select the range you want to send invitation to the players"; ObjectID = "pcm-55-eKd"; */
+/*"pcm-55-eKd.text" = "اخر بعد اللاعبين عن مكان التمرين لإرسال الدعوة لهم";*/
+"pcm-55-eKd.text" = "تريد أن تدعوا لاعبين أكثر؟
+يجب الإشتراك في قرنتافاي بلس للحصول على الخاصية التالية :  دعوة الاعبين ضمن نطاق 10 كيلومتر للانضمام إلى تمارينك .
+";
+/* Class = "UILabel"; text = "players found"; ObjectID = "LnM-T9-JfZ"; */
+"LnM-T9-JfZ.text" = "تم العثور على لاعبين";
+
+/* Class = "UILabel"; text = "Enter the game schedule and type"; ObjectID = "jBm-8d-XhZ"; */
+"jBm-8d-XhZ.text" = "ادخل تاريخ و نوع التمرين";
+
+/* Class = "UIButton"; normalTitle = "Invite All"; ObjectID = "JFd-WO-la2"; */
+"JFd-WO-la2.normalTitle" = "ادعو الكل";
+
+/* Class = "UILabel"; text = "Players positions needed"; ObjectID = "jHV-UH-fho"; */
+"jHV-UH-fho.text" = "مركز اللاعبين المطلوب";
+
+/* Class = "UILabel"; text = "Age group"; ObjectID = "keh-W1-cgc"; */
+"keh-W1-cgc.text" = "اختر الفئه العمريه";
+
+/* Class = "UILabel"; text = "Date"; ObjectID = "kfZ-RD-WLm"; */
+"kfZ-RD-WLm.text" = "التاريخ";
+
+/* Class = "UILabel"; text = "Abdull al naem stadium"; ObjectID = "Kih-Jb-rnt"; */
+"Kih-Jb-rnt.text" = "Abdull al naem stadium";
+
+/* Class = "UILabel"; text = "Create pickup game"; ObjectID = "KiJ-6T-fXo"; */
+"KiJ-6T-fXo.text" = "انشئ تمرين";
+
+/* Class = "UIButton"; normalTitle = "Accepted"; ObjectID = "ko1-tq-vJ3"; */
+"ko1-tq-vJ3.normalTitle" = "أوافق";
+
+/* Class = "UILabel"; text = "8 - 60"; ObjectID = "lbw-oh-BaR"; */
+"lbw-oh-BaR.text" = "8 - 60";
+
+/* Class = "UILabel"; text = "SAR 35"; ObjectID = "Lps-ze-7hz"; */
+"Lps-ze-7hz.text" = "ريال 35";
+
+/* Class = "UILabel"; text = "Joined Players"; ObjectID = "MEQ-eN-q8G"; */
+"MEQ-eN-q8G.text" = "اللاعبين المنضمين";
+
+/* Class = "UILabel"; text = "Send to my groups"; ObjectID = "COw-MU-2TY"; */
+"COw-MU-2TY.text" = "اللاعبين المنضمين";
+
+/* Class = "UIButton"; normalTitle = "Submit and Invite People"; ObjectID = "mWk-Q6-WQC"; */
+"mWk-Q6-WQC.normalTitle" = "حفظ و ادعو لاعبين";
+
+/* Class = "UIButton"; normalTitle = "Send Invite"; ObjectID = "nvE-kl-mV0"; */
+"nvE-kl-mV0.normalTitle" = "أرسل دعوات";
+
+/* Class = "UITextField"; placeholder = "Enter Share price, zero if its free"; ObjectID = "myi-vT-TAf"; */
+"myi-vT-TAf.placeholder" = "ادخل المبلغ ، 0 اذا كان مجانا";
+
+/* Class = "UIButton"; normalTitle = "Invite people"; ObjectID = "NQ2-ic-ve0"; */
+"NQ2-ic-ve0.normalTitle" = "ادعو لاعبين";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "oDg-WK-lv3"; */
+"oDg-WK-lv3.normalTitle" = "الغاء";
+
+/* Class = "UIButton"; normalTitle = "Send"; ObjectID = "1L1-ep-JpS"; */
+"1L1-ep-JpS.normalTitle" = "ارسل";
+
+/* Class = "UILabel"; text = "Sam Hunt"; ObjectID = "p5v-sA-JSd"; */
+"p5v-sA-JSd.text" = "Sam Hunt";
+
+/* Class = "UILabel"; text = "Send invite to all the players"; ObjectID = "piM-BW-hhI"; */
+"piM-BW-hhI.text" = "ارسل دعوه لكل اللاعبين";
+
+/* Class = "UILabel"; text = "SAR 35"; ObjectID = "pMp-Py-6w1"; */
+"pMp-Py-6w1.text" = "ريال 35";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "QbB-zs-5hZ"; */
+"QbB-zs-5hZ.text" = "تحدي";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "Qwd-Wf-Vn9"; */
+"Qwd-Wf-Vn9.text" = "4.5";
+
+/* Class = "UILabel"; text = "Nearby area"; ObjectID = "qWp-LX-uKy"; */
+"qWp-LX-uKy.text" = "قريبين منك ";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "sNv-9V-Y1P"; */
+"sNv-9V-Y1P.text" = "تحدي";
+
+/* Class = "UILabel"; text = "Invite players to this game"; ObjectID = "sO0-zc-KOj"; */
+"sO0-zc-KOj.text" = "قم بدعوة لاعبين للتمرين";
+
+/* Class = "UILabel"; text = "552 Followers"; ObjectID = "U0u-fu-6ZO"; */
+"U0u-fu-6ZO.text" = "552 متابعون";
+
+/* Class = "UILabel"; text = "Sam Hunt"; ObjectID = "uai-6L-5gw"; */
+"uai-6L-5gw.text" = "Sam Hunt";
+
+/* Class = "UILabel"; text = "Field Name"; ObjectID = "UB5-jk-KBp"; */
+"UB5-jk-KBp.text" = "اسم الملعب";
+
+/* Class = "UILabel"; text = "Or select already booked"; ObjectID = "uK7-Gs-dZw"; */
+"uK7-Gs-dZw.text" = "او اختر ملعب محجوز";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "uwq-Cl-8Ri"; */
+"uwq-Cl-8Ri.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "No Data Available"; ObjectID = "vo4-To-KIe"; */
+"vo4-To-KIe.text" = "لا يوجد بيانات";
+
+/* Class = "UIButton"; normalTitle = "jj"; ObjectID = "VYI-Ky-VYf"; */
+"VYI-Ky-VYf.normalTitle" = "jj";
+
+/* Class = "UILabel"; text = "Left"; ObjectID = "wx7-D3-hZh"; */
+"wx7-D3-hZh.text" = "متبقي";
+
+/* Class = "UIButton"; normalTitle = "Following"; ObjectID = "xBK-DX-PMO"; */
+"xBK-DX-PMO.normalTitle" = "يتابع";
+
+/* Class = "UIButton"; normalTitle = "Last game"; ObjectID = "xfA-xZ-DQW"; */
+"xfA-xZ-DQW.normalTitle" = "اخر تمرين";
+
+/* Class = "UILabel"; text = "18 joined"; ObjectID = "ZIn-9j-5bv"; */
+"ZIn-9j-5bv.text" = "18 منضمين";
+
+/* Class = "UIButton"; normalTitle = "Search people by username"; ObjectID = "ZOr-8p-mYl"; */
+"ZOr-8p-mYl.normalTitle" = "ابحث عن لاعبين باسم المستخدم";
+
+/* Class = "UILabel"; text = "My groups"; ObjectID = "zPr-Ed-RYr"; */
+"zPr-Ed-RYr.text" = "المجموعات";
+
+/* Class = "UILabel"; text = "Private game"; ObjectID = "ZzJ-NX-a9D"; */
+"ZzJ-NX-a9D.text" = "تمرين خاص";
+
+/* Class = "UILabel"; text = "Private game"; ObjectID = "Gsf-mQ-OES"; */
+"Gsf-mQ-OES.text" = "تفعيل قائمة الانتظار";
+
+"kr2-DI-gzu.normalTitle" = "تم";
+"Urc-zR-CNL.text" = "تفعيل المكالمات";
+"9uG-HJ-aJ2.text" = "انسخ معلومات التمرين السابق";
+//payment options
+"snt-qa-37k.text" = "طريقة الدفع";
+"Ixj-Ac-P5M.text" = "لاختيار طريقة الدفع الالكتروني يجب ان يكون وقت التمرين اكثر من 24 ساعة من وقت انشاء التمرين ويجب أن تكون العملة بالريال السعودي.";
+"gHo-PU-j53.text" = "لا يمكنك تعديل الفئه العمرية , يوجد لاعبين في التمرين";
+
+
+//Year
+"uwd-a6-7F2.text" = "سنة الميلاد";
+"aIN-bY-sDr.normalTitle" = "اختر سنة الميلاد";
+"fbo-zU-2a9.text" = "دعوة اللاعبين";
+"gYW-ns-nMc.text" = "تفاصيل التمرين";
+"hfc-S8-YSq.text" = "إعدادات التمرين";
+"Dij-d3-zcS.text" = "دعوة اللاعبين";
+"NQ2-ic-ve0.normalTitle" = "قم بالارسال و دعوة اللاعبين";
+"hLS-0t-BrI.text" = "اختر سنة الميلاد";

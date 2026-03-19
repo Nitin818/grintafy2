@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+        <array key="circular-book.otf">
+            <string>CircularStd-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="liveCommentCell" rowHeight="91" id="4tW-WO-vFx" customClass="LiveCommentCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="91"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="4tW-WO-vFx" id="ixG-ak-3cG">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="90.5"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_placeholder_B" translatesAutoresizingMaskIntoConstraints="NO" id="qpz-sb-m68">
+                        <rect key="frame" x="16" y="16" width="32" height="32"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="32" id="Nkd-TW-dhK"/>
+                            <constraint firstAttribute="width" constant="32" id="XSK-5m-ryb"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="16"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sandeep Sangwan" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="By2-HT-DXv">
+                        <rect key="frame" x="56" y="16" width="103" height="15.5"/>
+                        <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="12"/>
+                        <color key="textColor" white="0.0" alpha="0.60215111300000002" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1 min ago" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LPM-P9-SOO">
+                        <rect key="frame" x="308.5" y="16" width="50.5" height="15.5"/>
+                        <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                        <color key="textColor" white="0.0" alpha="0.40392230309999999" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalCompressionResistancePriority="755" text="Very interesting match going on between these awesome teams" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="R6u-4z-lve">
+                        <rect key="frame" x="56" y="31.5" width="295" height="59"/>
+                        <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                        <color key="textColor" white="0.0" alpha="0.8009417808" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="qpz-sb-m68" secondAttribute="bottom" constant="8" id="0Jp-xx-yS1"/>
+                    <constraint firstItem="R6u-4z-lve" firstAttribute="top" secondItem="By2-HT-DXv" secondAttribute="bottom" id="24s-ID-wPf"/>
+                    <constraint firstItem="By2-HT-DXv" firstAttribute="leading" secondItem="qpz-sb-m68" secondAttribute="trailing" constant="8" symbolic="YES" id="G1h-zE-TW3"/>
+                    <constraint firstItem="LPM-P9-SOO" firstAttribute="centerY" secondItem="By2-HT-DXv" secondAttribute="centerY" id="Nfh-le-6M8"/>
+                    <constraint firstItem="qpz-sb-m68" firstAttribute="leading" secondItem="ixG-ak-3cG" secondAttribute="leading" constant="16" id="PN6-JE-n0C"/>
+                    <constraint firstAttribute="trailing" secondItem="R6u-4z-lve" secondAttribute="trailing" constant="24" id="RBk-RA-LQo"/>
+                    <constraint firstItem="qpz-sb-m68" firstAttribute="top" secondItem="ixG-ak-3cG" secondAttribute="top" constant="16" id="bv8-CQ-81p"/>
+                    <constraint firstItem="By2-HT-DXv" firstAttribute="top" secondItem="qpz-sb-m68" secondAttribute="top" id="ebW-ay-1kt"/>
+                    <constraint firstAttribute="bottom" secondItem="R6u-4z-lve" secondAttribute="bottom" id="fG0-9T-IUX"/>
+                    <constraint firstAttribute="trailing" secondItem="LPM-P9-SOO" secondAttribute="trailing" constant="16" id="k95-3A-aqQ"/>
+                    <constraint firstItem="R6u-4z-lve" firstAttribute="leading" secondItem="qpz-sb-m68" secondAttribute="trailing" constant="8" symbolic="YES" id="ur9-wS-lI9"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="imgProfile" destination="qpz-sb-m68" id="cbf-W7-ss4"/>
+                <outlet property="lblComment" destination="R6u-4z-lve" id="bKi-fa-aPx"/>
+                <outlet property="lblTime" destination="LPM-P9-SOO" id="F56-oR-1yf"/>
+                <outlet property="lblUsername" destination="By2-HT-DXv" id="5FX-zx-NwO"/>
+            </connections>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ic_placeholder_B" width="48" height="48"/>
+    </resources>
+</document>

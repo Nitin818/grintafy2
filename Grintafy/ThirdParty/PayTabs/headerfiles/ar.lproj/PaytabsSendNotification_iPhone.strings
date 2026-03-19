@@ -1,0 +1,21 @@
+/* Class = "UITextField"; placeholder = "Customer Email"; ObjectID = "1nP-sX-kjU"; */
+"1nP-sX-kjU.placeholder" = "البريد الإلكتروني للعميل";
+
+/* Class = "UILabel"; text = "Do you want a receipt?"; ObjectID = "Fdk-90-upb"; */
+"Fdk-90-upb.text" = "هل تريد إيصالا؟";
+
+/* Class = "UITextField"; placeholder = "Customer Phone Number"; ObjectID = "HJX-s6-gLV"; */
+"HJX-s6-gLV.placeholder" = "رقم جوال العميل";
+
+/* Class = "UITextField"; text = "00973"; ObjectID = "HJX-s6-gLV"; */
+"HJX-s6-gLV.text" = "00973";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "K3x-4x-2sq"; */
+"K3x-4x-2sq.text" = "مسمى";
+
+/* Class = "UIButton"; normalTitle = "SEND"; ObjectID = "oPY-28-R4O"; */
+"oPY-28-R4O.normalTitle" = "ارسل";
+
+/* Class = "UIButton"; normalTitle = "No, Thank you"; ObjectID = "ZhU-fD-v6H"; */
+"ZhU-fD-v6H.normalTitle" = "لا، شكرا";
+

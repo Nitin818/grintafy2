@@ -1,0 +1,106 @@
+/* Class = "UILabel"; text = "Do you want to send notification to joined players?"; ObjectID = "5Mv-5L-rcf"; */
+"5Mv-5L-rcf.text" = "حابب ترسل اشعار لللعيبه ؟";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "9fG-bK-oa9"; */
+"9fG-bK-oa9.normalTitle" = "حفظ";
+
+/* Class = "UILabel"; text = "29 Jun · 05:00 pm"; ObjectID = "ccc-ks-9tA"; */
+"ccc-ks-9tA.text" = "29 Jun · 05:00 pm";
+
+/* Class = "UILabel"; text = "Team Sorting"; ObjectID = "e46-ew-emI"; */
+"e46-ew-emI.text" = "التشكيلة";
+
+/* Class = "UILabel"; text = "Edit"; ObjectID = "EHw-Dy-sNC"; */
+"EHw-Dy-sNC.text" = "عدل";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "HI4-x1-zhh"; */
+"HI4-x1-zhh.text" = "4.5";
+
+/* Class = "UILabel"; text = "Tap on a player to manually switch and on teams to edit"; ObjectID = "K8b-Td-3wI"; */
+"K8b-Td-3wI.text" = "اضغط على اسم اللاعب لنقله للفريق الاخر";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "ky4-7x-DCq"; */
+"ky4-7x-DCq.text" = "CF";
+
+/* Class = "UITextField"; text = "TeamA"; ObjectID = "LUA-Xc-PdI"; */
+"LUA-Xc-PdI.text" = "TeamA";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "mwk-xp-hZF"; */
+"mwk-xp-hZF.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "odj-Wx-4x4"; */
+"odj-Wx-4x4.text" = "4.5";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "oYS-I2-zby"; */
+"oYS-I2-zby.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "B"; ObjectID = "R5I-9J-PAl"; */
+"R5I-9J-PAl.text" = "B";
+
+/* Class = "UILabel"; text = "A"; ObjectID = "rIH-ww-T4D"; */
+"rIH-ww-T4D.text" = "A";
+
+/* Class = "UIButton"; normalTitle = "Yes"; ObjectID = "sqh-eq-1fC"; */
+"sqh-eq-1fC.normalTitle" = "نعم";
+
+/* Class = "UIButton"; normalTitle = "Done"; ObjectID = "sYI-ZP-0Ew"; */
+"sYI-ZP-0Ew.normalTitle" = "تم";
+
+/* Class = "UILabel"; text = "Revenge Match"; ObjectID = "tJP-eu-MHa"; */
+"tJP-eu-MHa.text" = "Revenge Match";
+
+/* Class = "UILabel"; text = "CF"; ObjectID = "V06-bp-IhH"; */
+"V06-bp-IhH.text" = "CF";
+
+/* Class = "UIButton"; normalTitle = "Auto shuffle"; ObjectID = "WKH-I7-K2A"; */
+"WKH-I7-K2A.normalTitle" = "تشكيلة مقترحة";
+
+/* Class = "UILabel"; text = "Dafan Al Nakeel Ras al Khainah, UAE"; ObjectID = "YnG-Ei-qhp"; */
+"YnG-Ei-qhp.text" = "Dafan Al Nakeel Ras al Khainah, UAE";
+
+/* Class = "UIButton"; normalTitle = "No"; ObjectID = "ziW-6d-RSr"; */
+"ziW-6d-RSr.normalTitle" = "لا";
+
+//step1
+"qbV-Pb-ebv.text" = "الخطوه 1";
+
+//step2
+"F7s-lf-3Ok.text" = "الخطوه 2";
+
+//team sorting
+//"jKf-0d-S4Y.text" = "الفرق";
+
+"jKf-0d-S4Y.text" = "تشكيلة الفرق";
+
+//team formation
+"Enm-Zm-gkb.text" = "خطة الفرق";
+// subtitutions
+"EFv-mJ-ehb.text" = "احتياط";
+
+
+// subtitutions
+//"EFv-mJ-ehb.text" = "الاحتياط";
+
+// save
+"8kL-YG-4b3.normalTitle" = "حفظ";
+
+
+//alert title
+"CXn-rH-FqZ.text" = "حابب ترسل إشعار للعيبه ؟";
+"rZH-bS-Ifl.normalTitle" = "نعم";
+"jdo-KK-KLU.normalTitle" = "لا";
+
+"1V3-49-7Gb.text" = "أضغط مرتين على اللاعب لاضافته الى قائمة اللاعبين الأساسيين أو الاحتياط";
+
+
+
+
+
+
+
+
+
+
+
+
+

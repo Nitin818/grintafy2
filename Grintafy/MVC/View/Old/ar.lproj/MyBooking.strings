@@ -1,0 +1,167 @@
+/* Class = "UILabel"; text = "SAR 50"; ObjectID = "0Dk-G4-qor"; */
+"0Dk-G4-qor.text" = "ريال 50";
+
+/* Class = "UILabel"; text = "No Data Available"; ObjectID = "6z2-cO-zSf"; */
+"6z2-cO-zSf.text" = "لا يوجد بيانات";
+
+/* Class = "UILabel"; text = "My booking calender"; ObjectID = "7GO-kA-xMG"; */
+"7GO-kA-xMG.text" = "جدول حجوزاتي";
+
+/* Class = "UILabel"; text = "*This  booking is under processing "; ObjectID = "63d-aF-Uha"; */
+"63d-aF-Uha.text" = "الحجز تحت الإجراء - بانتظار موافقة الملعب";
+
+/* Class = "UILabel"; text = "Amount paid"; ObjectID = "adC-fv-Q3a"; */
+"WOE-pn-kpA.text" = "المبلغ المدفوع";
+
+/* Class = "UILabel"; text = "Total Amount"; ObjectID = "b7n-MA-TUR"; */
+"VYQ-dX-UOb.text" = "المبلغ الاجمالي";
+
+/* Class = "UILabel"; text = "Date"; ObjectID = "BLe-n8-hJx"; */
+"BLe-n8-hJx.text" = "التاريخ";
+
+/* Class = "UILabel"; text = "Upcoming bookings"; ObjectID = "cnk-UO-bHX"; */
+"cnk-UO-bHX.text" = "الحجوزات القادمة";
+
+/* Class = "UILabel"; text = "Cancel booking"; ObjectID = "CUE-6c-6K2"; */
+"CUE-6c-6K2.text" = "الغي الحجز";
+
+/* Class = "UILabel"; text = "Payment details"; ObjectID = "Dj7-OY-tDe"; */
+"Dj7-OY-tDe.text" = "تفاصل الدفعات";
+
+/* Class = "UILabel"; text = "*This  booking is under processing "; ObjectID = "dUZ-Q3-w1K"; */
+"dUZ-Q3-w1K.text" = "الحجز تحت الإجراء - بانتظار موافقة الملعب";
+
+/* Class = "UILabel"; text = "No Data Available "; ObjectID = "EeQ-qK-t1O"; */
+"EeQ-qK-t1O.text" = "لا يوجد بيانات";
+
+/* Class = "UILabel"; text = "Complete the payment for this stadium"; ObjectID = "EpS-ho-kob"; */
+"EpS-ho-kob.text" = "اكمل عمليه الدفع للملعب";
+
+/* Class = "UILabel"; text = "05:00 pm "; ObjectID = "eyD-vw-psq"; */
+"eyD-vw-psq.text" = "05:00 pm ";
+
+/* Class = "UIButton"; normalTitle = "Cancel booking"; ObjectID = "FdG-kt-TnB"; */
+"FdG-kt-TnB.normalTitle" = "الغي الحجز";
+
+/* Class = "UILabel"; text = "2 hrs"; ObjectID = "fTV-gi-aWa"; */
+"fTV-gi-aWa.text" = "2 ساعه";
+
+/* Class = "UILabel"; text = "29 June 2017"; ObjectID = "fZb-7a-dXF"; */
+"fZb-7a-dXF.text" = "29 يوليو 2017";
+
+/* Class = "UILabel"; text = "Select a game"; ObjectID = "hvG-KW-Hg8"; */
+"hvG-KW-Hg8.text" = "اختر تمرين";
+
+/* Class = "UILabel"; text = "SAR 100"; ObjectID = "hYb-te-DzD"; */
+"hYb-te-DzD.text" = "ريال 100";
+
+/* Class = "UILabel"; text = "Revenge match"; ObjectID = "IX3-he-ahq"; */
+"IX3-he-ahq.text" = "تمرين تحدي";
+
+/* Class = "UIButton"; normalTitle = "Rate your experience"; ObjectID = "K1W-ze-6L9"; */
+"K1W-ze-6L9.normalTitle" = "قيم تجربتك للملعب";
+
+/* Class = "UILabel"; text = "3.5"; ObjectID = "kAH-xn-bnm"; */
+"kAH-xn-bnm.text" = "3.5";
+
+/* Class = "UILabel"; text = "Abdull al naem stadium"; ObjectID = "kp9-ZQ-PPD"; */
+"kp9-ZQ-PPD.text" = "ملعب النعيم";
+
+/* Class = "UILabel"; text = "4 Jul 2017"; ObjectID = "nfO-Wi-lPC"; */
+"nfO-Wi-lPC.text" = "4 Jul 2017";
+
+/* Class = "UILabel"; text = "Game"; ObjectID = "Nv8-if-MLw"; */
+"Nv8-if-MLw.text" = "تمرين";
+
+/* Class = "UIButton"; normalTitle = "Create a new game"; ObjectID = "OCE-v3-TJX"; */
+"OCE-v3-TJX.normalTitle" = "انشئ تمرين جديد";
+
+/* Class = "UILabel"; text = "SAR 50"; ObjectID = "OVQ-g1-Nx4"; */
+"OVQ-g1-Nx4.text" = "ريال 50";
+
+/* Class = "UILabel"; text = "Payment successful"; ObjectID = "pfk-3q-VaD"; */
+"pfk-3q-VaD.text" = "تم الدفع بنجاح";
+
+/* Class = "UILabel"; text = "No bookings made yet"; ObjectID = "PI8-0f-Ofa"; */
+"PI8-0f-Ofa.text" = "نعم أنا أوافق على الشروط والأحكام لاسترداد المبلغ";
+
+/* Class = "UILabel"; text = "Refund amount"; ObjectID = "ps3-NQ-gLI"; */
+"ps3-NQ-gLI.text" = "المبلغ المسترجع";
+
+/* Class = "UILabel"; text = "05:00 pm · 03 hrs"; ObjectID = "Pwc-0u-wce"; */
+"Pwc-0u-wce.text" = "05:00 م · 3 ساعه";
+
+/* Class = "UILabel"; text = "If you decide to cancel, you will get full refund when you cancel 48 hours before its booking time, 50% refund if you cancel 24 hours before your booking and 0 refund if you decide to cancel 24 hours before"; ObjectID = "pxR-8L-iRu"; */
+"pxR-8L-iRu.text" = " عندك كامل الصلاحيه من الغاء الحجز و الحصول على المبلغ كامل اذا لغيت قبل ٤٨ من وقت الحجز، راح يرجعلم ٥٠٪ من المبلغ اذا لغيت قبل ٢٤ ساعه و راح تخسر المبلغ اذا لغيت قبالتمرسن بساعات قليله.";
+
+/* Class = "UILabel"; text = "01:00 pm"; ObjectID = "qhb-5D-d8o"; */
+"qhb-5D-d8o.text" = "01:00 م";
+
+/* Class = "UILabel"; text = "SAR 900"; ObjectID = "R2c-vB-QBB"; */
+"R2c-vB-QBB.text" = "ريال 900";
+
+/* Class = "UILabel"; text = "Not selected"; ObjectID = "r9O-Em-ZIt"; */
+"r9O-Em-ZIt.text" = "لم يتم الاختيار";
+
+/* Class = "UILabel"; text = "18 joined"; ObjectID = "re2-ir-EaT"; */
+"re2-ir-EaT.text" = "18 التحق";
+
+/* Class = "UILabel"; text = "Paid"; ObjectID = "RXn-Sr-ajn"; */
+"RXn-Sr-ajn.text" = "مدفوع";
+
+/* Class = "UILabel"; text = "4 Jul 2017"; ObjectID = "s6h-TV-xlp"; */
+"s6h-TV-xlp.text" = "4 يوليو 2017";
+
+/* Class = "UILabel"; text = "Amount paid"; ObjectID = "sBL-IO-cfL"; */
+"sBL-IO-cfL.text" = "المبلغ المدفوع";
+
+/* Class = "UILabel"; text = "Left"; ObjectID = "sC3-vv-TXe"; */
+"sC3-vv-TXe.text" = "متبقي";
+
+/* Class = "UILabel"; text = "Stadium"; ObjectID = "suF-iX-TaA"; */
+"suF-iX-TaA.text" = "ملعب";
+
+/* Class = "UILabel"; text = "Venue"; ObjectID = "SW0-Or-bKV"; */
+"SW0-Or-bKV.text" = "ملعب";
+
+/* Class = "UILabel"; text = "SAR 900"; ObjectID = "usE-3I-PoS"; */
+"usE-3I-PoS.text" = "ريال 900";
+
+/* Class = "UILabel"; text = "SAR 100"; ObjectID = "VAB-1E-fbZ"; */
+"VAB-1E-fbZ.text" = "ريال 100";
+
+/* Class = "UILabel"; text = "Field details"; ObjectID = "vbM-vZ-Mem"; */
+"vbM-vZ-Mem.text" = "تفاصيل الملعب";
+
+/* Class = "UILabel"; text = "Are you sure you want to cancel the booking?"; ObjectID = "VgH-CT-dAH"; */
+"VgH-CT-dAH.text" = "متاكد تبغى تلغي الحجز؟";
+
+/* Class = "UILabel"; text = "Abdull al naem stadium"; ObjectID = "w00-tf-TsA"; */
+"w00-tf-TsA.text" = "ملعب النعيم";
+
+/* Class = "UILabel"; text = "Amazing field wit…"; ObjectID = "X1d-6W-7HZ"; */
+"X1d-6W-7HZ.text" = "ملعب ممتاز";
+
+/* Class = "UILabel"; text = "Time"; ObjectID = "X3x-Zc-gSp"; */
+"X3x-Zc-gSp.text" = "الوقت";
+
+/* Class = "UILabel"; text = "Abdull al naem"; ObjectID = "x8f-tS-uvU"; */
+"x8f-tS-uvU.text" = "النعيم";
+
+/* Class = "UILabel"; text = "Duration"; ObjectID = "X9d-Na-I8V"; */
+"X9d-Na-I8V.text" = "مدة التمرين";
+
+/* Class = "UIButton"; normalTitle = "Discover fields to book"; ObjectID = "Y4W-7E-AMi"; */
+"Y4W-7E-AMi.normalTitle" = "اكتشف ملاعب مناسبه لك و احجز";
+
+/* Class = "UILabel"; text = "Yes i agree to terms and conditons refund my money"; ObjectID = "zNy-A3-yT2"; */
+"zNy-A3-yT2.text" = "أوافق على المذكر أعلاه";
+
+/* Class = "UILabel"; text = "This booking is payonsite"; ObjectID = "Zuf-cg-H3d"; */
+"Zuf-cg-H3d.text" = "تم اختيار الدفع في الملعب";
+
+//Amount Paid
+"WOE-pn-kpA.text" = "المبلغ المدفوع";
+ 
+//Total Amount
+"VYQ-dX-UOb.text" = "المبلغ الاجمالي";

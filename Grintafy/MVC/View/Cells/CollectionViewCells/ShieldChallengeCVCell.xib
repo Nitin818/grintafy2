@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ShieldChallengeCVCell" id="gTV-IL-0wX" customClass="ShieldChallengeCVCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="38" height="60"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="38" height="60"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jyI-Ym-0a8">
+                        <rect key="frame" x="0.0" y="0.0" width="38" height="60"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_winner_crown_Challenge" translatesAutoresizingMaskIntoConstraints="NO" id="b0m-Nv-nLu">
+                                <rect key="frame" x="3" y="6" width="16" height="14"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="14" id="Scw-Dg-XNv"/>
+                                    <constraint firstAttribute="width" constant="16" id="omf-U8-qcK"/>
+                                </constraints>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BtN-CG-JZw">
+                                <rect key="frame" x="0.0" y="9" width="38" height="51"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_place_holder" translatesAutoresizingMaskIntoConstraints="NO" id="mCR-5U-Ne9" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="38" height="51"/>
+                                        <color key="backgroundColor" white="0.66666666669999997" alpha="1" colorSpace="calibratedWhite"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="38" id="1AT-rG-keQ"/>
+                                            <constraint firstAttribute="height" constant="51" id="BRU-1Y-jy3"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="color" keyPath="borderLayerColor">
+                                                <color key="value" red="0.65490196079999996" green="0.65490196079999996" blue="0.65490196079999996" alpha="1" colorSpace="calibratedRGB"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="mCR-5U-Ne9" secondAttribute="trailing" id="44u-VM-Zfq"/>
+                                    <constraint firstItem="mCR-5U-Ne9" firstAttribute="top" secondItem="BtN-CG-JZw" secondAttribute="top" id="64R-tB-Wt9"/>
+                                    <constraint firstItem="mCR-5U-Ne9" firstAttribute="top" secondItem="BtN-CG-JZw" secondAttribute="top" id="ApG-fW-hY4"/>
+                                    <constraint firstItem="mCR-5U-Ne9" firstAttribute="leading" secondItem="BtN-CG-JZw" secondAttribute="leading" id="KLN-5u-4aS"/>
+                                    <constraint firstItem="mCR-5U-Ne9" firstAttribute="leading" secondItem="BtN-CG-JZw" secondAttribute="leading" id="dT3-XU-T1n"/>
+                                    <constraint firstAttribute="bottom" secondItem="mCR-5U-Ne9" secondAttribute="bottom" id="x9f-7F-T51"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="BtN-CG-JZw" firstAttribute="top" secondItem="b0m-Nv-nLu" secondAttribute="bottom" constant="-11" id="JJm-7J-vt2"/>
+                            <constraint firstAttribute="bottom" secondItem="BtN-CG-JZw" secondAttribute="bottom" id="YQV-Mh-N38"/>
+                            <constraint firstItem="b0m-Nv-nLu" firstAttribute="leading" secondItem="jyI-Ym-0a8" secondAttribute="leading" constant="3" id="bop-1t-IC9"/>
+                            <constraint firstItem="BtN-CG-JZw" firstAttribute="top" secondItem="jyI-Ym-0a8" secondAttribute="top" constant="9" id="m56-70-pDB"/>
+                            <constraint firstItem="BtN-CG-JZw" firstAttribute="leading" secondItem="jyI-Ym-0a8" secondAttribute="leading" id="nRU-Ol-aHJ"/>
+                            <constraint firstAttribute="trailing" secondItem="BtN-CG-JZw" secondAttribute="trailing" id="zkd-Tn-DHW"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="jyI-Ym-0a8" secondAttribute="trailing" id="9qm-S0-ZnH"/>
+                <constraint firstItem="jyI-Ym-0a8" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="H2Y-J5-kws"/>
+                <constraint firstAttribute="bottom" secondItem="jyI-Ym-0a8" secondAttribute="bottom" id="NA1-pm-ciE"/>
+                <constraint firstItem="jyI-Ym-0a8" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="UBt-hY-MSN"/>
+            </constraints>
+            <size key="customSize" width="38" height="60"/>
+            <connections>
+                <outlet property="imgViewCrown" destination="b0m-Nv-nLu" id="TRq-A9-l8S"/>
+                <outlet property="winnerImgView" destination="mCR-5U-Ne9" id="e0C-dm-hgY"/>
+            </connections>
+            <point key="canvasLocation" x="13.740458015267174" y="-24.647887323943664"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="ic_place_holder" width="150" height="200"/>
+        <image name="ic_winner_crown_Challenge" width="31" height="28"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-book.otf">
+            <string>CircularStd-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="AgeGroupCVC" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="262" height="193"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="262" height="193"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KbW-HC-mW7">
+                        <rect key="frame" x="0.0" y="4" width="262" height="185"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tx5-Tm-M9U">
+                                <rect key="frame" x="0.0" y="0.0" width="262" height="185"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="U15" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z9f-TP-ufn">
+                                        <rect key="frame" x="0.0" y="0.0" width="252" height="185"/>
+                                        <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                        <color key="textColor" name="appColorB3E8BD"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FEl-fp-luP">
+                                        <rect key="frame" x="254" y="90.666666666666671" width="4" height="4"/>
+                                        <color key="backgroundColor" name="colorOldGreen"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="4" id="SWn-sb-jZV"/>
+                                            <constraint firstAttribute="width" constant="4" id="cXk-mQ-VS6"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusCustom">
+                                                <real key="value" value="2"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="Z9f-TP-ufn" firstAttribute="leading" secondItem="tx5-Tm-M9U" secondAttribute="leading" id="UcV-Ce-Iza"/>
+                                    <constraint firstItem="FEl-fp-luP" firstAttribute="centerY" secondItem="Z9f-TP-ufn" secondAttribute="centerY" id="cuI-af-suT"/>
+                                    <constraint firstItem="Z9f-TP-ufn" firstAttribute="top" secondItem="tx5-Tm-M9U" secondAttribute="top" id="dcM-rd-dAh"/>
+                                    <constraint firstAttribute="trailing" secondItem="FEl-fp-luP" secondAttribute="trailing" constant="4" id="fvc-bh-tJd"/>
+                                    <constraint firstAttribute="bottom" secondItem="Z9f-TP-ufn" secondAttribute="bottom" id="kGZ-Lr-0ow"/>
+                                    <constraint firstItem="FEl-fp-luP" firstAttribute="leading" secondItem="Z9f-TP-ufn" secondAttribute="trailing" constant="2" id="mET-Kp-p8X"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                    </stackView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="KbW-HC-mW7" secondAttribute="trailing" id="0L8-ba-5Co"/>
+                <constraint firstAttribute="bottom" secondItem="KbW-HC-mW7" secondAttribute="bottom" constant="4" id="FEd-EN-OGI"/>
+                <constraint firstItem="KbW-HC-mW7" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="4" id="uy3-1U-Oqs"/>
+                <constraint firstItem="KbW-HC-mW7" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="x9x-pr-JQ8"/>
+            </constraints>
+            <size key="customSize" width="262" height="193"/>
+            <connections>
+                <outlet property="labelAgeGroup" destination="Z9f-TP-ufn" id="xku-v0-4Ag"/>
+                <outlet property="viewDot" destination="FEl-fp-luP" id="vfQ-EM-vfj"/>
+                <outlet property="viewDotLC" destination="mET-Kp-p8X" id="NHk-Ah-lla"/>
+                <outlet property="viewDotTC" destination="fvc-bh-tJd" id="a0J-DP-erm"/>
+                <outlet property="viewDotWC" destination="cXk-mQ-VS6" id="g8T-ya-nuF"/>
+            </connections>
+            <point key="canvasLocation" x="233.58778625954199" y="17.95774647887324"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="appColorB3E8BD">
+            <color red="0.70196078431372544" green="0.90980392156862744" blue="0.74117647058823533" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="colorOldGreen">
+            <color red="0.30196078431372547" green="0.40784313725490196" blue="0.21176470588235294" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

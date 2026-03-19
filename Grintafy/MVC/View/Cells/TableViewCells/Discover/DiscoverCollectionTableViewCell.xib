@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="DiscoverCollectionTableViewCell" id="UwF-wc-aCM" customClass="DiscoverCollectionTableViewCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="277"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="UwF-wc-aCM" id="1hB-Xo-6Q8">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="277"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="NbZ-1V-Vhp">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="245"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sXY-SY-Njo">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="42"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="HYN-bz-qhb">
+                                        <rect key="frame" x="16" y="0.0" width="55" height="42"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" alpha="0.87999999523162842" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="1000" text="History" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hoM-Ue-dQt" customClass="LabelRadioTitle" customModule="Grintafy" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="55" height="42"/>
+                                                <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="16"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <button opaque="NO" alpha="0.87999999523162842" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lSC-ht-KDF">
+                                        <rect key="frame" x="319" y="0.0" width="56" height="42"/>
+                                        <inset key="contentEdgeInsets" minX="16" minY="8" maxX="16" maxY="8"/>
+                                        <state key="normal" image="ic_next_discover_white_new">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="lSC-ht-KDF" firstAttribute="top" secondItem="sXY-SY-Njo" secondAttribute="top" id="B7B-jS-9Q9"/>
+                                    <constraint firstAttribute="trailing" secondItem="lSC-ht-KDF" secondAttribute="trailing" id="CgV-u2-kGw"/>
+                                    <constraint firstItem="HYN-bz-qhb" firstAttribute="top" secondItem="sXY-SY-Njo" secondAttribute="top" id="Cva-CJ-TEb"/>
+                                    <constraint firstAttribute="bottom" secondItem="lSC-ht-KDF" secondAttribute="bottom" id="Qgg-3O-pqx"/>
+                                    <constraint firstItem="lSC-ht-KDF" firstAttribute="centerY" secondItem="HYN-bz-qhb" secondAttribute="centerY" id="bEq-7I-XDG"/>
+                                    <constraint firstAttribute="bottom" secondItem="HYN-bz-qhb" secondAttribute="bottom" id="fuF-M8-7Db"/>
+                                    <constraint firstItem="HYN-bz-qhb" firstAttribute="leading" secondItem="sXY-SY-Njo" secondAttribute="leading" constant="16" id="jjH-0x-MBN"/>
+                                    <constraint firstAttribute="height" constant="42" id="pIS-4d-lm3"/>
+                                </constraints>
+                            </view>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="Ec9-pM-fKS">
+                                <rect key="frame" x="0.0" y="42" width="375" height="203"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="urr-b5-H2s">
+                                    <size key="itemSize" width="348" height="144"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="16" minY="0.0" maxX="16" maxY="0.0"/>
+                                </collectionViewFlowLayout>
+                                <cells/>
+                            </collectionView>
+                        </subviews>
+                    </stackView>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="NbZ-1V-Vhp" secondAttribute="trailing" id="6lo-EE-lIW"/>
+                    <constraint firstItem="NbZ-1V-Vhp" firstAttribute="leading" secondItem="1hB-Xo-6Q8" secondAttribute="leading" id="XfS-8f-7rt"/>
+                    <constraint firstItem="NbZ-1V-Vhp" firstAttribute="top" secondItem="1hB-Xo-6Q8" secondAttribute="top" id="ia6-zE-DWB"/>
+                    <constraint firstAttribute="bottom" secondItem="NbZ-1V-Vhp" secondAttribute="bottom" constant="32" id="m2h-39-S8u"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="bottomConstraintToSuperView" destination="m2h-39-S8u" id="jhn-OA-tVG"/>
+                <outlet property="btnViewAll" destination="lSC-ht-KDF" id="7IJ-iz-HOV"/>
+                <outlet property="collectionView" destination="Ec9-pM-fKS" id="jqK-UJ-9OY"/>
+                <outlet property="lblTitle" destination="hoM-Ue-dQt" id="hLV-jo-DMF"/>
+                <outlet property="topConstraintToSuperView" destination="ia6-zE-DWB" id="Zi4-ie-F5c"/>
+            </connections>
+            <point key="canvasLocation" x="132.60869565217394" y="-23.102678571428569"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ic_next_discover_white_new" width="24" height="24"/>
+    </resources>
+</document>

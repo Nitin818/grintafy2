@@ -1,0 +1,276 @@
+
+/* Class = "UILabel"; text = "Private Game"; ObjectID = "0bQ-iY-6sY"; */
+"0bQ-iY-6sY.text" = "Juego privado";
+
+/* Class = "UIButton"; normalTitle = "Done"; ObjectID = "26V-Y0-uLZ"; */
+"26V-Y0-uLZ.normalTitle" = "Hecho";
+
+/* Class = "UILabel"; text = "12km away"; ObjectID = "2UC-aA-EGf"; */
+"2UC-aA-EGf.text" = "12km away";
+
+/* Class = "UILabel"; text = "I agree to the online game"; ObjectID = "3B8-3B-hgb"; */
+"3B8-3B-hgb.text" = "Acepto los términos y condiciones del juego en línea.";
+
+/* Class = "UITextField"; placeholder = "Field Name"; ObjectID = "3rJ-CA-80t"; */
+"3rJ-CA-80t.placeholder" = "Field Name";
+
+/* Class = "UILabel"; text = "4.5"; ObjectID = "4He-SG-yJ6"; */
+"4He-SG-yJ6.text" = "4.5";
+
+/* Class = "UILabel"; text = "Game Card Background"; ObjectID = "5LW-Pj-Rux"; */
+"5LW-Pj-Rux.text" = "Fondo de la tarjeta de juego";
+
+/* Class = "UILabel"; text = "88"; ObjectID = "5kK-Xp-HAb"; */
+"5kK-Xp-HAb.text" = "88";
+
+/* Class = "UILabel"; text = "Change Image"; ObjectID = "6Rw-l0-KNs"; */
+"6Rw-l0-KNs.text" = "Cambiar imagen";
+
+/* Class = "UITextField"; placeholder = "Field Size"; ObjectID = "A1T-C4-4oz"; */
+"A1T-C4-4oz.placeholder" = "Tamaño del campo";
+
+/* Class = "UILabel"; text = "VS"; ObjectID = "B9c-Kz-ViW"; */
+"B9c-Kz-ViW.text" = "VS";
+
+/* Class = "UILabel"; text = "12/13"; ObjectID = "BXV-VB-a3y"; */
+"BXV-VB-a3y.text" = "12/13";
+
+/* Class = "UILabel"; text = "Invite players to Grintafy to join your game"; ObjectID = "Bg0-DL-Jqk"; */
+"Bg0-DL-Jqk.text" = "Invita a los jugadores a Grintafy a unirse a tu juego";
+
+/* Class = "UIButton"; normalTitle = "Go To Fixture"; ObjectID = "CCq-Zr-ncT"; */
+"CCq-Zr-ncT.normalTitle" = "Ir al Fixture";
+
+/* Class = "UILabel"; text = "Age Group"; ObjectID = "CpA-6p-C1X"; */
+"CpA-6p-C1X.text" = "Grupo de edad";
+
+/* Class = "UILabel"; text = "Invite Players"; ObjectID = "D27-Df-tRB"; */
+"D27-Df-tRB.text" = "Invitar a los jugadores a este juego";
+
+/* Class = "UILabel"; text = "Create a New Game"; ObjectID = "EY1-wa-B4U"; */
+"EY1-wa-B4U.text" = "Crear un nuevo juego";
+
+/* Class = "UITextField"; placeholder = "Game Title"; ObjectID = "HaF-l6-yN9"; */
+"HaF-l6-yN9.placeholder" = "Título del juego";
+
+/* Class = "UILabel"; text = "Invite all players"; ObjectID = "I96-Yn-f8m"; */
+"I96-Yn-f8m.text" = "Invite all players";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "IiC-TY-azE"; */
+"IiC-TY-azE.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "1/2"; ObjectID = "Jhm-CI-yeV"; */
+"Jhm-CI-yeV.text" = "1/2";
+
+/* Class = "UIButton"; normalTitle = "Invite All"; ObjectID = "Jl5-h5-Xdh"; */
+"Jl5-h5-Xdh.normalTitle" = "Invite All";
+
+/* Class = "UILabel"; text = "Stand By"; ObjectID = "LEZ-06-IIz"; */
+"LEZ-06-IIz.text" = "Preparaos.";
+
+/* Class = "UILabel"; text = "Earn 5 G Coin"; ObjectID = "Lso-pp-76C"; */
+"Lso-pp-76C.text" = "Earn 5 G Coin";
+
+/* Class = "UILabel"; text = "Subscribe to Grintafy+ to pin your games"; ObjectID = "MzE-dV-pze"; */
+"MzE-dV-pze.text" = "Suscríbete a Grintafy plus para añadir tu imagen personalizada";
+
+/* Class = "UILabel"; text = "No Data Available"; ObjectID = "Nnx-ui-yZL"; */
+"Nnx-ui-yZL.text" = "No Data Available";
+
+/* Class = "UIButton"; normalTitle = "Recommended"; ObjectID = "O3R-bo-YhF"; */
+"O3R-bo-YhF.normalTitle" = "recomendado";
+
+/* Class = "UIButton"; normalTitle = "Pro"; ObjectID = "OGa-Mm-xEO"; */
+"OGa-Mm-xEO.normalTitle" = "Pro";
+
+/* Class = "UILabel"; text = "Game Description"; ObjectID = "OW5-pa-tqf"; */
+"OW5-pa-tqf.text" = "Descripción del juego";
+
+/* Class = "UIButton"; normalTitle = "Edit Game"; ObjectID = "OsG-Rh-GjH"; */
+"OsG-Rh-GjH.normalTitle" = "Editar juego";
+
+/* Class = "UILabel"; text = "Pinned Game"; ObjectID = "PSM-mS-jml"; */
+"PSM-mS-jml.text" = "Juegos anclados";
+
+/* Class = "UILabel"; text = "?"; ObjectID = "PpW-hK-tSP"; */
+"PpW-hK-tSP.text" = "?";
+
+/* Class = "UIButton"; normalTitle = "Cancel Game"; ObjectID = "PwC-TA-5Cg"; */
+"PwC-TA-5Cg.normalTitle" = "Cancelar juego";
+
+/* Class = "UITextField"; placeholder = "Select Duration"; ObjectID = "SIU-GH-rob"; */
+"SIU-GH-rob.placeholder" = "Seleccionar duración";
+
+/* Class = "UILabel"; text = "Amateur"; ObjectID = "SU6-vV-mhg"; */
+"SU6-vV-mhg.text" = "Amateur";
+
+/* Class = "UIButton"; normalTitle = "Pay Cash"; ObjectID = "SUH-4s-agB"; */
+"SUH-4s-agB.normalTitle" = "EFECTIVO";
+
+/* Class = "UITextField"; placeholder = "Match Type"; ObjectID = "SVU-ux-ALK"; */
+"SVU-ux-ALK.placeholder" = "Tipo de partido";
+
+/* Class = "UILabel"; text = "Uploaded Image"; ObjectID = "SZI-SU-pNe"; */
+"SZI-SU-pNe.text" = "Cargar imagen";
+
+/* Class = "UILabel"; text = "conditions"; ObjectID = "UQb-Z0-gos"; */
+"UQb-Z0-gos.text" = "condiciones";
+
+/* Class = "UILabel"; text = "The game was successfully created"; ObjectID = "UW3-Ri-KXz"; */
+"UW3-Ri-KXz.text" = "El juego fue creado con éxito";
+
+/* Class = "UILabel"; text = "Please enter the description"; ObjectID = "UYd-KM-kwa"; */
+"UYd-KM-kwa.text" = "Please enter the description";
+
+/* Class = "UIButton"; normalTitle = "Female"; ObjectID = "Uhv-bb-8pw"; */
+"Uhv-bb-8pw.normalTitle" = "Femenina";
+
+/* Class = "UILabel"; text = "CAM"; ObjectID = "Vd3-6c-QVS"; */
+"Vd3-6c-QVS.text" = "CAM";
+
+/* Class = "UILabel"; text = "Game Title Here "; ObjectID = "Vgf-wt-6Bf"; */
+"Vgf-wt-6Bf.text" = "Game Title Here ";
+
+/* Class = "UITextField"; placeholder = "Add Location"; ObjectID = "WhD-fs-Br9"; */
+"WhD-fs-Br9.placeholder" = "Agregar ubicación";
+
+/* Class = "UILabel"; text = "xavierperalta"; ObjectID = "X7O-Mb-kmq"; */
+"X7O-Mb-kmq.text" = "xavierperalta";
+
+/* Class = "UILabel"; text = "Pay Online"; ObjectID = "XIZ-VG-efM"; */
+"XIZ-VG-efM.text" = "Paga en linea";
+
+/* Class = "UILabel"; text = "Today"; ObjectID = "XgY-Cg-zLB"; */
+"XgY-Cg-zLB.text" = "Today";
+
+/* Class = "UILabel"; text = "1/2"; ObjectID = "Zih-j5-PtD"; */
+"Zih-j5-PtD.text" = "2/2";
+
+/* Class = "UIButton"; normalTitle = "Intermediate"; ObjectID = "aHv-YN-6It"; */
+"aHv-YN-6It.normalTitle" = "intermedio";
+
+/* Class = "UILabel"; text = "You cannot edit the payment type and price per player after a user joined your game"; ObjectID = "aya-fE-iYl"; */
+"aya-fE-iYl.text" = "You cannot edit the payment type and price per player after a user joined your game";
+
+/* Class = "UILabel"; text = "16:30-17:30"; ObjectID = "b0s-C0-sOL"; */
+"b0s-C0-sOL.text" = "16:30-17:30";
+
+/* Class = "UITextField"; placeholder = "Select Time"; ObjectID = "bHx-PM-gcB"; */
+"bHx-PM-gcB.placeholder" = "Seleccionar hora";
+
+/* Class = "UILabel"; text = "Upload Image"; ObjectID = "bIS-sQ-wgj"; */
+"bIS-sQ-wgj.text" = "Upload Image";
+
+/* Class = "UIButton"; normalTitle = "Pay Online"; ObjectID = "bNG-R0-gzn"; */
+"bNG-R0-gzn.normalTitle" = "Paga en linea";
+
+/* Class = "UILabel"; text = "You cannot edit the payment type and price per player after a user joined your game"; ObjectID = "bdY-gW-bLg"; */
+"bdY-gW-bLg.text" = "You cannot edit the payment type and price per player after a user joined your game";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "bwF-DX-RPl"; */
+"bwF-DX-RPl.normalTitle" = "Save";
+
+/* Class = "UITextField"; placeholder = "Select Date"; ObjectID = "cfS-74-NjQ"; */
+"cfS-74-NjQ.placeholder" = "Seleccionar fecha";
+
+/* Class = "UITextField"; placeholder = "Field Type"; ObjectID = "djp-In-74K"; */
+"djp-In-74K.placeholder" = "Tipo de campo";
+
+/* Class = "UIButton"; normalTitle = "Invite"; ObjectID = "dmd-IV-kkb"; */
+"dmd-IV-kkb.normalTitle" = "Invitar a";
+
+/* Class = "UITextField"; placeholder = "Number of Players Needed"; ObjectID = "eIc-1G-9c1"; */
+"eIc-1G-9c1.placeholder" = "Número de jugadores necesarios";
+
+/* Class = "UILabel"; text = "Select Game Type"; ObjectID = "eJh-I0-Zez"; */
+"eJh-I0-Zez.text" = "Seleccionar nivel de juego";
+
+/* Class = "UITextField"; placeholder = "Price per player"; ObjectID = "evc-4l-OBx"; */
+"evc-4l-OBx.placeholder" = "Precio";
+
+/* Class = "UILabel"; text = "and"; ObjectID = "fqA-Qj-fyr"; */
+"fqA-Qj-fyr.text" = "y";
+
+/* Class = "UILabel"; text = "·"; ObjectID = "g71-rG-8g0"; */
+"g71-rG-8g0.text" = "·";
+
+/* Class = "UILabel"; text = "·"; ObjectID = "h2j-Ee-1js"; */
+"h2j-Ee-1js.text" = "·";
+
+/* Class = "UILabel"; text = "Game Settings and Details"; ObjectID = "i4b-w7-WcO"; */
+"i4b-w7-WcO.text" = "Configuración y detalles del juego";
+
+/* Class = "UILabel"; text = "•"; ObjectID = "i7n-zT-jLj"; */
+"i7n-zT-jLj.text" = "•";
+
+/* Class = "UILabel"; text = "Enable Calls"; ObjectID = "ifS-Yg-x6k"; */
+"ifS-Yg-x6k.text" = "Habilitar las llamadas";
+
+/* Class = "UILabel"; text = "SAR"; ObjectID = "iyu-dp-vJC"; */
+"iyu-dp-vJC.text" = "SAR";
+
+/* Class = "UILabel"; text = "Search People by Username"; ObjectID = "jI1-an-c9E"; */
+"jI1-an-c9E.text" = "Search People by Username";
+
+/* Class = "UIButton"; normalTitle = "Amateur"; ObjectID = "jpn-7B-yMT"; */
+"jpn-7B-yMT.normalTitle" = "Amateur";
+
+/* Class = "UILabel"; text = "Create a New Game"; ObjectID = "jtZ-uB-w0d"; */
+"jtZ-uB-w0d.text" = "Crear un nuevo juego";
+
+/* Class = "UILabel"; text = "Congratulations"; ObjectID = "k0n-Pc-az6"; */
+"k0n-Pc-az6.text" = "felicidades";
+
+/* Class = "UILabel"; text = "Copy From Latest Game"; ObjectID = "mXr-Du-8Ar"; */
+"mXr-Du-8Ar.text" = "Copiar del último juego";
+
+/* Class = "UILabel"; text = "Subscribe to Grintafy + to add your custom image"; ObjectID = "nPc-g7-qLP"; */
+"nPc-g7-qLP.text" = "Subscribe to Grintafy + to add your custom image";
+
+/* Class = "UILabel"; text = "Captain vs Captain"; ObjectID = "oI5-G4-8yD"; */
+"oI5-G4-8yD.text" = "Capitán vs Capitán";
+
+/* Class = "UIButton"; normalTitle = "Male"; ObjectID = "pNq-Vm-mVB"; */
+"pNq-Vm-mVB.normalTitle" = "Macho";
+
+/* Class = "UIButton"; normalTitle = "Mix"; ObjectID = "pPE-in-EFh"; */
+"pPE-in-EFh.normalTitle" = "Mix";
+
+/* Class = "UILabel"; text = "terms"; ObjectID = "r6Y-1E-m96"; */
+"r6Y-1E-m96.text" = "términos";
+
+/* Class = "UITextField"; placeholder = "From"; ObjectID = "rQx-jh-9wH"; */
+"rQx-jh-9wH.placeholder" = "desde";
+
+/* Class = "UILabel"; text = "Gender"; ObjectID = "sDf-Cn-WdS"; */
+"sDf-Cn-WdS.text" = "Género del juego";
+
+/* Class = "UIButton"; normalTitle = "Invite"; ObjectID = "sLu-W6-h6B"; */
+"sLu-W6-h6B.normalTitle" = "Invitar a";
+
+/* Class = "UIButton"; normalTitle = "Last game"; ObjectID = "tYd-ED-ouT"; */
+"tYd-ED-ouT.normalTitle" = "último juego";
+
+/* Class = "UILabel"; text = "With this mode you can challenge another captain"; ObjectID = "utD-jr-Tyt"; */
+"utD-jr-Tyt.text" = "Con este modo puedes desafiar a otro capitán";
+
+/* Class = "UITextField"; placeholder = "To"; ObjectID = "vTh-82-ctX"; */
+"vTh-82-ctX.placeholder" = "Tu";
+
+/* Class = "UILabel"; text = "Invite"; ObjectID = "w9Y-J3-9RZ"; */
+"w9Y-J3-9RZ.text" = "Invitar a";
+
+/* Class = "UILabel"; text = "You cannot edit the payment type and price per player after a user joined your game"; ObjectID = "wci-lK-qjB"; */
+"wci-lK-qjB.text" = "You cannot edit the payment type and price per player after a user joined your game";
+
+/* Class = "UILabel"; text = "Send invite to all the players"; ObjectID = "x0k-11-YTh"; */
+"x0k-11-YTh.text" = "Send invite to all the players";
+
+/* Class = "UILabel"; text = "IMG123.JPEG"; ObjectID = "x9x-aq-Xhq"; */
+"x9x-aq-Xhq.text" = "IMG123.JPEG";
+
+/* Class = "UILabel"; text = "Payment Type"; ObjectID = "ygf-dm-HEH"; */
+"ygf-dm-HEH.text" = "Tipo de pago";
+
+/* Class = "UILabel"; text = "Lorem Ipsum Field"; ObjectID = "yvw-sy-wIw"; */
+"yvw-sy-wIw.text" = "Lorem Ipsum Field";

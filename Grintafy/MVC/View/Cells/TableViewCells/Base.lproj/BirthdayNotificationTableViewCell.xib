@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="circular-bold.otf">
+            <string>CircularStd-Bold</string>
+        </array>
+        <array key="circular-book.otf">
+            <string>CircularStd-Book</string>
+        </array>
+        <array key="circular-medium.otf">
+            <string>CircularStd-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="BirthdayNotificationTableViewCell" rowHeight="123" id="HEH-qN-8yY" customClass="BirthdayNotificationTableViewCell" customModule="Grintafy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="123"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="HEH-qN-8yY" id="Nw6-Ez-utp">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="123"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view tag="199" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qNE-Xm-gWq">
+                        <rect key="frame" x="20" y="20" width="28" height="40"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="JEn-dA-oma" customClass="GrintafyPlayerCardImageView" customModule="Grintafy" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="28" height="40"/>
+                                <color key="backgroundColor" white="0.66666666669999997" alpha="1" colorSpace="calibratedWhite"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="28" id="UFN-RZ-wbU"/>
+                                    <constraint firstAttribute="height" constant="40" id="uow-5b-cik"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="borderLayerColor">
+                                        <color key="value" red="0.65490196079999996" green="0.65490196079999996" blue="0.65490196079999996" alpha="1" colorSpace="calibratedRGB"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="JEn-dA-oma" firstAttribute="top" secondItem="qNE-Xm-gWq" secondAttribute="top" id="AUS-O9-jTS"/>
+                            <constraint firstItem="JEn-dA-oma" firstAttribute="leading" secondItem="qNE-Xm-gWq" secondAttribute="leading" id="PB2-HG-CPh"/>
+                            <constraint firstAttribute="trailing" secondItem="JEn-dA-oma" secondAttribute="trailing" id="XdC-OP-RJ4"/>
+                            <constraint firstAttribute="bottom" secondItem="JEn-dA-oma" secondAttribute="bottom" id="oA3-rU-0qY"/>
+                        </constraints>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" horizontalCompressionResistancePriority="752" text="3 m" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ks8-l4-or1">
+                        <rect key="frame" x="331" y="22" width="24" height="18"/>
+                        <fontDescription key="fontDescription" name="CircularStd-Medium" family="Circular Std" pointSize="14"/>
+                        <color key="textColor" red="0.80000000000000004" green="0.80000000000000004" blue="0.80000000000000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" minimumFontSize="12" translatesAutoresizingMaskIntoConstraints="NO" id="jM5-CD-4Jg" customClass="ActiveLabel" customModule="ActiveLabel">
+                        <rect key="frame" x="63" y="20" width="260" height="22"/>
+                        <string key="text">Waleed birthday is today.
+Send a private message for good wishes</string>
+                        <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="14"/>
+                        <color key="textColor" red="0.80000000000000004" green="0.80000000000000004" blue="0.80000000000000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="nK1-2a-9FF">
+                        <rect key="frame" x="63" y="54" width="232" height="52"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="5es-e4-kCN" customClass="GrowingTextView" customModule="Grintafy" customModuleProvider="target">
+                                <rect key="frame" x="8" y="2" width="216" height="48"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="TbU-Qv-c1f"/>
+                                </constraints>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                        <color key="value" red="1" green="1" blue="1" alpha="0.44" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="3"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="placeholderText" value="Enter text here..."/>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="maxHeight">
+                                        <real key="value" value="56"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="minHeight">
+                                        <real key="value" value="56"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </textView>
+                            <textField hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Happy Birthday !" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="1YX-hC-8Ye" customClass="TextFieldDropDown" customModule="Grintafy" customModuleProvider="target">
+                                <rect key="frame" x="8" y="0.0" width="216" height="52"/>
+                                <fontDescription key="fontDescription" name="CircularStd-Book" family="Circular Std" pointSize="12"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <connections>
+                                    <action selector="didChanngeMessage:" destination="HEH-qN-8yY" eventType="editingChanged" id="Z9P-57-gNN"/>
+                                </connections>
+                            </textField>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_edit_birthday" translatesAutoresizingMaskIntoConstraints="NO" id="kjY-ll-VqE">
+                                <rect key="frame" x="106" y="11" width="14" height="14"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="14" id="nbF-nr-lAh"/>
+                                    <constraint firstAttribute="width" constant="14" id="ry0-41-1ci"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="1YX-hC-8Ye" secondAttribute="bottom" id="7Dm-3D-NYS"/>
+                            <constraint firstAttribute="bottom" secondItem="5es-e4-kCN" secondAttribute="bottom" constant="2" id="ZuA-4I-zcA"/>
+                            <constraint firstItem="kjY-ll-VqE" firstAttribute="top" secondItem="nK1-2a-9FF" secondAttribute="top" constant="11" id="dqV-Ht-Xnl"/>
+                            <constraint firstItem="5es-e4-kCN" firstAttribute="leading" secondItem="nK1-2a-9FF" secondAttribute="leading" constant="8" id="hiX-30-cIP"/>
+                            <constraint firstItem="kjY-ll-VqE" firstAttribute="leading" secondItem="nK1-2a-9FF" secondAttribute="leading" constant="106" id="oam-do-KJg"/>
+                            <constraint firstItem="1YX-hC-8Ye" firstAttribute="top" secondItem="nK1-2a-9FF" secondAttribute="top" id="q6M-Dp-ZNw"/>
+                            <constraint firstAttribute="trailing" secondItem="5es-e4-kCN" secondAttribute="trailing" constant="8" id="qHT-T1-gBd"/>
+                            <constraint firstItem="1YX-hC-8Ye" firstAttribute="leading" secondItem="nK1-2a-9FF" secondAttribute="leading" constant="8" id="qkP-hj-9lQ"/>
+                            <constraint firstAttribute="trailing" secondItem="1YX-hC-8Ye" secondAttribute="trailing" constant="8" id="qn6-0T-Rrd"/>
+                            <constraint firstItem="5es-e4-kCN" firstAttribute="top" secondItem="nK1-2a-9FF" secondAttribute="top" constant="2" id="yGE-Cz-nLn"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <button opaque="NO" clipsSubviews="YES" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jt0-Ji-F1m" customClass="UIButtonGreenColor" customModule="Grintafy" customModuleProvider="target">
+                        <rect key="frame" x="303" y="66" width="56" height="28"/>
+                        <color key="backgroundColor" red="0.25882352939999997" green="0.7725490196" blue="0.35294117650000001" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="28" id="1nn-07-8DD"/>
+                            <constraint firstAttribute="width" constant="56" id="FFc-cc-qP0"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="CircularStd-Bold" family="Circular Std" pointSize="12"/>
+                        <state key="normal" title="Send">
+                            <color key="titleColor" name="white"/>
+                        </state>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </button>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HXR-My-nnI">
+                        <rect key="frame" x="0.0" y="122" width="375" height="1"/>
+                        <color key="backgroundColor" red="0.15686274510000001" green="0.15686274510000001" blue="0.15686274510000001" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="Lc7-cX-obj"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="qNE-Xm-gWq" firstAttribute="leading" secondItem="Nw6-Ez-utp" secondAttribute="leading" constant="20" symbolic="YES" id="6K8-KX-Cna"/>
+                    <constraint firstItem="nK1-2a-9FF" firstAttribute="top" secondItem="jM5-CD-4Jg" secondAttribute="bottom" constant="12" id="9TO-em-He8"/>
+                    <constraint firstAttribute="trailing" secondItem="Ks8-l4-or1" secondAttribute="trailing" constant="20" id="ALQ-tp-aoD"/>
+                    <constraint firstItem="jM5-CD-4Jg" firstAttribute="top" secondItem="Nw6-Ez-utp" secondAttribute="top" constant="20" id="B4e-BJ-OrO"/>
+                    <constraint firstItem="HXR-My-nnI" firstAttribute="leading" secondItem="Nw6-Ez-utp" secondAttribute="leading" id="F8q-yD-6l1"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="qNE-Xm-gWq" secondAttribute="bottom" priority="999" constant="20" id="JXT-rw-uTn"/>
+                    <constraint firstItem="jM5-CD-4Jg" firstAttribute="leading" secondItem="qNE-Xm-gWq" secondAttribute="trailing" constant="15" id="MVE-9N-bTy"/>
+                    <constraint firstAttribute="bottom" secondItem="nK1-2a-9FF" secondAttribute="bottom" constant="17" id="NEK-qL-PPM"/>
+                    <constraint firstAttribute="trailing" secondItem="HXR-My-nnI" secondAttribute="trailing" id="UDZ-X7-u5J"/>
+                    <constraint firstItem="jt0-Ji-F1m" firstAttribute="centerY" secondItem="nK1-2a-9FF" secondAttribute="centerY" id="ZX2-or-GBv"/>
+                    <constraint firstItem="qNE-Xm-gWq" firstAttribute="top" secondItem="Nw6-Ez-utp" secondAttribute="top" constant="20" symbolic="YES" id="aEB-3a-54R"/>
+                    <constraint firstItem="Ks8-l4-or1" firstAttribute="centerY" secondItem="jM5-CD-4Jg" secondAttribute="centerY" id="ag2-G2-tUe"/>
+                    <constraint firstAttribute="trailing" secondItem="jt0-Ji-F1m" secondAttribute="trailing" constant="16" id="jgM-te-h2b"/>
+                    <constraint firstItem="jt0-Ji-F1m" firstAttribute="leading" secondItem="nK1-2a-9FF" secondAttribute="trailing" constant="8" id="noM-GI-Raz"/>
+                    <constraint firstAttribute="bottom" secondItem="HXR-My-nnI" secondAttribute="bottom" id="upt-lK-Xmo"/>
+                    <constraint firstItem="Ks8-l4-or1" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="jM5-CD-4Jg" secondAttribute="trailing" constant="8" symbolic="YES" id="zGe-9e-bqy"/>
+                    <constraint firstItem="nK1-2a-9FF" firstAttribute="leading" secondItem="jM5-CD-4Jg" secondAttribute="leading" id="zK2-Kj-vGh"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="btnSend" destination="jt0-Ji-F1m" id="vTA-17-1El"/>
+                <outlet property="imageVewEditIIcon" destination="kjY-ll-VqE" id="xeF-RZ-KKf"/>
+                <outlet property="imgUser" destination="JEn-dA-oma" id="uZ8-Ba-Iwe"/>
+                <outlet property="lblNoti" destination="jM5-CD-4Jg" id="010-Bk-7EL"/>
+                <outlet property="lblTime" destination="Ks8-l4-or1" id="5Wb-hs-2VX"/>
+                <outlet property="textFieldMessage" destination="1YX-hC-8Ye" id="Xsv-yO-AgD"/>
+                <outlet property="textViewMessage" destination="5es-e4-kCN" id="Zlq-6s-VtP"/>
+            </connections>
+            <point key="canvasLocation" x="-34.057971014492757" y="8.3705357142857135"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="1YX-hC-8Ye">
+            <size key="intrinsicContentSize" width="91" height="17"/>
+        </designable>
+        <designable name="jM5-CD-4Jg">
+            <size key="intrinsicContentSize" width="260" height="35.5"/>
+        </designable>
+        <designable name="jt0-Ji-F1m">
+            <size key="intrinsicContentSize" width="30" height="28"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="ic_edit_birthday" width="16" height="16"/>
+        <namedColor name="white">
+            <color red="0.96862745098039216" green="0.96862745098039216" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
